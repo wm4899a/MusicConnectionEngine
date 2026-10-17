@@ -1,5 +1,6 @@
 import requests
 import time
+import threading
 
 BASE_URL = "https://musicbrainz.org/ws/2/"
 
@@ -7,10 +8,34 @@ HEADERS = {
     "User-Agent": "MusicConnectionEngine/0.1 (wpeytonbell@gmail.com)"
 }
 
+# MusicBrainz requests should be spaced at least
+# one second apart to respect API rate limits.
+
+MIN_REQUEST_INTERVAL = 1.2
+
+_request_lock = threading.Lock()
+_last_request_time = 0.0
+
+
+def wait_for_rate_limit():
+    global _last_request_time
+
+    with _request_lock:
+        elapsed = time.monotonic() - _last_request_time
+        remaining = MIN_REQUEST_INTERVAL - elapsed
+
+        if remaining > 0:
+            time.sleep(remaining)
+
+        _last_request_time = time.monotonic()
+
+
 
 def make_request(url, params):
     for attempt in range(3):
         try:
+            wait_for_rate_limit()
+
             response = requests.get(
                 url,
                 headers=HEADERS,
@@ -91,9 +116,6 @@ def get_artist_albums(artist_id):
             break
 
         offset += len(albums)
-
-        # Respect MusicBrainz's public API rate limit.
-        time.sleep(1.2)
 
     return {
         "release-group-count": total,

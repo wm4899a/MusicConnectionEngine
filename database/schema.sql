@@ -19,6 +19,8 @@ CREATE TABLE albums (
     musicbrainz_id UUID UNIQUE,
     title VARCHAR(255) NOT NULL,
     release_date DATE,
+    release_date_raw VARCHAR(20),
+    release_date_precision VARCHAR(10),
     country VARCHAR(100),
     city_or_scene VARCHAR(150),
     sonic_description TEXT,
