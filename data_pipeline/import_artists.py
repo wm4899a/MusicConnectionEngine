@@ -146,6 +146,38 @@ def save_artist_source(artist_id, source_name, external_id, raw_data):
                 )
             )
 
+def import_artist(musicbrainz_id):
+    artist = extract_artist(musicbrainz_id)
+
+    if not artist:
+        print("Failed to retrieve artist information.")
+        return None
+
+    transformed = transform_artist(artist)
+    enriched = enrich_artist_with_wikidata(transformed)
+    artist_id = load_artist(enriched)
+
+    save_artist_source(
+        artist_id=artist_id,
+        source_name="MusicBrainz",
+        external_id=enriched["musicbrainz_id"],
+        raw_data=artist
+    )
+
+    if enriched["wikidata_id"]:
+        wikidata_id = enriched["wikidata_id"]
+        wikidata_response = get_entity_details(wikidata_id)
+
+        if wikidata_response:
+            save_artist_source(
+                artist_id=artist_id,
+                source_name="Wikidata",
+                external_id=wikidata_id,
+                raw_data=wikidata_response
+            )
+
+    return artist_id
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Import an artist from MusicBrainz into PostgreSQL."
@@ -158,35 +190,11 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    artist = extract_artist(args.musicbrainz_id)
+    artist_id = import_artist(args.musicbrainz_id)
 
-    if artist:
-        transformed = transform_artist(artist)
-        enriched = enrich_artist_with_wikidata(transformed)
-        artist_id = load_artist(enriched)
-
-        save_artist_source(
-            artist_id=artist_id,
-            source_name="MusicBrainz",
-            external_id=enriched["musicbrainz_id"],
-            raw_data=artist
-        )
-
-        if enriched["wikidata_id"]:
-            wikidata_id = enriched["wikidata_id"]
-            wikidata_response = get_entity_details(wikidata_id)
-
-            save_artist_source(
-                artist_id=artist_id,
-                source_name="Wikidata",
-                external_id=wikidata_id,
-                raw_data=wikidata_response
-            )
-
+    if artist_id is not None:
         print("Artist imported successfully!")
         print("Database Artist ID:", artist_id)
-        print("Name:", enriched["name"])
-        print("MusicBrainz ID:", enriched["musicbrainz_id"])
-        print("Wikidata ID:", enriched["wikidata_id"])
+        print("MusicBrainz ID:", args.musicbrainz_id)
     else:
-        print("Failed to retrieve artist information.")
+        print("Artist import failed.")

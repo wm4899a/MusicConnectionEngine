@@ -18,6 +18,8 @@ CREATE TABLE albums (
     album_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     musicbrainz_id UUID UNIQUE,
     title VARCHAR(255) NOT NULL,
+    primary_type VARCHAR(50),
+    secondary_types TEXT[],
     release_date DATE,
     release_date_raw VARCHAR(20),
     release_date_precision VARCHAR(10),
@@ -34,6 +36,7 @@ CREATE TABLE artist_albums (
     artist_id BIGINT NOT NULL,
     album_id BIGINT NOT NULL,
     artist_role VARCHAR(50) DEFAULT 'primary',
+    credited_as VARCHAR(255),
 
     PRIMARY KEY (artist_id, album_id),
 
@@ -85,5 +88,18 @@ CREATE TABLE artist_source_records (
 
     FOREIGN KEY (artist_id)
         REFERENCES artists(artist_id)
+        ON DELETE CASCADE
+);
+
+CREATE TABLE album_source_records (
+    source_record_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    album_id BIGINT NOT NULL,
+    source_name VARCHAR(50) NOT NULL,
+    external_id VARCHAR(255) NOT NULL,
+    raw_data JSONB NOT NULL,
+    retrieved_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (album_id)
+        REFERENCES albums(album_id)
         ON DELETE CASCADE
 );
