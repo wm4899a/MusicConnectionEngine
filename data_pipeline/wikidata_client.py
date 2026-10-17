@@ -75,6 +75,47 @@ def get_entity_labels(entity_ids):
 
     return labels
 
+
+def find_artist_by_musicbrainz_id(musicbrainz_id):
+    params = {
+        "action": "query",
+        "list": "search",
+        "srsearch": f'haswbstatement:P434={musicbrainz_id}',
+        "srnamespace": 0,
+        "format": "json"
+    }
+
+    response = requests.get(
+        BASE_URL,
+        headers=HEADERS,
+        params=params,
+        timeout=15
+    )
+
+    response.raise_for_status()
+    data = response.json()
+
+    results = data.get("query", {}).get("search", [])
+
+    if results:
+        return results[0]["title"]
+
+    return None
+
+def verify_musicbrainz_match(wikidata_id, musicbrainz_id):
+    data = get_entity_details(wikidata_id)
+
+    entity = data.get("entities", {}).get(wikidata_id, {})
+    claims = entity.get("claims", {})
+
+    for claim in claims.get("P434", []):
+        value = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+
+        if value == musicbrainz_id:
+            return True
+
+    return False
+
 if __name__ == "__main__":
     entity_ids = [
         "Q49229",
