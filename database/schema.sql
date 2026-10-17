@@ -72,3 +72,16 @@ CREATE TABLE album_genres (
         REFERENCES genres(genre_id)
         ON DELETE CASCADE
 );
+
+CREATE TABLE artist_source_records (
+    source_record_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    artist_id BIGINT NOT NULL,
+    source_name VARCHAR(50) NOT NULL,
+    external_id VARCHAR(255) NOT NULL,
+    raw_data JSONB NOT NULL,
+    retrieved_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (artist_id)
+        REFERENCES artists(artist_id)
+        ON DELETE CASCADE
+);
