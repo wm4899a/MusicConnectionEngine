@@ -9,6 +9,7 @@ from data_pipeline.import_artists import (
 from database.connection import get_connection
 import argparse
 from psycopg.types.json import Jsonb
+from data_pipeline.import_genres import import_album_genres
 
 
 def extract_albums(artist_musicbrainz_id):
@@ -281,11 +282,32 @@ def get_database_artist_id(musicbrainz_id):
 
     return result[0] if result else None
 
+def get_existing_album_mbids(musicbrainz_ids):
+    """Return MusicBrainz IDs already stored in PostgreSQL."""
+
+    if not musicbrainz_ids:
+        return set()
+
+    query = """
+        SELECT musicbrainz_id
+        FROM albums
+        WHERE musicbrainz_id = ANY(%s::uuid[]);
+    """
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+            cur.execute(query, (musicbrainz_ids,))
+            rows = cur.fetchall()
+
+    return {str(row[0]) for row in rows}
+
 def import_album_batch(
         artist_musicbrainz_id,
         limit=5,
-        include_compilations=False
+        include_compilations=False,
+        new_only=False
 ):
+
     artist_id = get_database_artist_id(artist_musicbrainz_id)
 
     if artist_id is None:
@@ -306,6 +328,18 @@ def import_album_batch(
         )
     )
 
+    if new_only:
+        candidate_ids = [
+            album["id"] for album in candidates
+        ]
+
+        existing_ids = get_existing_album_mbids(candidate_ids)
+
+        candidates = [
+            album for album in candidates
+            if album["id"] not in existing_ids
+        ]
+
     print("Total release groups:", len(albums))
     print("Qualifying album release groups:", len(candidates))
     print("Albums selected for import:", min(limit, len(candidates)))
@@ -324,6 +358,11 @@ def import_album_batch(
         database_album_id = load_album(transformed)
 
         link_album_credits(
+            album_id=database_album_id,
+            album_details=album_details
+        )
+
+        import_album_genres(
             album_id=database_album_id,
             album_details=album_details
         )
@@ -368,6 +407,12 @@ if __name__ == "__main__":
         help="Include compilation albums in the import"
     )
 
+    parser.add_argument(
+        "--new-only",
+        action="store_true",
+        help="Import only albums not already in PostgreSQL"
+    )
+
     args = parser.parse_args()
 
     if args.limit < 1:
@@ -376,7 +421,8 @@ if __name__ == "__main__":
     total_imported = import_album_batch(
         artist_musicbrainz_id=args.musicbrainz_id,
         limit=args.limit,
-        include_compilations=args.include_compilations
+        include_compilations=args.include_compilations,
+        new_only=args.new_only
     )
 
     print(f"\nBatch completed: {total_imported} albums processed.")

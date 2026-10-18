@@ -24,3 +24,6 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Archived verification reports
+data_pipeline/archive/

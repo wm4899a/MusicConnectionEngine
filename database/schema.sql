@@ -53,6 +53,7 @@ CREATE TABLE artist_albums (
 
 CREATE TABLE genres (
     genre_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    musicbrainz_id UUID UNIQUE,
     name VARCHAR(255) NOT NULL UNIQUE,
     parent_genre_id BIGINT,
     description TEXT,
@@ -66,6 +67,7 @@ CREATE TABLE genres (
 CREATE TABLE album_genres (
     album_id BIGINT NOT NULL,
     genre_id BIGINT NOT NULL,
+    vote_count INTEGER NOT NULL DEFAULT 0,
 
     PRIMARY KEY (album_id, genre_id),
 
