@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Connection Engine</title>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+</head>
+<body>
+    <h1>Music Connection Engine</h1>
+    <p>Explore documented musical relationships between artists.</p>
+
+    <form  id="artist-search-form">
+        <label for="artist-search">Search for an artist:</label>
+
+        <input
+            type="artist-search"
+            id="artist-search"
+            name="artist"
+            placeholder="Enter artist name..."
+            value="Brian Eno"
+            required
+        >
+
+        <button type="submit">Search</button>
+    </form>
+
+    <div id="graph"></div>
+
+    <div id="relationship-info">
+        <h3>Relationship Details</h3>
+        <p id="relationship-text">
+            Hover over a connection to explore its relationship.
+        </p>
+    </div>
+
+<script src="{{ url_for('static', filename='graph.js') }}"></script>
+</body>
+</html>
