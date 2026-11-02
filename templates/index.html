@@ -1,38 +1,202 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Music Connection Engine</title>
+
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6f8;
+            color: #222;
+            margin: 0;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .controls,
+        .graph-container,
+        .info-panel {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .mode-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button.active {
+            background: #1e40af;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            min-width: 200px;
+            margin: 5px;
+        }
+
+        .search-form {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .graph-container {
+            text-align: center;
+            overflow: hidden;
+        }
+
+        #graph svg {
+            display: block;
+            margin: auto;
+        }
+
+        #status {
+            color: #555;
+            margin-top: 15px;
+        }
+
+        #relationship-text {
+            line-height: 1.7;
+            overflow-wrap: anywhere;
+        }
+
+        .note {
+            color: #777;
+            font-size: 13px;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+    </style>
 </head>
+
 <body>
+
+<main>
+
     <h1>Music Connection Engine</h1>
-    <p>Explore documented musical relationships between artists.</p>
 
-    <form  id="artist-search-form">
-        <label for="artist-search">Search for an artist:</label>
+    <p class="subtitle">
+        Explore documented musical relationships
+        and discover connections between artists.
+    </p>
 
-        <input
-            type="artist-search"
-            id="artist-search"
-            name="artist"
-            placeholder="Enter artist name..."
-            value="Brian Eno"
-            required
-        >
+    <section class="controls">
 
-        <button type="submit">Search</button>
-    </form>
+        <div class="mode-buttons">
+            <button id="network-mode" class="active" type="button">
+                Explore Network
+            </button>
 
-    <div id="graph"></div>
+            <button id="path-mode" type="button">
+                Find Connection
+            </button>
+        </div>
 
-    <div id="relationship-info">
-        <h3>Relationship Details</h3>
-        <p id="relationship-text">
-            Hover over a connection to explore its relationship.
+        <form id="artist-search-form" class="search-form">
+            <input
+                type="text"
+                id="artist-search"
+                placeholder="Enter artist name"
+                value="Brian Eno"
+                required
+            >
+
+            <button type="submit">Search Artist</button>
+        </form>
+
+        <form id="path-search-form" class="search-form" hidden>
+            <input
+                type="text"
+                id="start-artist"
+                placeholder="Starting artist"
+                value="Goldie & the Gingerbreads"
+                required
+            >
+
+            <input
+                type="text"
+                id="target-artist"
+                placeholder="Destination artist"
+                value="Ten Wheel Drive"
+                required
+            >
+
+            <button type="submit">Find Connection</button>
+        </form>
+
+        <p id="status" role="status" aria-live="polite">
+            Ready to explore.
         </p>
-    </div>
+
+    </section>
+
+    <section class="graph-container">
+        <h2 id="graph-title">Artist Network</h2>
+
+        <div id="graph"></div>
+    </section>
+
+    <section class="info-panel">
+        <h3>Relationship Details</h3>
+
+        <p id="relationship-text">
+            Select an artist or hover over a connection
+            to explore its relationships.
+        </p>
+    </section>
+
+    <p class="note">
+        Data source: MusicBrainz records stored in PostgreSQL.
+        Connections represent documented relationships,
+        not calculated sonic similarity.
+    </p>
+
+</main>
 
 <script src="{{ url_for('static', filename='graph.js') }}"></script>
+
 </body>
 </html>
