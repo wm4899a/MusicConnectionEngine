@@ -116,6 +116,105 @@ def verify_musicbrainz_match(wikidata_id, musicbrainz_id):
 
     return False
 
+# --------------------------------------------------
+# HISTORICAL AND MUSICAL ENRICHMENT
+# --------------------------------------------------
+
+HISTORICAL_PROPERTIES = {
+    "birthplace": "P19",
+    "deathplace": "P20",
+    "residence": "P551",
+    "occupation": "P106",
+    "genre": "P136",
+    "instrument": "P1303",
+    "citizenship": "P27",
+    "influenced_by": "P737",
+}
+
+
+def extract_entity_ids(entity, property_id):
+    """
+    Extract linked Wikidata entity identifiers
+    from an artist's claims.
+    """
+    values = []
+
+    claims = entity.get("claims", {}).get(property_id, [])
+
+    for claim in claims:
+        if claim.get("rank") == "deprecated":
+            continue
+
+        snak = claim.get("mainsnak", {})
+
+        if snak.get("snaktype") != "value":
+            continue
+
+        value = snak.get("datavalue", {}).get("value", {})
+
+        if isinstance(value, dict) and "id" in value:
+            values.append(value["id"])
+
+    return list(dict.fromkeys(values))
+
+
+def get_artist_historical_data(wikidata_id):
+    """
+    Retrieve selected historical and musical
+    properties for an artist.
+    """
+    data = get_entity_details(wikidata_id)
+
+    entity = data.get("entities", {}).get(wikidata_id)
+
+    if not entity or entity.get("missing"):
+        raise ValueError(f"Wikidata entity not found: {wikidata_id}")
+
+    properties = {
+        property_name: extract_entity_ids(entity, property_id)
+        for property_name, property_id in HISTORICAL_PROPERTIES.items()
+    }
+
+    linked_ids = list(dict.fromkeys(
+        entity_id
+        for values in properties.values()
+        for entity_id in values
+    ))
+
+    labels = {}
+
+    # Resolve identifiers to names in manageable batches.
+    for index in range(0, len(linked_ids), 50):
+        batch = linked_ids[index:index + 50]
+
+        if batch:
+            labels.update(get_entity_labels(batch))
+            time.sleep(0.2)
+
+    return {
+        "wikidata_id": wikidata_id,
+        "name": (
+            entity.get("labels", {})
+            .get("en", {})
+            .get("value", "Unknown")
+        ),
+        "description": (
+            entity.get("descriptions", {})
+            .get("en", {})
+            .get("value", "")
+        ),
+        "properties": {
+            property_name: [
+                {
+                    "wikidata_id": entity_id,
+                    "name": labels.get(entity_id, entity_id)
+                }
+                for entity_id in entity_ids
+            ]
+            for property_name, entity_ids in properties.items()
+        }
+    }
+
 if __name__ == "__main__":
     entity_ids = [
         "Q49229",
