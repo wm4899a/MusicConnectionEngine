@@ -1,9 +1,12 @@
-
 from flask import Flask, jsonify, render_template, request
 
 from app.graph_builder import build_artist_graph
 from app.graph_traversal import find_connection_details
 from database.connection import get_connection
+from app.geography import (
+    get_country_statistics,
+    get_artists_by_country
+)
 
 
 app = Flask(
@@ -98,3 +101,23 @@ def get_connection_path():
         "found": True,
         **result
     })
+
+@app.get("/api/geography/countries")
+def geography_countries():
+    """
+    Return artist and album statistics grouped by country.
+    """
+    countries = get_country_statistics()
+    return jsonify(countries)
+
+@app.get("/api/geography/countries/<country_code>/artists")
+def geography_country_artists(country_code):
+    """
+    Return artists associated with a specific country.
+    """
+    if len(country_code) != 2 or not country_code.isalpha():
+        return jsonify({"error": "Invalid country code."}), 400
+
+    artists = get_artists_by_country(country_code.upper())
+
+    return jsonify(artists)

@@ -1,4 +1,3 @@
-
 const graphContainer = d3.select("#graph");
 const statusText = d3.select("#status");
 const relationshipText = d3.select("#relationship-text");
@@ -8,6 +7,12 @@ const pathForm = document.getElementById("path-search-form");
 
 const networkButton = document.getElementById("network-mode");
 const pathButton = document.getElementById("path-mode");
+const geographyButton = document.getElementById("geography-mode");
+const geographySection = document.getElementById("geography-container");
+const artistGraphSection = document.querySelector(
+    "#graph"
+).closest(".graph-container");
+const relationshipSection = document.querySelector(".info-panel");
 
 let currentMode = "network";
 
@@ -378,8 +383,13 @@ networkButton.addEventListener("click", function() {
     networkForm.hidden = false;
     pathForm.hidden = true;
 
+    geographySection.hidden = true;
+    artistGraphSection.hidden = false;
+    relationshipSection.hidden = false;
+
     networkButton.classList.add("active");
     pathButton.classList.remove("active");
+    geographyButton.classList.remove("active");
 
     showArtistNetwork(
         document.getElementById("artist-search").value.trim()
@@ -393,8 +403,13 @@ pathButton.addEventListener("click", function() {
     networkForm.hidden = true;
     pathForm.hidden = false;
 
+    geographySection.hidden = true;
+    artistGraphSection.hidden = false;
+    relationshipSection.hidden = false;
+
     pathButton.classList.add("active");
     networkButton.classList.remove("active");
+    geographyButton.classList.remove("active");
 
     graphContainer.selectAll("*").remove();
 
@@ -408,6 +423,29 @@ pathButton.addEventListener("click", function() {
     relationshipText.text(
         "The shortest documented path will appear here."
     );
+});
+
+
+geographyButton.addEventListener("click", function() {
+    currentMode = "geography";
+
+    networkForm.hidden = true;
+    pathForm.hidden = true;
+
+    artistGraphSection.hidden = true;
+    relationshipSection.hidden = true;
+    geographySection.hidden = false;
+
+    geographyButton.classList.add("active");
+    networkButton.classList.remove("active");
+    pathButton.classList.remove("active");
+
+    statusText.text("Viewing Musical Geography.");
+
+    drawGeographyMap().catch(error => {
+    console.error("Map rendering error:", error);
+    statusText.text("Unable to display Musical Geography.");
+});
 });
 
 

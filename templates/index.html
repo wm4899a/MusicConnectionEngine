@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,108 +7,11 @@
 
     <title>Music Connection Engine</title>
 
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='styles.css') }}">
+
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f6f8;
-            color: #222;
-            margin: 0;
-            padding: 30px;
-        }
-
-        main {
-            max-width: 1100px;
-            margin: auto;
-        }
-
-        h1 {
-            margin-bottom: 5px;
-        }
-
-        .subtitle {
-            color: #666;
-            margin-bottom: 25px;
-        }
-
-        .controls,
-        .graph-container,
-        .info-panel {
-            background: white;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            padding: 20px;
-            margin-bottom: 20px;
-        }
-
-        .mode-buttons {
-            display: flex;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-
-        button {
-            background: #2563eb;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            padding: 10px 15px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #1d4ed8;
-        }
-
-        button.active {
-            background: #1e40af;
-        }
-
-        input {
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            min-width: 200px;
-            margin: 5px;
-        }
-
-        .search-form {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .graph-container {
-            text-align: center;
-            overflow: hidden;
-        }
-
-        #graph svg {
-            display: block;
-            margin: auto;
-        }
-
-        #status {
-            color: #555;
-            margin-top: 15px;
-        }
-
-        #relationship-text {
-            line-height: 1.7;
-            overflow-wrap: anywhere;
-        }
-
-        .note {
-            color: #777;
-            font-size: 13px;
-        }
-
-        [hidden] {
-            display: none !important;
-        }
-    </style>
 </head>
 
 <body>
@@ -132,6 +34,10 @@
 
             <button id="path-mode" type="button">
                 Find Connection
+            </button>
+
+            <button id="geography-mode" type="button">
+                Musical Geography
             </button>
         </div>
 
@@ -179,6 +85,25 @@
         <div id="graph"></div>
     </section>
 
+    <section id="geography-container" class="graph-container" hidden>
+        <h2>Musical Geography</h2>
+
+        <p>
+            Explore the geographic distribution of artists
+            in the Music Connection Engine database.
+        </p>
+
+        <div id="geography-map"></div>
+
+        <div id="country-details" hidden>
+            <h3 id="selected-country-name">Selected Country</h3>
+
+            <p id="country-artist-count"></p>
+
+            <ul id="country-artist-list"></ul>
+        </div>
+    </section>
+
     <section class="info-panel">
         <h3>Relationship Details</h3>
 
@@ -197,6 +122,7 @@
 </main>
 
 <script src="{{ url_for('static', filename='graph.js') }}"></script>
+<script src="{{ url_for('static', filename='geography.js') }}"></script>
 
 </body>
 </html>
