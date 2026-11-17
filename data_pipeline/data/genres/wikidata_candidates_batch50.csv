@@ -1,0 +1,91 @@
+approved,status,source_name,source_mbid,source_qid,relationship_type,target_name,target_mbid,target_qid,source_url
+,needs_identity_review,ballroom house,ede9a040-d08d-443e-981b-a8f3d1da743e,Q106522098,subgenre_of,us bass music,,Q114880124,https://www.wikidata.org/wiki/Q106522098
+yes,existing_genre,ballroom house,ede9a040-d08d-443e-981b-a8f3d1da743e,Q106522098,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q106522098
+,existing_genre,avant-folk,44830131-da6a-40b5-b3de-e2d241cced5f,Q108297184,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q108297184
+,existing_genre,alté,7c4d0994-4c49-4c74-8763-df27fc0084cc,Q110592306,subgenre_of,afrobeats,b8793fdb-bbc8-4418-a6f8-05eafbbe07ef,Q25099840,https://www.wikidata.org/wiki/Q110592306
+yes,existing_genre,alternative rock,ceeaa283-5d7b-4202-8d1d-e25d116b2a18,Q11366,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q11366
+,needs_identity_review,alternative rock,ceeaa283-5d7b-4202-8d1d-e25d116b2a18,Q11366,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q11366
+,needs_identity_review,ballad,17b58d38-1110-4f5a-9412-b0314329622b,Q116690343,subgenre_of,narrative song,,Q12976278,https://www.wikidata.org/wiki/Q116690343
+,needs_identity_review,ballad,17b58d38-1110-4f5a-9412-b0314329622b,Q116690343,subgenre_of,music tradition,,Q60733114,https://www.wikidata.org/wiki/Q116690343
+,existing_genre,afropiano,d42b567f-0952-424b-959d-bee6e5961cc0,Q116745991,subgenre_of,afrobeats,b8793fdb-bbc8-4418-a6f8-05eafbbe07ef,Q25099840,https://www.wikidata.org/wiki/Q116745991
+,new_genre,afropiano,d42b567f-0952-424b-959d-bee6e5961cc0,Q116745991,subgenre_of,amapiano,de3f8f85-1d8a-499f-9a1e-edad65a26dad,Q85741139,https://www.wikidata.org/wiki/Q116745991
+,existing_genre,aor,aca1caab-09d1-44b5-ae84-590ff1d218fc,Q16527140,subgenre_of,arena rock,26af3760-750a-4b5e-a699-78c87697585a,Q379033,https://www.wikidata.org/wiki/Q16527140
+,needs_identity_review,ambient,608b0471-7531-4854-a348-e698c69cb699,Q193207,subgenre_of,popular music,,Q373342,https://www.wikidata.org/wiki/Q193207
+yes,existing_genre,alternative metal,7983ff25-ddf9-411e-a7f9-6cca238bff79,Q20378,subgenre_of,metal,cc28f5aa-5e19-487c-88e1-e56b022f1fdd,Q12326776,https://www.wikidata.org/wiki/Q20378
+,needs_identity_review,alternative metal,7983ff25-ddf9-411e-a7f9-6cca238bff79,Q20378,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q20378
+yes,existing_genre,art rock,b7ef058e-6d83-4ca4-8123-9724bff4648b,Q217467,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q217467
+,existing_genre,alternative dance,8301f73c-9166-4108-bfeb-4fd22dc19083,Q2187392,subgenre_of,alternative rock,ceeaa283-5d7b-4202-8d1d-e25d116b2a18,Q11366,https://www.wikidata.org/wiki/Q2187392
+,ambiguous_identity,alternative dance,8301f73c-9166-4108-bfeb-4fd22dc19083,Q2187392,subgenre_of,club/dance music,,Q11787389,https://www.wikidata.org/wiki/Q2187392
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q221772
+,ambiguous_identity,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,subgenre_of,club/dance music,,Q11787389,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q221772
+,existing_genre,avant-garde,b1c0c2ad-e5ae-4bb6-a1be-d66e195fd2d7,Q2332751,subgenre_of,classical,6ed4e4d1-9a97-4e2c-b8df-083754f154f4,Q1583807,https://www.wikidata.org/wiki/Q2332751
+,existing_genre,acid rock,ef063b60-3206-466c-a7d8-7d317fcdf9fc,Q236932,subgenre_of,psychedelic rock,146ef761-5ad9-48b4-b0b3-483104f7da48,Q206159,https://www.wikidata.org/wiki/Q236932
+,needs_identity_review,americana,2c765e49-a12e-45eb-b628-f8b9cc0a0250,Q2407862,subgenre_of,music of north america,,Q107718737,https://www.wikidata.org/wiki/Q2407862
+yes,existing_genre,art pop,930ef127-3653-4677-9b95-ecc90c7c1a14,Q25094849,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q25094849
+,existing_genre,afrobeats,b8793fdb-bbc8-4418-a6f8-05eafbbe07ef,Q25099840,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q25099840
+,needs_identity_review,afrobeats,b8793fdb-bbc8-4418-a6f8-05eafbbe07ef,Q25099840,subgenre_of,music of west africa,,Q6942329,https://www.wikidata.org/wiki/Q25099840
+,needs_identity_review,al jeel,0f8d3ff4-8cda-42c4-b462-10352cd01606,Q2610186,subgenre_of,arabic pop,,Q624081,https://www.wikidata.org/wiki/Q2610186
+yes,existing_genre,afro trap,243975aa-1250-4429-8bd3-97080af44cf7,Q26234147,subgenre_of,trap,9a339aa8-a0e5-450c-95a7-b11517bb508f,Q2913982,https://www.wikidata.org/wiki/Q26234147
+,needs_identity_review,acid breaks,c755b4da-de34-4d64-909a-9447833315ce,Q2634010,subgenre_of,acid,,Q106528337,https://www.wikidata.org/wiki/Q2634010
+yes,existing_genre,acid breaks,c755b4da-de34-4d64-909a-9447833315ce,Q2634010,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q2634010
+,needs_identity_review,bass house,2d5cd6af-6195-4d12-9788-9a9b03ac0a12,Q27345019,subgenre_of,bass music (edm),,Q114880130,https://www.wikidata.org/wiki/Q27345019
+yes,existing_genre,bass house,2d5cd6af-6195-4d12-9788-9a9b03ac0a12,Q27345019,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q27345019
+,existing_genre,alternative folk,0b48a36c-630f-4ee7-8cf3-480e3dd8be65,Q28401204,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q28401204
+,needs_identity_review,alternative folk,0b48a36c-630f-4ee7-8cf3-480e3dd8be65,Q28401204,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q28401204
+,needs_identity_review,afro-cuban jazz,cdb11433-1ff1-4c88-be16-717567e1342f,Q3163340,subgenre_of,afro-cuban music,,Q20715191,https://www.wikidata.org/wiki/Q3163340
+yes,existing_genre,afro-cuban jazz,cdb11433-1ff1-4c88-be16-717567e1342f,Q3163340,subgenre_of,latin jazz,48095aaf-c31d-4bfc-9578-8755c71d44af,Q837389,https://www.wikidata.org/wiki/Q3163340
+,existing_genre,ambient pop,2cdcecfe-3e7c-4055-ab34-78eceabe4d9b,Q33160145,influenced_by,ambient,608b0471-7531-4854-a348-e698c69cb699,Q193207,https://www.wikidata.org/wiki/Q33160145
+,existing_genre,ambient pop,2cdcecfe-3e7c-4055-ab34-78eceabe4d9b,Q33160145,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q33160145
+,needs_identity_review,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,acid,,Q106528337,https://www.wikidata.org/wiki/Q341364
+yes,existing_genre,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q341364
+,existing_genre,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,rave,660e755a-1b66-440b-9b7c-fbcf245f4415,Q898709,https://www.wikidata.org/wiki/Q341364
+yes,existing_genre,arena rock,26af3760-750a-4b5e-a699-78c87697585a,Q379033,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q379033
+yes,existing_genre,afro house,07041357-bba4-415f-8b9b-5423ae05f907,Q388100,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q388100
+,needs_identity_review,afrobeat,fcc58a18-9326-4c92-8b29-c294d44379c3,Q388296,subgenre_of,music of west africa,,Q6942329,https://www.wikidata.org/wiki/Q388296
+,existing_genre,bachata,b413acf5-112a-4d44-a61f-9abe28f0dfac,Q40461,influenced_by,bolero,49fa872d-561c-4f8a-aea4-fbe7f67e1bd6,Q15830404,https://www.wikidata.org/wiki/Q40461
+,needs_identity_review,bachata,b413acf5-112a-4d44-a61f-9abe28f0dfac,Q40461,subgenre_of,dance music,,Q316930,https://www.wikidata.org/wiki/Q40461
+,needs_identity_review,bachata,b413acf5-112a-4d44-a61f-9abe28f0dfac,Q40461,subgenre_of,tropical music,,Q3328778,https://www.wikidata.org/wiki/Q40461
+,needs_identity_review,bachata,b413acf5-112a-4d44-a61f-9abe28f0dfac,Q40461,subgenre_of,music of the dominican republic,,Q6942370,https://www.wikidata.org/wiki/Q40461
+,needs_identity_review,alternative country,5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354,Q438476,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q438476
+yes,existing_genre,alternative country,5f9cba3d-1a9f-46cd-8c49-7ed78d1f3354,Q438476,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q438476
+yes,existing_genre,alternative hip hop,924943cd-73c8-45c0-96eb-74f2a15e5d6e,Q438503,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q438503
+,needs_identity_review,alternative hip hop,924943cd-73c8-45c0-96eb-74f2a15e5d6e,Q438503,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q438503
+,needs_identity_review,alternative hip hop,924943cd-73c8-45c0-96eb-74f2a15e5d6e,Q438503,subgenre_of,rapping,,Q6010,https://www.wikidata.org/wiki/Q438503
+yes,existing_genre,baroque pop,150eb95a-7739-4fde-a5fe-b62ca576a928,Q46046,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q46046
+,existing_genre,baroque pop,150eb95a-7739-4fde-a5fe-b62ca576a928,Q46046,influenced_by,baroque,9e44c2c9-8c44-4aa6-9de3-0f3e75b49f1b,Q8361,https://www.wikidata.org/wiki/Q46046
+,new_genre,anatolian rock,a6c36824-e5bc-4db3-b704-44941c9dcdf9,Q483740,influenced_by,turkish folk music,0b2a4765-d422-4063-9651-387c5230eaa2,Q1810546,https://www.wikidata.org/wiki/Q483740
+,needs_identity_review,anatolian rock,a6c36824-e5bc-4db3-b704-44941c9dcdf9,Q483740,subgenre_of,turkish rock,,Q98091634,https://www.wikidata.org/wiki/Q483740
+,needs_identity_review,bassline,8ae6fbbe-2dd0-432e-a176-6678f48dffb4,Q4846346,subgenre_of,bass music (edm),,Q114880130,https://www.wikidata.org/wiki/Q4846346
+yes,existing_genre,bassline,8ae6fbbe-2dd0-432e-a176-6678f48dffb4,Q4846346,subgenre_of,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,https://www.wikidata.org/wiki/Q4846346
+,needs_identity_review,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,subgenre_of,dance music,,Q316930,https://www.wikidata.org/wiki/Q4851628
+,needs_identity_review,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,subgenre_of,theatre music,,Q7777494,https://www.wikidata.org/wiki/Q4851628
+,existing_genre,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q4851628
+,needs_identity_review,baltimore club,6889a005-a736-4131-b399-510094d86db0,Q4852979,subgenre_of,east coast club,,Q107091813,https://www.wikidata.org/wiki/Q4852979
+yes,existing_genre,baltimore club,6889a005-a736-4131-b399-510094d86db0,Q4852979,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q4852979
+,existing_genre,baltimore club,6889a005-a736-4131-b399-510094d86db0,Q4852979,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q4852979
+,needs_identity_review,anarcho-punk,e12fe025-4c13-485e-a2fe-ad5bf2cd75eb,Q486365,subgenre_of,leftist music,,Q132531661,https://www.wikidata.org/wiki/Q486365
+yes,existing_genre,anarcho-punk,e12fe025-4c13-485e-a2fe-ad5bf2cd75eb,Q486365,subgenre_of,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q486365
+,existing_genre,anti-folk,19c3396c-edab-4bf7-ac53-6057788f0a48,Q574651,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q574651
+,needs_identity_review,andalusian classical,22ccf722-6f47-479c-a96f-2bc403ab98d7,Q623904,subgenre_of,arabic classical music,,Q107189715,https://www.wikidata.org/wiki/Q623904
+,needs_identity_review,andalusian classical,22ccf722-6f47-479c-a96f-2bc403ab98d7,Q623904,subgenre_of,music of north africa,,Q11400811,https://www.wikidata.org/wiki/Q623904
+,needs_identity_review,andalusian classical,22ccf722-6f47-479c-a96f-2bc403ab98d7,Q623904,subgenre_of,music of andalusia,,Q2742742,https://www.wikidata.org/wiki/Q623904
+yes,existing_genre,acoustic blues,37f85b9c-c3fc-4b5a-8545-51aeb78c8786,Q65936357,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q65936357
+yes,existing_genre,acoustic rock,00055e8b-b951-46e2-af1e-58b5624e7952,Q65936391,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q65936391
+,needs_identity_review,acoustic rock,00055e8b-b951-46e2-af1e-58b5624e7952,Q65936391,subgenre_of,acoustic music,,Q286080,https://www.wikidata.org/wiki/Q65936391
+,needs_identity_review,alternative punk,e096efc6-6c9c-4240-b627-d7bbb5e8fa2a,Q65936979,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q65936979
+,existing_genre,alternative punk,e096efc6-6c9c-4240-b627-d7bbb5e8fa2a,Q65936979,subgenre_of,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q65936979
+,existing_genre,art punk,6e105daf-c06d-431e-8e33-1b8da3e48f7e,Q659599,subgenre_of,punk,8cc9b280-230b-4a3a-b1e2-8acab0744dd3,Q25554481,https://www.wikidata.org/wiki/Q659599
+yes,existing_genre,alternative r&b,4e03fb35-d571-4111-824d-88c9f8a3d0c9,Q7118426,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q7118426
+,existing_genre,avant-garde jazz,8d901306-d4a3-436c-a1c3-75550e5b6eaf,Q790188,subgenre_of,avant-garde,b1c0c2ad-e5ae-4bb6-a1be-d66e195fd2d7,Q2332751,https://www.wikidata.org/wiki/Q790188
+yes,existing_genre,avant-garde jazz,8d901306-d4a3-436c-a1c3-75550e5b6eaf,Q790188,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q790188
+,needs_identity_review,baroque,9e44c2c9-8c44-4aa6-9de3-0f3e75b49f1b,Q8361,subgenre_of,music of europe,,Q3328676,https://www.wikidata.org/wiki/Q8361
+yes,existing_genre,baroque,9e44c2c9-8c44-4aa6-9de3-0f3e75b49f1b,Q8361,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q8361
+,existing_genre,afroswing,52349b68-9cad-496e-8785-00d53f410246,Q85740017,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q85740017
+,existing_genre,avant-garde pop,0e7a3c6a-4fbc-4b66-8201-9196032768ac,Q9162904,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q9162904
+,needs_identity_review,alternative pop,d3ebe947-7c03-43f5-b333-09379881b0f6,Q95469495,subgenre_of,alternative music,,Q1695023,https://www.wikidata.org/wiki/Q95469495
+yes,existing_genre,alternative pop,d3ebe947-7c03-43f5-b333-09379881b0f6,Q95469495,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q95469495
+yes,existing_genre,abstract hip hop,e009a9c2-c20c-40d9-9bb6-4e098676ea9c,Q98528482,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q98528482

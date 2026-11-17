@@ -1,0 +1,14 @@
+approved,status,source_name,source_mbid,source_qid,relationship_type,target_name,target_mbid,target_qid,source_url
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q221772
+,ambiguous_identity,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,subgenre_of,club/dance music,,Q11787389,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q221772
+yes,existing_genre,acid rock,ef063b60-3206-466c-a7d8-7d317fcdf9fc,Q236932,subgenre_of,psychedelic rock,146ef761-5ad9-48b4-b0b3-483104f7da48,Q206159,https://www.wikidata.org/wiki/Q236932
+,needs_identity_review,acid breaks,c755b4da-de34-4d64-909a-9447833315ce,Q2634010,subgenre_of,acid,,Q106528337,https://www.wikidata.org/wiki/Q2634010
+yes,existing_genre,acid breaks,c755b4da-de34-4d64-909a-9447833315ce,Q2634010,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q2634010
+,needs_identity_review,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,acid,,Q106528337,https://www.wikidata.org/wiki/Q341364
+yes,existing_genre,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q341364
+,existing_genre,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,rave,660e755a-1b66-440b-9b7c-fbcf245f4415,Q898709,https://www.wikidata.org/wiki/Q341364
+yes,existing_genre,abstract hip hop,e009a9c2-c20c-40d9-9bb6-4e098676ea9c,Q98528482,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q98528482
