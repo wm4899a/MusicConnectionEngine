@@ -1,15 +1,15 @@
-from data_pipeline.musicbrainz_client import (
+from data_pipeline.clients.musicbrainz_client import (
     get_artist_albums,
     get_album_details
 )
-from data_pipeline.import_artists import (
+from data_pipeline.artists.import_artists import (
     parse_musicbrainz_date,
     import_artist
 )
 from database.connection import get_connection
 import argparse
 from psycopg.types.json import Jsonb
-from data_pipeline.import_genres import import_album_genres
+from data_pipeline.genres.import_genres import import_album_genres
 
 
 def extract_albums(artist_musicbrainz_id):

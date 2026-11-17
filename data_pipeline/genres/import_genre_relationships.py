@@ -1,5 +1,5 @@
 from database.connection import get_connection
-from data_pipeline.import_genres import normalize_genre_name
+from data_pipeline.genres.import_genres import normalize_genre_name
 
 VALID_RELATIONSHIP_TYPES = {
     "subgenre_of",

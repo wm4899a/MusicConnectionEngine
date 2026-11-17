@@ -1,4 +1,4 @@
-from data_pipeline.import_genres import (
+from data_pipeline.genres.import_genres import (
     extract_album_genres,
     normalize_genre_name,
     load_genre
@@ -53,7 +53,7 @@ def test_load_genre_rejects_conflicting_ids():
     existing_id = "a394e4ba-1fff-4fca-a2e8-30e789a8b6e8"
 
     with patch(
-        "data_pipeline.import_genres.get_connection"
+        "data_pipeline.genres.import_genres.get_connection"
     ) as mock_connection:
         mock_cursor = MagicMock()
 
@@ -96,7 +96,7 @@ def test_load_genre_reuses_existing_musicbrainz_id():
     }
 
     with patch(
-        "data_pipeline.import_genres.get_connection"
+        "data_pipeline.genres.import_genres.get_connection"
     ) as mock_connection:
         mock_cursor = MagicMock()
 

@@ -1,7 +1,6 @@
-
 from unittest.mock import MagicMock, patch
 
-from data_pipeline.import_albums import (
+from data_pipeline.albums.import_albums import (
     get_database_artist_id,
     link_album_credits,
     save_album_source
@@ -9,7 +8,7 @@ from data_pipeline.import_albums import (
 
 
 def test_get_database_artist_id():
-    with patch("data_pipeline.import_albums.get_connection") as mock_connection:
+    with patch("data_pipeline.albums.import_albums.get_connection") as mock_connection:
         mock_cursor = MagicMock()
         mock_cursor.fetchone.return_value = (5,)
 
@@ -24,7 +23,7 @@ def test_get_database_artist_id():
 
 
 def test_get_database_artist_id_not_found():
-    with patch("data_pipeline.import_albums.get_connection") as mock_connection:
+    with patch("data_pipeline.albums.import_albums.get_connection") as mock_connection:
         mock_cursor = MagicMock()
         mock_cursor.fetchone.return_value = None
 
@@ -53,15 +52,15 @@ def test_link_album_credits_imports_missing_artist():
 
     with (
         patch(
-            "data_pipeline.import_albums.get_database_artist_id",
+            "data_pipeline.albums.import_albums.get_database_artist_id",
             return_value=None
         ),
         patch(
-            "data_pipeline.import_albums.import_artist",
+            "data_pipeline.albums.import_albums.import_artist",
             return_value=6
         ) as mock_import,
         patch(
-            "data_pipeline.import_albums.link_artist_album"
+            "data_pipeline.albums.import_albums.link_artist_album"
         ) as mock_link
     ):
         result = link_album_credits(
@@ -98,15 +97,15 @@ def test_link_album_credits_handles_failed_artist_import():
 
     with (
         patch(
-            "data_pipeline.import_albums.get_database_artist_id",
+            "data_pipeline.albums.import_albums.get_database_artist_id",
             return_value=None
         ),
         patch(
-            "data_pipeline.import_albums.import_artist",
+            "data_pipeline.albums.import_albums.import_artist",
             return_value=None
         ) as mock_import,
         patch(
-            "data_pipeline.import_albums.link_artist_album"
+            "data_pipeline.albums.import_albums.link_artist_album"
         ) as mock_link
     ):
         result = link_album_credits(
@@ -130,7 +129,7 @@ def test_save_album_source_uses_duplicate_check():
     }
 
     with patch(
-        "data_pipeline.import_albums.get_connection"
+        "data_pipeline.albums.import_albums.get_connection"
     ) as mock_connection:
         mock_cursor = MagicMock()
 

@@ -7,7 +7,7 @@ into the Music Connection Engine database.
 import argparse
 
 from database.connection import get_connection
-from data_pipeline.wikidata_client import get_artist_historical_data
+from data_pipeline.clients.wikidata_client import get_artist_historical_data
 
 
 def import_artist_wikidata_facts(artist_id):

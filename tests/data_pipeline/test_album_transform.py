@@ -1,4 +1,4 @@
-from data_pipeline.import_albums import transform_album
+from data_pipeline.albums.import_albums import transform_album
 
 def test_transform_album_full_date():
     album = {

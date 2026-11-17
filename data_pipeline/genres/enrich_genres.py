@@ -222,7 +222,7 @@ def load_existing_genre_reviews(input_file):
 
 def export_genre_enrichment_review(
     limit=25,
-    output_file="data_pipeline/genre_enrichment_review.csv",
+    output_file="data_pipeline/data/genres/genre_enrichment_review.csv",
     request_delay=5
 ):
     """
@@ -379,7 +379,7 @@ def export_genre_enrichment_review(
 
 
 def import_approved_genre_descriptions(
-    input_file="data_pipeline/genre_enrichment_review.csv"
+    input_file="data_pipeline/data/genres/genre_enrichment_review.csv"
 ):
     """
     Import approved descriptions from a reviewed CSV.

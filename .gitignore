@@ -27,3 +27,6 @@ htmlcov/
 
 # Archived verification reports
 data_pipeline/archive/
+
+# Generated application and import logs
+*.log

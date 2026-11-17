@@ -4,7 +4,7 @@ from pathlib import Path
 from database.connection import get_connection
 
 from collections import defaultdict
-from data_pipeline.verify_artist_manifest import (
+from data_pipeline.artists.verify_artist_manifest import (
     normalize_artist_name,
     read_artist_manifest
 )
@@ -192,7 +192,7 @@ if __name__ == "__main__":
     print(f"Known artists: {len(artists) - len(remaining_candidates)}")
     print(f"Remaining candidates: {len(remaining_candidates)}")
 
-    output_path = Path("data_pipeline/incoming/artist_candidates.csv")
+    output_path = Path("data_pipeline/data/artists/incoming/artist_candidates.csv")
 
     with output_path.open("w", encoding="utf-8", newline="") as file:
         writer = csv.writer(file)

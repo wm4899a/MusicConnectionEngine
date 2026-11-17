@@ -1,6 +1,6 @@
 import csv
 from database.connection import get_connection
-from data_pipeline.import_genre_relationships import (
+from data_pipeline.genres.import_genre_relationships import (
     validate_relationship,
     insert_genre_relationship
 )

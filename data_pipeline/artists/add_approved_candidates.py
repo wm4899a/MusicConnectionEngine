@@ -3,8 +3,8 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 
-manifest_path = BASE / "artist_manifest.csv"
-approvals_path = BASE / "incoming" / "artist_candidates_approvals.csv"
+manifest_path = BASE / "data" / "artists" / "artist_manifest.csv"
+approvals_path = BASE / "data" / "artists" / "incoming" / "artist_candidates_approvals.csv"
 
 with manifest_path.open(encoding="utf-8", newline="") as file:
     reader = csv.DictReader(file)

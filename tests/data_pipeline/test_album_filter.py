@@ -1,4 +1,4 @@
-from data_pipeline.import_albums import filter_album_candidates
+from data_pipeline.albums.import_albums import filter_album_candidates
 
 
 def test_filter_excludes_compilations_by_default():

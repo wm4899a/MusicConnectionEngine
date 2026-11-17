@@ -1,6 +1,6 @@
-from data_pipeline.musicbrainz_client import get_artist_details
+from data_pipeline.clients.musicbrainz_client import get_artist_details
 from datetime import date
-from data_pipeline.wikidata_client import (
+from data_pipeline.clients.wikidata_client import (
     find_artist_by_musicbrainz_id,
     verify_musicbrainz_match,
     get_entity_details

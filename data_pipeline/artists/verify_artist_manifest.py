@@ -6,11 +6,11 @@ import json
 import argparse
 from collections import Counter
 
-from data_pipeline.musicbrainz_client import search_artist
+from data_pipeline.clients.musicbrainz_client import search_artist
 
 
 MANIFEST_PATH = (
-    Path(__file__).resolve().parent / "artist_manifest.csv"
+    Path(__file__).resolve().parent / "data" / "artists" / "artist_manifest.csv"
 )
 
 
@@ -151,7 +151,7 @@ def classify_artist_candidates(artist_name, candidates):
         return "strong_candidate", match
 
     return "needs_review", match
-from data_pipeline.musicbrainz_client import get_artist_details
+from data_pipeline.clients.musicbrainz_client import get_artist_details
 
 
 def inspect_artist_identity(candidate):

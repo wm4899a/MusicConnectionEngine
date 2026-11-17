@@ -1,5 +1,4 @@
-
-from data_pipeline.import_albums import extract_artist_credits
+from data_pipeline.albums.import_albums import extract_artist_credits
 
 
 def test_extract_multiple_artist_credits():

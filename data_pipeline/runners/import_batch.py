@@ -1,8 +1,8 @@
 import argparse
 import csv
 from pathlib import Path
-from data_pipeline.import_artists import import_artist
-from data_pipeline.import_albums import (
+from data_pipeline.artists.import_artists import import_artist
+from data_pipeline.albums.import_albums import (
     import_album_batch,
     get_database_artist_id,
     get_existing_album_mbids,
@@ -11,7 +11,12 @@ from data_pipeline.import_albums import (
 )
 from database.connection import get_connection
 
-MANIFEST_PATH = Path(__file__).resolve().parent / "artist_manifest.csv"
+MANIFEST_PATH = (
+    Path(__file__).resolve().parent.parent
+    / "data"
+    / "artists"
+    / "artist_manifest.csv"
+)
 
 PILOT_ARTISTS = {
     "Asha Puthli",
