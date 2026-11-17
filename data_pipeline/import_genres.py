@@ -1,6 +1,4 @@
-
 from database.connection import get_connection
-
 
 def normalize_genre_name(name):
     """Normalize genre names for consistent database storage."""

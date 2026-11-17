@@ -1,5 +1,6 @@
 from flask import Flask, jsonify, render_template, request
 
+from app.album_recommendations import get_album_recommendations
 from app.graph_builder import build_artist_graph
 from app.graph_traversal import find_connection_details
 from database.connection import get_connection
@@ -121,3 +122,23 @@ def geography_country_artists(country_code):
     artists = get_artists_by_country(country_code.upper())
 
     return jsonify(artists)
+
+@app.get("/api/albums/<int:album_id>/similar")
+def similar_albums(album_id):
+    """Return similar albums with genre explanations."""
+
+    k = request.args.get("k", default=5, type=int)
+
+    if k < 1 or k > 20:
+        return jsonify({
+            "error": "k must be between 1 and 20."
+        }), 400
+
+    result = get_album_recommendations(album_id, k=k)
+
+    if result is None:
+        return jsonify({
+            "error": f"Album {album_id} was not found in the recommendation dataset."
+        }), 404
+
+    return jsonify(result)

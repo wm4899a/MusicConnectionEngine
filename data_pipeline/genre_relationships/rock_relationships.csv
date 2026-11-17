@@ -1,0 +1,6 @@
+source_genre,target_genre,relationship_type,source_name,source_url
+
+psychedelic rock,rock,subgenre_of,AllMusic,https://www.allmusic.com/subgenre/psychedelic-garage-ma0000002800
+hard rock,rock,subgenre_of,AllMusic,https://www.allmusic.com/subgenre/hard-rock-ma0000002636
+progressive rock,rock,subgenre_of,AllMusic,https://www.allmusic.com/style/prog-rock-ma0000002798
+garage rock,rock,subgenre_of,Historical Dictionary of Popular Music,https://users.iit.demokritos.gr/~k.palaiologos/thymeli/pdf_files/Rowman%20%26%20Littlefield%20-%20Historical%20Dictionary%20of%20Popular%20Music.pdf

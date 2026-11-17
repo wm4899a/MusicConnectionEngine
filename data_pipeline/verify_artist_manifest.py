@@ -24,12 +24,37 @@ def read_artist_manifest():
         reader = csv.DictReader(file)
         return list(reader)
 
+def read_artist_candidates(file_path):
+    """Read unverified artists from a candidate CSV."""
+
+    path = Path(file_path)
+
+    with path.open("r", encoding="utf-8-sig", newline="") as file:
+        reader = csv.DictReader(file)
+
+        if not reader.fieldnames or "original_name" not in reader.fieldnames:
+            raise ValueError("Candidate CSV must contain 'original_name'.")
+
+        return [
+            {
+                "original_name": row["original_name"].strip(),
+                "matched_name": "",
+                "musicbrainz_id": "",
+                "status": "pending",
+                "review_notes": ""
+            }
+            for row in reader
+            if (row.get("original_name") or "").strip()
+        ]
+
 ARTIST_SEARCH_ALIASES = {
     "Cripsy + Co.": ["Crispy & Co."],
     "King Kurtis": ["King Curtis"],
     "Fairuz": ["فيروز"],
     "The Lijadu Sisters": ["Lijadu Sisters"],
     "Ice": ["Ice"],
+    "1986 OMEGA TRIBE": ["Omega Tribe", "オメガトライブ"],
+    "24 Carat Black": ["24-Carat Black", "The 24-Carat Black"],
 }
 
 def find_artist_candidates(artist_name):
@@ -150,10 +175,14 @@ def inspect_artist_identity(candidate):
         "disambiguation": details.get("disambiguation")
     }
 
-def inspect_strong_candidates(limit=5):
+def inspect_strong_candidates(limit=5, candidate_file=None):
     """Inspect and cache identity details for strong candidates."""
 
-    report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
+    if candidate_file:
+        candidate_path = Path(candidate_file)
+        report_path = candidate_path.with_name("artist_candidates_verification.csv")
+    else:
+        report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
 
     with report_path.open("r", encoding="utf-8", newline="") as file:
         reader = csv.DictReader(file)
@@ -250,10 +279,14 @@ def preview_pending_artists(limit=5):
 
         processed += 1
 
-def generate_verification_report(limit=None):
+def generate_verification_report(limit=None, candidate_file=None):
     """Update the persistent verification report without duplicates."""
 
-    report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
+    if candidate_file:
+        candidate_path = Path(candidate_file)
+        report_path = candidate_path.with_name("artist_candidates_verification.csv")
+    else:
+        report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
 
     fieldnames = [
         "original_name",
@@ -276,7 +309,11 @@ def generate_verification_report(limit=None):
             for row in csv.DictReader(file):
                 records[row["original_name"]] = row
 
-    artists = read_artist_manifest()
+    artists = (
+        read_artist_candidates(candidate_file)
+        if candidate_file
+        else read_artist_manifest()
+    )
     processed = 0
 
     def save_report():
@@ -314,9 +351,11 @@ def generate_verification_report(limit=None):
 
         if existing:
             unchanged = existing.get("searched_name") == searched_name
-            successful = existing.get("classification") != "api_error"
+            classification = existing.get("classification")
 
-            if unchanged and successful:
+            completed = classification != "api_error"
+
+            if unchanged and completed:
                 continue
 
         if limit is not None and processed >= limit:
@@ -485,11 +524,16 @@ def preview_approval_candidates():
 
     print(f"\nTotal eligible: {len(eligible)}")
 
-def export_approval_candidates():
+def export_approval_candidates(candidate_file=None):
     """Export preliminary candidates for review without approving them."""
 
-    report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
-    output_path = MANIFEST_PATH.parent / "artist_approval_candidates.csv"
+    if candidate_file:
+        candidate_path = Path(candidate_file)
+        report_path = candidate_path.with_name("artist_candidates_verification.csv")
+        output_path = candidate_path.with_name("artist_candidates_approvals.csv")
+    else:
+        report_path = MANIFEST_PATH.parent / "artist_verification_report.csv"
+        output_path = MANIFEST_PATH.parent / "artist_approval_candidates.csv"
 
     with report_path.open("r", encoding="utf-8", newline="") as file:
         records = list(csv.DictReader(file))
@@ -646,6 +690,62 @@ def auto_approve_candidates(preview=True):
     print(f"Automatically approved: {len(eligible)}")
     print("Run --apply-approvals to update the artist manifest.")
 
+def approve_candidate_batch(candidate_file):
+    """Approve candidates whose saved identity evidence passes validation."""
+
+    candidate_path = Path(candidate_file)
+    approval_path = candidate_path.with_name("artist_candidates_approvals.csv")
+    report_path = candidate_path.with_name("artist_candidates_verification.csv")
+
+    with report_path.open("r", encoding="utf-8", newline="") as file:
+        reports = {
+            row["original_name"]: row
+            for row in csv.DictReader(file)
+        }
+
+    with approval_path.open("r", encoding="utf-8", newline="") as file:
+        reader = csv.DictReader(file)
+        fieldnames = reader.fieldnames
+        approvals = list(reader)
+
+    eligible = 0
+
+    for row in approvals:
+        report = reports.get(row["original_name"])
+
+        if not report or report["classification"] != "strong_candidate":
+            continue
+
+        details = json.loads(report.get("identity_details") or "{}")
+
+        valid = (
+            row["review_status"] == "pending"
+            and details.get("musicbrainz_id") == row["musicbrainz_id"]
+            and normalize_artist_name(details.get("name") or "")
+            == normalize_artist_name(row["matched_name"])
+            and any([
+                details.get("country"),
+                details.get("begin_date"),
+                details.get("disambiguation")
+            ])
+        )
+
+        if valid:
+            row["review_status"] = "approved"
+            eligible += 1
+
+    temporary_path = approval_path.with_suffix(".tmp")
+
+    with temporary_path.open("w", encoding="utf-8", newline="") as file:
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(approvals)
+
+    temporary_path.replace(approval_path)
+
+    print(f"Newly approved artists: {eligible}")
+    print(f"Approval file updated: {approval_path}")
+
 def apply_approved_artists():
     """Transfer approved MusicBrainz IDs into the artist manifest."""
 
@@ -775,12 +875,25 @@ if __name__ == "__main__":
         help="Automatically approve high-confidence pending artists"
     )
 
+    parser.add_argument(
+        "--candidate-file",
+        type=str,
+        default=None,
+        help="Optional CSV of unverified artist candidates"
+    )
+
     args = parser.parse_args()
 
     if args.report:
-        generate_verification_report(limit=args.limit)
+        generate_verification_report(
+            limit=args.limit,
+            candidate_file=args.candidate_file
+        )
     elif args.inspect:
-        inspect_strong_candidates(limit=args.limit)
+        inspect_strong_candidates(
+            limit=args.limit,
+            candidate_file=args.candidate_file
+        )
     elif args.summary:
         show_verification_summary()
     elif args.limited:
@@ -788,7 +901,7 @@ if __name__ == "__main__":
     elif args.approval_preview:
         preview_approval_candidates()
     elif args.export_approvals:
-        export_approval_candidates()
+        export_approval_candidates(candidate_file=args.candidate_file)
     elif args.apply_approvals:
         apply_approved_artists()
     elif args.auto_approve_preview:

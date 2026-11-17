@@ -70,7 +70,8 @@ def run_batch(
     pilot=False,
     album_limit=5,
     new_only=False,
-    new_albums_only=False
+    new_albums_only=False,
+    artists_only=False
 ):
     """Import verified artists and their albums."""
 
@@ -116,12 +117,15 @@ def run_batch(
             if artist_id is None:
                 raise RuntimeError("Artist import failed.")
 
-            imported = import_album_batch(
-                artist_musicbrainz_id=mbid,
-                limit=album_limit,
-                include_compilations=False,
-                new_only=new_albums_only
-            )
+            if artists_only:
+                imported = 0
+            else:
+                imported = import_album_batch(
+                    artist_musicbrainz_id=mbid,
+                    limit=album_limit,
+                    include_compilations=False,
+                    new_only=new_albums_only
+                )
 
             albums_processed += imported
 
@@ -245,6 +249,12 @@ if __name__ == "__main__":
     )
 
     parser.add_argument(
+        "--artists-only",
+        action="store_true",
+        help="Import artists without importing their albums"
+    )
+
+    parser.add_argument(
         "--new-albums-only",
         action="store_true",
         help="Import only albums not already in PostgreSQL"
@@ -276,7 +286,8 @@ if __name__ == "__main__":
             pilot=args.pilot,
             album_limit=args.album_limit,
             new_only=args.new_only,
-            new_albums_only=args.new_albums_only
+            new_albums_only=args.new_albums_only,
+            artists_only=args.artists_only
         )
     elif args.coverage:
         show_album_coverage()
