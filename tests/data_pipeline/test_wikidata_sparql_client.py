@@ -19,7 +19,8 @@ def test_build_genre_identity_query():
     assert "7dc2b20f-3953-4874-b9bf-41b8ba06d20c" in query
     assert "54c01942-22fd-4184-9877-1db0089b18f1" in query
     assert "wdt:P8052" in query
-    assert "SELECT ?genre ?genreLabel ?mbid" in query
+    assert "SELECT ?genre ?mbid" in query
+    assert "SERVICE wikibase:label" not in query
 
 def test_find_genres_by_musicbrainz_ids():
     mbid = "7dc2b20f-3953-4874-b9bf-41b8ba06d20c"
