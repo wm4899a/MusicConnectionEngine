@@ -1,8 +1,10 @@
 from flask import Flask, jsonify, render_template, request
 
+from app.album_details import get_album_details
 from app.album_recommendations import get_album_recommendations
 from app.graph_builder import build_artist_graph
 from app.graph_traversal import find_connection_details
+from app.artist_profiles import get_artist_profile
 from database.connection import get_connection
 from app.geography import (
     get_country_statistics,
@@ -38,6 +40,23 @@ def artist_exists(artist_name):
 def index():
     return render_template("index.html")
 
+@app.get("/api/artists/<artist_name>/profile")
+def artist_profile(artist_name):
+    """Return artist metadata and linked albums."""
+
+    artist_name = artist_name.strip()
+
+    if not artist_name or len(artist_name) > 120:
+        return jsonify({"error": "Invalid artist name."}), 400
+
+    profile = get_artist_profile(artist_name)
+
+    if profile is None:
+        return jsonify({
+            "error": f"Artist '{artist_name}' was not found."
+        }), 404
+
+    return jsonify(profile)
 
 @app.route("/api/artists/<artist_name>/graph")
 def get_artist_graph(artist_name):
@@ -142,3 +161,16 @@ def similar_albums(album_id):
         }), 404
 
     return jsonify(result)
+
+@app.get("/api/albums/<int:album_id>")
+def album_details(album_id):
+    """Return album metadata, artists, and genres."""
+
+    album = get_album_details(album_id)
+
+    if album is None:
+        return jsonify({
+            "error": f"Album {album_id} was not found."
+        }), 404
+
+    return jsonify(album)

@@ -50,6 +50,140 @@ async function loadConnectionPath(start, target) {
     return fetchJSON(`/api/connections/path?${params}`);
 }
 
+// --------------------------------------------------
+// ARTIST PROFILES
+// --------------------------------------------------
+
+async function showArtistProfile(artistName) {
+    const profileSection = document.getElementById("artist-profile");
+    const profileName = document.getElementById("profile-name");
+    const profileDetails = document.getElementById("profile-details");
+    const profileAlbums = document.getElementById("profile-albums");
+
+    document.getElementById("album-details").hidden = true;
+    profileName.textContent = artistName;
+    profileDetails.textContent = "Loading artist information...";
+    profileAlbums.replaceChildren();
+
+    try {
+        const profile = await fetchJSON(
+            `/api/artists/${encodeURIComponent(artistName)}/profile`
+        );
+
+        profileName.textContent = profile.name;
+        profileDetails.replaceChildren();
+
+        const details = [
+            ["Type", profile.artist_type],
+            ["Country", profile.country],
+            ["Region", profile.region],
+            ["Begin Date", profile.begin_date],
+            ["End Date", profile.end_date],
+            ["Description", profile.description]
+        ];
+
+        details.forEach(([label, value]) => {
+            if (!value) return;
+
+            const paragraph = document.createElement("p");
+            paragraph.textContent = `${label}: ${value}`;
+            profileDetails.appendChild(paragraph);
+        });
+
+        profile.albums.forEach(album => {
+            const item = document.createElement("li");
+            const button = document.createElement("button");
+
+            button.type = "button";
+            button.className = "album-link";
+
+            button.textContent = album.release_date
+                ? `${album.title} (${album.release_date.slice(0, 4)})`
+                : album.title;
+
+            button.addEventListener("click", () => {
+                showAlbumDetails(album.album_id);
+            });
+
+            item.appendChild(button);
+            profileAlbums.appendChild(item);
+        });
+
+        if (profile.albums.length === 0) {
+            const item = document.createElement("li");
+            item.textContent = "No albums currently recorded.";
+            profileAlbums.appendChild(item);
+        }
+
+    } catch (error) {
+        profileDetails.textContent = error.message;
+        console.error(error);
+    }
+}
+
+// --------------------------------------------------
+// ALBUM DETAILS
+// --------------------------------------------------
+
+async function showAlbumDetails(albumId) {
+    const albumSection = document.getElementById("album-details");
+    const albumTitle = document.getElementById("album-title");
+    const albumMetadata = document.getElementById("album-metadata");
+    const albumArtists = document.getElementById("album-artists");
+    const albumGenres = document.getElementById("album-genres");
+
+    albumSection.hidden = false;
+    albumTitle.textContent = "Loading album...";
+    albumMetadata.replaceChildren();
+    albumArtists.replaceChildren();
+    albumGenres.replaceChildren();
+
+    try {
+        const album = await fetchJSON(`/api/albums/${albumId}`);
+
+        albumTitle.textContent = album.title;
+
+        const details = [
+            ["Release Date", album.release_date],
+            ["Release Type", album.primary_type],
+            ["Country", album.country],
+            ["City or Scene", album.city_or_scene],
+            ["Sonic Description", album.sonic_description],
+            ["Notes", album.notes]
+        ];
+
+        details.forEach(([label, value]) => {
+            if (!value) return;
+
+            const paragraph = document.createElement("p");
+            paragraph.textContent = `${label}: ${value}`;
+            albumMetadata.appendChild(paragraph);
+        });
+
+        album.artists.forEach(artist => {
+            const item = document.createElement("li");
+            item.textContent = artist.name;
+            albumArtists.appendChild(item);
+        });
+
+        album.genres.forEach(genre => {
+            const item = document.createElement("li");
+            item.textContent = genre.name;
+            albumGenres.appendChild(item);
+        });
+
+        if (album.genres.length === 0) {
+            const item = document.createElement("li");
+            item.textContent = "No genres currently recorded.";
+            albumGenres.appendChild(item);
+        }
+
+    } catch (error) {
+        albumTitle.textContent = "Unable to load album";
+        albumMetadata.textContent = error.message;
+        console.error(error);
+    }
+}
 
 // --------------------------------------------------
 // GRAPH LAYOUT
@@ -209,6 +343,8 @@ function drawGraph(graphData, layout = "network") {
             `${node.label} | Relationships: ` +
             (descriptions.join(", ") || "None recorded")
         );
+
+        showArtistProfile(node.label);
     });
 
     // Draw artist labels.
