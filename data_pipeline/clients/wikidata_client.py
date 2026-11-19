@@ -50,15 +50,15 @@ def get_entity_labels(entity_ids):
         "action": "wbgetentities",
         "ids": "|".join(entity_ids),
         "props": "labels",
-        "languages": "en",
-        "format": "json"
+        "languages": "en|mul",
+        "format": "json",
     }
 
     response = requests.get(
         BASE_URL,
         headers=HEADERS,
         params=params,
-        timeout=15
+        timeout=15,
     )
 
     response.raise_for_status()
@@ -67,14 +67,14 @@ def get_entity_labels(entity_ids):
     labels = {}
 
     for entity_id, entity in data.get("entities", {}).items():
-        labels[entity_id] = (
-            entity.get("labels", {})
-            .get("en", {})
-            .get("value", "Unknown")
-        )
+        entity_labels = entity.get("labels", {})
+
+        english = entity_labels.get("en", {}).get("value")
+        multilingual = entity_labels.get("mul", {}).get("value")
+
+        labels[entity_id] = english or multilingual or "Unknown"
 
     return labels
-
 
 def find_artist_by_musicbrainz_id(musicbrainz_id):
     params = {
