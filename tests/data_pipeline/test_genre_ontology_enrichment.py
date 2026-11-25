@@ -64,3 +64,92 @@ def test_candidates_distinguish_known_and_new_genres():
     ]  # sorted by target QID Q100, Q88, Q99
     assert all(row["approved"] == "" for row in rows)
     assert rows[1]["relationship_type"] == "subgenre_of"
+
+def test_relationship_discovery_resumes_from_checkpoint(tmp_path):
+    from unittest.mock import patch
+
+    from data_pipeline.runners.enrich_genre_ontology import (
+        discover_relationships_resumable,
+        save_checkpoint,
+        load_checkpoint,
+    )
+
+    checkpoint_path = tmp_path / "checkpoint.json"
+
+    existing_relationship = {
+        "source_qid": "Q100",
+        "target_qid": "Q200",
+        "property_id": "P279",
+    }
+
+    save_checkpoint(checkpoint_path, {
+        "completed_ids": ["Q100"],
+        "relationships": [existing_relationship],
+    })
+
+    module = "data_pipeline.runners.enrich_genre_ontology"
+
+    with patch(
+        f"{module}.find_genre_relationships_by_wikidata_ids",
+        return_value=[],
+    ) as mock_discover:
+        results = discover_relationships_resumable(
+            ["Q100", "Q200"],
+            checkpoint_path=checkpoint_path,
+            batch_size=25,
+        )
+
+    mock_discover.assert_called_once_with(
+        ["Q200"],
+        batch_size=25,
+    )
+
+    assert results == [existing_relationship]
+
+    checkpoint = load_checkpoint(checkpoint_path)
+
+    assert set(checkpoint["completed_ids"]) == {
+        "Q100", "Q200"
+    }
+
+def test_discovery_preserves_progress_after_failure(tmp_path):
+    import pytest
+    import requests
+    from unittest.mock import patch
+
+    from data_pipeline.runners.enrich_genre_ontology import (
+        discover_relationships_resumable,
+        load_checkpoint,
+    )
+
+    checkpoint_path = tmp_path / "checkpoint.json"
+
+    relationship = {
+        "source_qid": "Q100",
+        "target_qid": "Q200",
+        "property_id": "P279",
+    }
+
+    module = "data_pipeline.runners.enrich_genre_ontology"
+
+    with (
+        patch(
+            f"{module}.find_genre_relationships_by_wikidata_ids",
+            side_effect=[
+                [relationship],
+                requests.exceptions.HTTPError("502 Bad Gateway"),
+            ],
+        ),
+        patch(f"{module}.time.sleep"),
+    ):
+        with pytest.raises(requests.exceptions.HTTPError):
+            discover_relationships_resumable(
+                ["Q100", "Q200"],
+                checkpoint_path=checkpoint_path,
+                batch_size=1,
+            )
+
+    checkpoint = load_checkpoint(checkpoint_path)
+
+    assert checkpoint["completed_ids"] == ["Q100"]
+    assert checkpoint["relationships"] == [relationship]

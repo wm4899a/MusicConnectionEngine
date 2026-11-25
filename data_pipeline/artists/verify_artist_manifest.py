@@ -10,7 +10,10 @@ from data_pipeline.clients.musicbrainz_client import search_artist
 
 
 MANIFEST_PATH = (
-    Path(__file__).resolve().parent / "data" / "artists" / "artist_manifest.csv"
+    Path(__file__).resolve().parent.parent
+    / "data"
+    / "artists"
+    / "artist_manifest.csv"
 )
 
 

@@ -8,6 +8,8 @@ const pathForm = document.getElementById("path-search-form");
 const networkButton = document.getElementById("network-mode");
 const pathButton = document.getElementById("path-mode");
 const geographyButton = document.getElementById("geography-mode");
+const historyButton = document.getElementById("history-mode");
+const historySection = document.getElementById("history-container");
 const geographySection = document.getElementById("geography-container");
 const artistGraphSection = document.querySelector(
     "#graph"
@@ -60,7 +62,10 @@ async function showArtistProfile(artistName) {
     const profileDetails = document.getElementById("profile-details");
     const profileAlbums = document.getElementById("profile-albums");
 
+    activeAlbumRequest++;
     document.getElementById("album-details").hidden = true;
+
+    profileSection.hidden = false;
     profileName.textContent = artistName;
     profileDetails.textContent = "Loading artist information...";
     profileAlbums.replaceChildren();
@@ -125,12 +130,221 @@ async function showArtistProfile(artistName) {
 // ALBUM DETAILS
 // --------------------------------------------------
 
+async function loadAlbumRecommendations(albumId, requestId) {
+    const status = document.getElementById(
+        "recommendation-status"
+    );
+
+    const results = document.getElementById(
+        "recommendation-results"
+    );
+
+    try {
+        const data = await fetchJSON(
+            `/api/albums/${albumId}/similar?k=10`
+        );
+
+        if (requestId !== activeAlbumRequest) return;
+
+        results.replaceChildren();
+
+        if (data.recommendations.length === 0) {
+            status.textContent = "No similar albums found.";
+            return;
+        }
+
+        status.textContent =
+            `${data.recommendations.length} similar albums found.`;
+
+        data.recommendations.forEach(recommendation => {
+            const card = document.createElement("div");
+            card.className = "recommendation-card";
+
+            const header = document.createElement("div");
+            header.className = "recommendation-header";
+
+            const title = document.createElement("button");
+            title.type = "button";
+            title.className = "album-link";
+            title.textContent = recommendation.title;
+
+            title.addEventListener("click", () => {
+                showAlbumDetails(recommendation.album_id);
+            });
+
+            const score = document.createElement("span");
+            score.className = "recommendation-score";
+            score.textContent =
+                `${(recommendation.similarity * 100).toFixed(1)}%`;
+
+                        const artwork = document.createElement("div");
+            artwork.className = "recommendation-artwork";
+
+            const placeholder = document.createElement("span");
+            placeholder.textContent = "No artwork";
+
+            artwork.appendChild(placeholder);
+
+            if (recommendation.cover_art_url) {
+                const image = document.createElement("img");
+
+                image.alt = `Cover artwork for ${recommendation.title}`;
+                image.loading = "lazy";
+                image.hidden = true;
+
+                image.onload = () => {
+                    image.hidden = false;
+                    placeholder.hidden = true;
+                };
+
+                image.onerror = () => {
+                    image.hidden = true;
+                    placeholder.hidden = false;
+                };
+
+                image.src = recommendation.cover_art_url;
+
+                artwork.appendChild(image);
+            }
+
+            const albumInfo = document.createElement("div");
+            albumInfo.className = "recommendation-info";
+
+            albumInfo.appendChild(title);
+
+            header.appendChild(artwork);
+            header.appendChild(albumInfo);
+            header.appendChild(score);
+
+            card.appendChild(header);
+
+            const details = document.createElement("details");
+            details.className = "recommendation-explanation";
+
+            const summary = document.createElement("summary");
+            summary.textContent = "Why are these albums connected?";
+
+            details.appendChild(summary);
+
+            const explanationList = document.createElement("ul");
+
+            const connectionLabels = {
+                direct: "Shared genre",
+                hierarchical: "Genre ancestry",
+                influence: "Musical influence"
+            };
+
+            recommendation.explanations.forEach(explanation => {
+                const item = document.createElement("li");
+
+                const label =
+                    connectionLabels[explanation.connection_type]
+                    || "Genre connection";
+
+                const contribution = (
+                    explanation.cosine_contribution * 100
+                ).toFixed(1);
+
+                item.textContent =
+                    `${explanation.genre} — ${label} ` +
+                    `(${contribution} percentage points)`;
+
+                const sourceDescription = source => {
+                    if (source.source_type === "direct") {
+                        return "Direct genre association";
+                    }
+
+                    const genres = source.source_genres.join(", ");
+
+                    if (!genres) {
+                        return "Source unavailable";
+                    }
+
+                    return source.source_type === "influence"
+                        ? `Musical influence from ${genres}`
+                        : `Inferred from ${genres}`;
+                };
+
+                const sourceDetails = document.createElement("div");
+                sourceDetails.className = "explanation-sources";
+
+                const sourceA = document.createElement("p");
+                sourceA.textContent =
+                    `Selected album: ${sourceDescription(
+                        explanation.album_a_source
+                    )}`;
+
+                const sourceB = document.createElement("p");
+                sourceB.textContent =
+                    `${recommendation.title}: ${sourceDescription(
+                        explanation.album_b_source
+                    )}`;
+
+                const specificity = document.createElement("p");
+                specificity.textContent =
+                    `Genre specificity multiplier: ` +
+                    `${explanation.specificity_multiplier.toFixed(2)}×`;
+
+                sourceDetails.appendChild(sourceA);
+                sourceDetails.appendChild(sourceB);
+                sourceDetails.appendChild(specificity);
+
+                item.appendChild(sourceDetails);
+
+                explanationList.appendChild(item);
+            });
+
+            details.appendChild(explanationList);
+            card.appendChild(details);
+
+            results.appendChild(card);
+        });
+
+    } catch (error) {
+        if (requestId !== activeAlbumRequest) return;
+
+        status.textContent =
+            "Recommendations are currently unavailable.";
+    }
+}
+
+let activeAlbumRequest = 0;
 async function showAlbumDetails(albumId) {
+    const requestId = ++activeAlbumRequest;
+
+    const recommendationStatus = document.getElementById(
+        "recommendation-status"
+    );
+
+    const recommendationResults = document.getElementById(
+        "recommendation-results"
+    );
+
+    recommendationStatus.textContent = "Loading recommendations...";
+    recommendationResults.replaceChildren();
     const albumSection = document.getElementById("album-details");
     const albumTitle = document.getElementById("album-title");
     const albumMetadata = document.getElementById("album-metadata");
     const albumArtists = document.getElementById("album-artists");
     const albumGenres = document.getElementById("album-genres");
+        const albumCover = document.getElementById("album-cover");
+    const coverPlaceholder = document.getElementById(
+        "album-cover-placeholder"
+    );
+    const artworkSource = document.getElementById(
+        "album-artwork-source"
+    );
+
+    albumCover.onload = null;
+    albumCover.onerror = null;
+    albumCover.hidden = true;
+    albumCover.removeAttribute("src");
+
+    coverPlaceholder.hidden = false;
+    coverPlaceholder.textContent = "Loading artwork...";
+
+    artworkSource.hidden = true;
+    artworkSource.removeAttribute("href");
 
     albumSection.hidden = false;
     albumTitle.textContent = "Loading album...";
@@ -141,7 +355,41 @@ async function showAlbumDetails(albumId) {
     try {
         const album = await fetchJSON(`/api/albums/${albumId}`);
 
+        if (requestId !== activeAlbumRequest) return;
+
+        loadAlbumRecommendations(albumId, requestId);
+
         albumTitle.textContent = album.title;
+
+                if (album.cover_art_url) {
+            albumCover.alt = `Cover artwork for ${album.title}`;
+
+            albumCover.onload = () => {
+                if (requestId !== activeAlbumRequest) return;
+
+                albumCover.hidden = false;
+                coverPlaceholder.hidden = true;
+                artworkSource.hidden = false;
+            };
+
+            albumCover.onerror = () => {
+                if (requestId !== activeAlbumRequest) return;
+
+                albumCover.hidden = true;
+                coverPlaceholder.hidden = false;
+                coverPlaceholder.textContent = "Artwork unavailable";
+                artworkSource.hidden = true;
+            };
+
+            artworkSource.href =
+                `https://musicbrainz.org/release-group/` +
+                `${album.musicbrainz_id}/cover-art`;
+
+            albumCover.src = album.cover_art_url;
+
+        } else {
+            coverPlaceholder.textContent = "Artwork unavailable";
+        }
 
         const details = [
             ["Release Date", album.release_date],
@@ -179,8 +427,14 @@ async function showAlbumDetails(albumId) {
         }
 
     } catch (error) {
+        if (requestId !== activeAlbumRequest) return;
+
+        coverPlaceholder.textContent = "Artwork unavailable";
         albumTitle.textContent = "Unable to load album";
         albumMetadata.textContent = error.message;
+        recommendationStatus.textContent =
+            "Recommendations are unavailable.";
+
         console.error(error);
     }
 }
@@ -520,12 +774,14 @@ networkButton.addEventListener("click", function() {
     pathForm.hidden = true;
 
     geographySection.hidden = true;
+    historySection.hidden = true;
     artistGraphSection.hidden = false;
     relationshipSection.hidden = false;
 
     networkButton.classList.add("active");
     pathButton.classList.remove("active");
     geographyButton.classList.remove("active");
+    historyButton.classList.remove("active");
 
     showArtistNetwork(
         document.getElementById("artist-search").value.trim()
@@ -540,12 +796,14 @@ pathButton.addEventListener("click", function() {
     pathForm.hidden = false;
 
     geographySection.hidden = true;
+    historySection.hidden = true;
     artistGraphSection.hidden = false;
     relationshipSection.hidden = false;
 
     pathButton.classList.add("active");
     networkButton.classList.remove("active");
     geographyButton.classList.remove("active");
+    historyButton.classList.remove("active");
 
     graphContainer.selectAll("*").remove();
 
@@ -571,17 +829,38 @@ geographyButton.addEventListener("click", function() {
     artistGraphSection.hidden = true;
     relationshipSection.hidden = true;
     geographySection.hidden = false;
+    historySection.hidden = true;
 
     geographyButton.classList.add("active");
     networkButton.classList.remove("active");
     pathButton.classList.remove("active");
+    historyButton.classList.remove("active");
 
     statusText.text("Viewing Musical Geography.");
 
     drawGeographyMap().catch(error => {
-    console.error("Map rendering error:", error);
-    statusText.text("Unable to display Musical Geography.");
+        console.error("Map rendering error:", error);
+        statusText.text("Unable to display Musical Geography.");
+    });
 });
+
+historyButton.addEventListener("click", function() {
+    currentMode = "history";
+
+    networkForm.hidden = true;
+    pathForm.hidden = true;
+
+    artistGraphSection.hidden = true;
+    relationshipSection.hidden = true;
+    geographySection.hidden = true;
+    historySection.hidden = false;
+
+    historyButton.classList.add("active");
+    networkButton.classList.remove("active");
+    pathButton.classList.remove("active");
+    geographyButton.classList.remove("active");
+
+    statusText.text("Viewing Historical Explorer.");
 });
 
 

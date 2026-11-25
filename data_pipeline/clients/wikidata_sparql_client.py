@@ -17,6 +17,57 @@ HEADERS = {
 REQUEST_TIMEOUT = 60
 DEFAULT_BATCH_SIZE = 50
 REQUEST_DELAY = 1.0
+MAX_RETRIES = 4
+RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
+
+
+def execute_sparql_query(query):
+    """Execute a SPARQL request with bounded exponential backoff."""
+
+    for attempt in range(MAX_RETRIES + 1):
+        try:
+            response = requests.get(
+                SPARQL_ENDPOINT,
+                params={"query": query, "format": "json"},
+                headers=HEADERS,
+                timeout=REQUEST_TIMEOUT,
+            )
+
+            response.raise_for_status()
+            return response.json()["results"]["bindings"]
+
+        except requests.exceptions.RequestException as error:
+            retryable = isinstance(
+                error,
+                (
+                    requests.exceptions.Timeout,
+                    requests.exceptions.ConnectionError,
+                ),
+            ) or (
+                error.response is not None
+                and error.response.status_code
+                in RETRYABLE_STATUS_CODES
+            )
+
+            if not retryable or attempt == MAX_RETRIES:
+                raise
+
+            delay = 2 ** (attempt + 1)
+
+            if error.response is not None:
+                retry_after = error.response.headers.get("Retry-After")
+
+                if retry_after and str(retry_after).isdigit():
+                    delay = max(delay, int(retry_after))
+
+            print(
+                f"Temporary Wikidata error. "
+                f"Retrying in {delay}s "
+                f"({attempt + 1}/{MAX_RETRIES})...",
+                flush=True,
+            )
+
+            time.sleep(delay)
 
 
 def build_genre_identity_query(musicbrainz_ids):
@@ -62,19 +113,7 @@ def find_genres_by_musicbrainz_ids(
 
         query = build_genre_identity_query(batch)
 
-        response = requests.get(
-            SPARQL_ENDPOINT,
-            params={
-                "query": query,
-                "format": "json",
-            },
-            headers=HEADERS,
-            timeout=REQUEST_TIMEOUT,
-        )
-
-        response.raise_for_status()
-
-        bindings = response.json()["results"]["bindings"]
+        bindings = execute_sparql_query(query)
 
         for row in bindings:
             musicbrainz_id = row["mbid"]["value"]
@@ -157,14 +196,8 @@ def find_genre_relationships_by_wikidata_ids(wikidata_ids, batch_size=30):
     found = []
     for index in range(0, len(ids), batch_size):
         query = build_genre_enrichment_query(ids[index:index + batch_size])
-        response = requests.get(
-            SPARQL_ENDPOINT,
-            params={"query": query, "format": "json"},
-            headers=HEADERS,
-            timeout=REQUEST_TIMEOUT,
-        )
-        response.raise_for_status()
-        for binding in response.json()["results"]["bindings"]:
+
+        for binding in execute_sparql_query(query):
             source = binding["genre"]["value"].rsplit("/", 1)[-1]
             target = binding["relatedGenre"]["value"].rsplit("/", 1)[-1]
             prop = binding["relationship"]["value"].rsplit("/", 1)[-1]
@@ -243,7 +276,7 @@ def find_subgenres_by_wikidata_ids(wikidata_ids, batch_size=5):
         )
         response.raise_for_status()
 
-        for row in response.json()["results"]["bindings"]:
+        for row in execute_sparql_query(query):
             parent = row["parent"]["value"].rsplit("/", 1)[-1]
             child = row["subgenre"]["value"].rsplit("/", 1)[-1]
 

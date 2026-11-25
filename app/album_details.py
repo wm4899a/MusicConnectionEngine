@@ -8,6 +8,7 @@ def get_album_details(album_id):
             cur.execute("""
                 SELECT
                     album_id,
+                    musicbrainz_id,
                     title,
                     release_date,
                     country,
@@ -26,6 +27,7 @@ def get_album_details(album_id):
 
             (
                 album_id,
+                musicbrainz_id,
                 title,
                 release_date,
                 country,
@@ -84,6 +86,14 @@ def get_album_details(album_id):
     return {
         "album_id": album_id,
         "title": title,
+        "musicbrainz_id": (
+            str(musicbrainz_id) if musicbrainz_id else None
+        ),
+        "cover_art_url": (
+            f"https://coverartarchive.org/"
+            f"release-group/{musicbrainz_id}/front-500"
+            if musicbrainz_id else None
+        ),
         "release_date": release_date.isoformat() if release_date else None,
         "country": country,
         "city_or_scene": city_or_scene,

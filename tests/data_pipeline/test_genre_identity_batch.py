@@ -120,3 +120,64 @@ def test_batch_import_aborts_on_conflict(conflict_stage):
             import_identity_batch(apply=True)
 
     mock_link.assert_not_called()
+
+def test_validation_rejects_all_conflicting_identities():
+    from data_pipeline.runners.import_genre_identities import (
+        validate_identity_candidates,
+    )
+
+    candidates = [
+        {
+            "musicbrainz_id": "bab69b07-8bb9-4415-b666-c37609cef80b",
+            "wikidata_id": "Q11787389",
+        },
+        {
+            "musicbrainz_id": "e5bba957-8c91-496a-a675-c6d0c6b51c33",
+            "wikidata_id": "Q11787389",
+        },
+    ]
+
+    with patch(
+        "data_pipeline.runners.import_genre_identities.get_connection"
+    ) as mock_connection:
+        cursor = (
+            mock_connection.return_value
+            .__enter__.return_value
+            .cursor.return_value
+            .__enter__.return_value
+        )
+
+        cursor.fetchall.return_value = [
+            (1, "club", candidates[0]["musicbrainz_id"]),
+            (2, "dance", candidates[1]["musicbrainz_id"]),
+        ]
+
+        result = validate_identity_candidates(candidates)
+
+    assert len(result["verified"]) == 0
+    assert len(result["conflicts"]) == 2
+    assert len(result["unmatched"]) == 0
+
+def test_discovery_excludes_unresolved_identities(tmp_path):
+    from data_pipeline.runners.import_genre_identities import (
+        read_identity_candidates,
+    )
+
+    csv_file = tmp_path / "genre_identity_discovery.csv"
+
+    csv_file.write_text(
+        "source_mbid,source_qid,status\n"
+        "9405d427-8b33-4670-a41a-040e23cef8ce,Q20502,unique_match\n"
+        "bab69b07-8bb9-4415-b666-c37609cef80b,Q11787389,identity_conflict\n"
+        "e5bba957-8c91-496a-a675-c6d0c6b51c33,Q11787389,ambiguous\n",
+        encoding="utf-8",
+    )
+
+    with patch(
+        "data_pipeline.runners.import_genre_identities.SOURCE_FILES",
+        [csv_file.name],
+    ):
+        candidates = read_identity_candidates(data_dir=tmp_path)
+
+    assert len(candidates) == 1
+    assert candidates[0]["wikidata_id"] == "Q20502"

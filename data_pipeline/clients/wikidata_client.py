@@ -45,12 +45,12 @@ def get_entity_details(entity_id):
     response.raise_for_status()
     return response.json()
 
+
 def get_entity_labels(entity_ids):
     params = {
         "action": "wbgetentities",
         "ids": "|".join(entity_ids),
         "props": "labels",
-        "languages": "en|mul",
         "format": "json",
     }
 
@@ -69,12 +69,31 @@ def get_entity_labels(entity_ids):
     for entity_id, entity in data.get("entities", {}).items():
         entity_labels = entity.get("labels", {})
 
-        english = entity_labels.get("en", {}).get("value")
-        multilingual = entity_labels.get("mul", {}).get("value")
+        preferred_languages = ("en", "mul", "fr")
 
-        labels[entity_id] = english or multilingual or "Unknown"
+        label = next(
+            (
+                entity_labels[language]["value"]
+                for language in preferred_languages
+                if entity_labels.get(language, {}).get("value")
+            ),
+            None,
+        )
+
+        if label is None:
+            label = next(
+                (
+                    details["value"]
+                    for details in entity_labels.values()
+                    if details.get("value")
+                ),
+                "Unknown",
+            )
+
+        labels[entity_id] = label
 
     return labels
+
 
 def find_artist_by_musicbrainz_id(musicbrainz_id):
     params = {
@@ -109,9 +128,13 @@ def verify_musicbrainz_match(wikidata_id, musicbrainz_id):
     claims = entity.get("claims", {})
 
     for claim in claims.get("P434", []):
-        value = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+        value = (
+            claim.get("mainsnak", {})
+            .get("datavalue", {})
+            .get("value")
+        )
 
-        if value == musicbrainz_id:
+        if str(value) == str(musicbrainz_id):
             return True
 
     return False

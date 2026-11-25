@@ -13,10 +13,14 @@ from data_pipeline.genres.import_genres import import_album_genres
 
 
 def extract_albums(artist_musicbrainz_id):
+    """Retrieve albums, distinguishing API failures from empty results."""
     response = get_artist_albums(artist_musicbrainz_id)
 
-    if not response:
-        return []
+    if response is None:
+        raise RuntimeError(
+            f"MusicBrainz album retrieval failed for "
+            f"{artist_musicbrainz_id}"
+        )
 
     return response.get("release-groups", [])
 
@@ -342,16 +346,21 @@ def import_album_batch(
 
     print("Total release groups:", len(albums))
     print("Qualifying album release groups:", len(candidates))
-    print("Albums selected for import:", min(limit, len(candidates)))
+    print(
+        "Albums selected for import:",
+        len(candidates) if limit is None else min(limit, len(candidates))
+    )
 
     imported = 0
 
-    for album in candidates[:limit]:
+    for album in candidates if limit is None else candidates[:limit]:
         album_details = get_album_details(album["id"])
 
-        if not album_details:
-            print(f"Skipping {album.get('title')}: details unavailable.")
-            continue
+        if album_details is None:
+            raise RuntimeError(
+                f"MusicBrainz album details unavailable for "
+                f"{album['id']} ({album.get('title')})"
+            )
 
         transformed = transform_album(album)
 

@@ -1,6 +1,7 @@
 import csv
 from pathlib import Path
 from uuid import UUID
+from collections import defaultdict
 
 from database.connection import get_connection
 from data_pipeline.genres.import_genre_external_ids import (
@@ -13,6 +14,7 @@ SOURCE_FILES = [
     "reverse_subgenre_candidates.csv",
     "wikidata_candidates_batch50.csv",
     "wikidata_candidates_pilot.csv",
+    "genre_identity_discovery.csv",
 ]
 
 
@@ -28,6 +30,9 @@ def read_identity_candidates(data_dir=DATA_DIR):
             reader = csv.DictReader(file)
 
             for row in reader:
+                if row.get("status") in {"identity_conflict", "ambiguous"}:
+                    continue
+
                 mbid = row.get("source_mbid", "").strip()
                 qid = row.get("source_qid", "").strip()
 
@@ -74,9 +79,23 @@ def validate_identity_candidates(candidates):
     unmatched = []
     conflicts = []
 
-    qid_to_genre = {}
-    genre_to_qid = {}
+    qid_to_genres = defaultdict(set)
+    genre_to_qids = defaultdict(set)
 
+    # First pass: identify all competing mappings.
+    for candidate in candidates:
+        mbid = candidate["musicbrainz_id"]
+        qid = candidate["wikidata_id"]
+
+        if mbid not in genres:
+            continue
+
+        genre_id, _ = genres[mbid]
+
+        qid_to_genres[qid].add(genre_id)
+        genre_to_qids[genre_id].add(qid)
+
+    # Second pass: reject every conflicting candidate.
     for candidate in candidates:
         mbid = candidate["musicbrainz_id"]
         qid = candidate["wikidata_id"]
@@ -88,17 +107,11 @@ def validate_identity_candidates(candidates):
         genre_id, name = genres[mbid]
 
         if (
-            qid in qid_to_genre
-            and qid_to_genre[qid] != genre_id
-        ) or (
-            genre_id in genre_to_qid
-            and genre_to_qid[genre_id] != qid
+            len(qid_to_genres[qid]) > 1
+            or len(genre_to_qids[genre_id]) > 1
         ):
             conflicts.append(candidate)
             continue
-
-        qid_to_genre[qid] = genre_id
-        genre_to_qid[genre_id] = qid
 
         verified.append({
             **candidate,

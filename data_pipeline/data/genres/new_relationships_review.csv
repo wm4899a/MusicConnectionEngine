@@ -1,286 +1,706 @@
-approved,child_genre,parent_genre,relationship_type,source_qid,source_mbid,source_url
-,acoustic texas blues,acoustic blues,subgenre_of,Q98528141,1fe1e0e3-b1fd-4b56-ab97-5a0517341579,https://www.wikidata.org/wiki/Q98528141
-,3-step,afro house,subgenre_of,Q127606394,99032cf7-a4e3-40ac-b943-293b44b9a65b,https://www.wikidata.org/wiki/Q127606394
-,neue deutsche härte,alternative metal,subgenre_of,Q213572,28f8cf28-d1d6-4df9-8bee-ab0c6a9f0721,https://www.wikidata.org/wiki/Q213572
-,baggy,alternative rock,subgenre_of,Q4841596,013161b9-3f21-468f-aa1f-28adf1eae085,https://www.wikidata.org/wiki/Q4841596
-,emo pop,alternative rock,subgenre_of,Q3724735,17466ce1-b750-4f75-9341-c68b16531ba3,https://www.wikidata.org/wiki/Q3724735
-,geek rock,alternative rock,subgenre_of,Q2324411,26eac6f1-bcf8-499c-82a6-ef0f13cb054c,https://www.wikidata.org/wiki/Q2324411
-,j-rock,alternative rock,subgenre_of,Q1055871,d181e978-c908-4f33-b2a2-f7454d0cb2c1,https://www.wikidata.org/wiki/Q1055871
-,pop screamo,alternative rock,subgenre_of,Q131481683,30335a76-0814-4202-b8a1-31d8b987e4d8,https://www.wikidata.org/wiki/Q131481683
-,ambient americana,ambient,subgenre_of,Q113447222,8a7503ae-543b-4be3-b8dd-c031bc8548a0,https://www.wikidata.org/wiki/Q113447222
-,space ambient,ambient,subgenre_of,Q16625659,cb058995-96b0-45ed-a3db-2f066bfe948d,https://www.wikidata.org/wiki/Q16625659
-,ma'luf,andalusian classical,subgenre_of,Q19820570,6ccef497-ec94-42b3-97a1-4bfc2070e434,https://www.wikidata.org/wiki/Q19820570
-,aor,arena rock,subgenre_of,Q16527140,aca1caab-09d1-44b5-ae84-590ff1d218fc,https://www.wikidata.org/wiki/Q16527140
-,avant-garde jazz,avant-garde,subgenre_of,Q790188,8d901306-d4a3-436c-a1c3-75550e5b6eaf,https://www.wikidata.org/wiki/Q790188
-,avant-prog,avant-garde,subgenre_of,Q3630966,e5abef91-49eb-491c-b0ce-c6dd4e1f2d19,https://www.wikidata.org/wiki/Q3630966
-,free funk,avant-garde jazz,subgenre_of,Q5500244,fed27b98-6da1-4a15-b56a-6c1a92d4011a,https://www.wikidata.org/wiki/Q5500244
-,corrido,ballad,subgenre_of,Q869210,d60ef35c-e367-4272-9b25-e3f2ecebb2aa,https://www.wikidata.org/wiki/Q869210
-,ballet de cour,ballet,subgenre_of,Q122034643,53a912f2-8883-4201-86f8-2d2c842c0706,https://www.wikidata.org/wiki/Q122034643
-,comédie-ballet,ballet,subgenre_of,Q1123381,88b6d28d-3bd6-4082-9fcc-f5b04928f870,https://www.wikidata.org/wiki/Q1123381
-,opéra-ballet,ballet,subgenre_of,Q1084127,321d1e0d-4cd9-440a-a4d8-b5c8d74df286,https://www.wikidata.org/wiki/Q1084127
-,ballet de cour,baroque,subgenre_of,Q122034643,53a912f2-8883-4201-86f8-2d2c842c0706,https://www.wikidata.org/wiki/Q122034643
-,baroque zarzuela,baroque,subgenre_of,Q121078178,d85ac10f-deb1-410c-af5c-4d40f77003d9,https://www.wikidata.org/wiki/Q121078178
-,comédie-ballet,baroque,subgenre_of,Q1123381,88b6d28d-3bd6-4082-9fcc-f5b04928f870,https://www.wikidata.org/wiki/Q1123381
-,opéra-ballet,baroque,subgenre_of,Q1084127,321d1e0d-4cd9-440a-a4d8-b5c8d74df286,https://www.wikidata.org/wiki/Q1084127
-,speed house,bass house,subgenre_of,Q114878571,78431be5-9128-409d-b9e4-e145f8065a25,https://www.wikidata.org/wiki/Q114878571
-,ambient dub,chillout,subgenre_of,Q3613770,9c143ab1-1506-4134-ba40-1660fbad7f51,https://www.wikidata.org/wiki/Q3613770
-,ambient trance,chillout,subgenre_of,Q4993553,b4b397c1-c3e8-4b8b-af20-be6fdac65994,https://www.wikidata.org/wiki/Q4993553
-,balearic beat,chillout,subgenre_of,Q2866725,2df69460-a03a-4557-8b0f-0bf95b8b0d36,https://www.wikidata.org/wiki/Q2866725
-,balearic trance,chillout,subgenre_of,Q16837290,a57eaca8-4df0-4835-8581-1179a485729f,https://www.wikidata.org/wiki/Q16837290
-,barber beats,chillout,subgenre_of,Q115456684,6af98bb7-9232-48a7-b559-5f27dcbff3c2,https://www.wikidata.org/wiki/Q115456684
-,lofi hip-hop,chillout,subgenre_of,Q97265899,d92aaf30-5941-4a65-b741-d9d48c80772a,https://www.wikidata.org/wiki/Q97265899
-,psybient,chillout,subgenre_of,Q749475,fee8ccf9-8def-4855-9e6a-7d03da945f32,https://www.wikidata.org/wiki/Q749475
-,christian metal,christian rock,subgenre_of,Q822914,8e7216a9-c5c2-4d47-b70b-2ef148c727c6,https://www.wikidata.org/wiki/Q822914
-,chap hop,comedy hip hop,subgenre_of,Q5072880,fbd4f954-6056-4d50-87c0-733519bd79fb,https://www.wikidata.org/wiki/Q5072880
-,cosmic country,country rock,subgenre_of,Q136206036,1a50d4ac-49d5-4615-8995-caa7388afa2a,https://www.wikidata.org/wiki/Q136206036
-,crunkcore,crunk,subgenre_of,Q2426383,03ea79fb-02a5-46e3-914b-49ca5dd67a86,https://www.wikidata.org/wiki/Q2426383
-,brazilian phonk,drift phonk,subgenre_of,Q125455905,4519564f-98ae-4c33-af8d-e9968ea41ab3,https://www.wikidata.org/wiki/Q125455905
-,chicago drill,drill,subgenre_of,Q115691081,b11f3064-4c98-472b-8877-2c69a9ede4e8,https://www.wikidata.org/wiki/Q115691081
-,free car music,drill,subgenre_of,Q132473088,eada8627-d6ac-4d03-80d8-5d39de65d462,https://www.wikidata.org/wiki/Q132473088
-,jersey drill,drill,subgenre_of,Q115483855,a0d184ef-df74-4d91-b82b-5a24dc658218,https://www.wikidata.org/wiki/Q115483855
-,new york drill,drill,subgenre_of,Q126281100,803ee1ab-e961-434e-a53f-424a405f6342,https://www.wikidata.org/wiki/Q126281100
-,philly drill,drill,subgenre_of,Q134997892,da66b9b3-9c4d-4a7d-a31a-fdfa4c0200ad,https://www.wikidata.org/wiki/Q134997892
-,sample drill,drill,subgenre_of,Q110643230,57a2964f-bf1d-41ad-99b1-3a09e4082e5c,https://www.wikidata.org/wiki/Q110643230
-,dancefloor drum and bass,drum and bass,subgenre_of,Q107332291,5af8f19f-ea20-44cb-b6a3-05d5ed8b19a9,https://www.wikidata.org/wiki/Q107332291
-,darkstep,drum and bass,subgenre_of,Q1166321,8a51f0fd-1c24-4938-8e6a-e70c6e95b629,https://www.wikidata.org/wiki/Q1166321
-,deep drum and bass,drum and bass,subgenre_of,Q111804002,dd674bd2-6bff-4d94-8aa2-8f6d30fdfcd2,https://www.wikidata.org/wiki/Q111804002
-,drumfunk,drum and bass,subgenre_of,Q2121992,4dbca7ea-9bea-4c14-a819-cefa071127fc,https://www.wikidata.org/wiki/Q2121992
-,drumstep,drum and bass,subgenre_of,Q24876318,685717fe-3d0d-4d99-a4bf-1b9d89112de2,https://www.wikidata.org/wiki/Q24876318
-,dubwise drum and bass,drum and bass,subgenre_of,Q10268931,49f3843a-2a29-4f37-9053-3cc5a3e545b7,https://www.wikidata.org/wiki/Q10268931
-,footwork jungle,drum and bass,subgenre_of,Q110967939,a5b58e91-7764-4aa5-9609-4ce61cd0ddfd,https://www.wikidata.org/wiki/Q110967939
-,halftime,drum and bass,subgenre_of,Q107010574,c37219bd-6d4d-464a-accb-fe70c767dcb7,https://www.wikidata.org/wiki/Q107010574
-,hardstep,drum and bass,subgenre_of,Q2640307,f4553b2c-ef41-4d1c-ae02-7145202465b8,https://www.wikidata.org/wiki/Q2640307
-,jump-up,drum and bass,subgenre_of,Q46649,5766df26-70b6-45ac-a0e2-cf5f4b1fd1ac,https://www.wikidata.org/wiki/Q46649
-,liquid drum and bass,drum and bass,subgenre_of,Q2082572,f1eaf2fd-46de-4ee3-81b8-5c064a33ce82,https://www.wikidata.org/wiki/Q2082572
-,minimal drum and bass,drum and bass,subgenre_of,Q106404300,8f910197-1389-4924-8428-64d9b6e2905f,https://www.wikidata.org/wiki/Q106404300
-,neurofunk,drum and bass,subgenre_of,Q967654,9094f251-8379-4ced-9541-a1c91045c327,https://www.wikidata.org/wiki/Q967654
-,sambass,drum and bass,subgenre_of,Q3179786,ea1dbc68-c880-4487-8656-6c273acb948e,https://www.wikidata.org/wiki/Q3179786
-,technoid,drum and bass,subgenre_of,Q4181927,995834dd-a1a0-4514-ae51-8af2be62f1d1,https://www.wikidata.org/wiki/Q4181927
-,techstep,drum and bass,subgenre_of,Q1335569,de706214-32bb-4b52-9bb4-463aec11bcd3,https://www.wikidata.org/wiki/Q1335569
-,trancestep,drum and bass,subgenre_of,Q646165,63d216d7-1a9a-4863-87f8-906541de801a,https://www.wikidata.org/wiki/Q646165
-,comfy synth,dungeon synth,subgenre_of,Q112118783,0b8b564c-fb7f-4f6d-b40f-e432b2a1ae02,https://www.wikidata.org/wiki/Q112118783
-,dungeon chip,dungeon synth,subgenre_of,Q140630035,37369d59-6ffd-4c9d-be9f-913cad71f740,https://www.wikidata.org/wiki/Q140630035
-,keller synth,dungeon synth,subgenre_of,Q140369600,dc7b3df8-0f8c-4bcd-9daa-8eca53c3e1f9,https://www.wikidata.org/wiki/Q140369600
-,winter synth,dungeon synth,subgenre_of,Q112118786,f8344ab4-cdd1-4acc-829b-8be207ea54d0,https://www.wikidata.org/wiki/Q112118786
-,balani show,edm,subgenre_of,Q108297187,6f5d9680-2932-4901-b88b-60c2e7e3f814,https://www.wikidata.org/wiki/Q108297187
-,balearic beat,edm,subgenre_of,Q2866725,2df69460-a03a-4557-8b0f-0bf95b8b0d36,https://www.wikidata.org/wiki/Q2866725
-,breakbeat,edm,subgenre_of,Q663519,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,https://www.wikidata.org/wiki/Q663519
-,breaks,edm,subgenre_of,Q65937774,63eddc75-dbad-4a05-a365-e30d1e87bca8,https://www.wikidata.org/wiki/Q65937774
-,broken beat,edm,subgenre_of,Q2406633,cf9daa9d-74e2-4eff-b0eb-7269bbca6501,https://www.wikidata.org/wiki/Q2406633
-,bubbling,edm,subgenre_of,Q106876075,d58c4439-f191-4344-80b9-f8887db4485f,https://www.wikidata.org/wiki/Q106876075
-,budots,edm,subgenre_of,Q100922002,7321525e-30a2-441e-aeb1-549f47f6a26f,https://www.wikidata.org/wiki/Q100922002
-,coupé-décalé,edm,subgenre_of,Q513357,9d966bd4-89d5-4d6a-a408-eeb8c300c426,https://www.wikidata.org/wiki/Q513357
-,cruise,edm,subgenre_of,Q117198196,6abf434f-9122-4150-a21c-cb87d67df462,https://www.wikidata.org/wiki/Q117198196
-,dariacore,edm,subgenre_of,Q120484427,5ea0841e-dd9b-46cd-85fc-b01373fa7b55,https://www.wikidata.org/wiki/Q120484427
-,dark disco,edm,subgenre_of,Q109873537,cbea6078-eff4-42e9-ad94-8a1a049ca5c5,https://www.wikidata.org/wiki/Q109873537
-,drum and bass,edm,subgenre_of,Q188994,462f9321-6103-49c9-b6db-96219bce6f62,https://www.wikidata.org/wiki/Q188994
-,ebm,edm,subgenre_of,Q372103,f3818817-6235-48d5-82f7-b223eb0261d9,https://www.wikidata.org/wiki/Q372103
-,electro,edm,subgenre_of,Q217597,60f00d05-df4d-496e-8f5a-c45c03a56ad4,https://www.wikidata.org/wiki/Q217597
-,electro latino,edm,subgenre_of,Q19358266,904c0b6b-8008-4feb-9410-4ed61c7ce07a,https://www.wikidata.org/wiki/Q19358266
-,electro swing,edm,subgenre_of,Q602561,9b1af4d0-2196-43d4-bbca-845a2e02d962,https://www.wikidata.org/wiki/Q602561
-,electro-disco,edm,subgenre_of,Q98528149,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,https://www.wikidata.org/wiki/Q98528149
-,electroclash,edm,subgenre_of,Q861823,cae57e98-c939-4b0e-ae49-8e0cb1bdc91d,https://www.wikidata.org/wiki/Q861823
-,electrotango,edm,subgenre_of,Q362515,b4d22964-4640-474e-a86a-0bdac986ca87,https://www.wikidata.org/wiki/Q362515
-,eurobeat,edm,subgenre_of,Q848852,8de96944-cabb-4864-893a-ed072d802046,https://www.wikidata.org/wiki/Q848852
-,eurodance,edm,subgenre_of,Q216961,e9a67960-9b49-4967-a1c9-c26360e9c612,https://www.wikidata.org/wiki/Q216961
-,flex dance music,edm,subgenre_of,Q108297243,7025a3b9-0f54-47dd-b310-f89cb7b7181e,https://www.wikidata.org/wiki/Q108297243
-,freestyle,edm,subgenre_of,Q655514,c37edb66-6712-46e2-b5fd-c4d386cf844f,https://www.wikidata.org/wiki/Q655514
-,funkot,edm,subgenre_of,Q11332204,c81d4b3d-e4cd-426c-b5c9-b175d81f81aa,https://www.wikidata.org/wiki/Q11332204
-,future rave,edm,subgenre_of,Q101109587,8a5393de-f9eb-41ca-beae-03282d4783c7,https://www.wikidata.org/wiki/Q101109587
-,glitch hop,edm,subgenre_of,Q3108920,aa3215ae-28e6-4993-908e-ed3807e1ce54,https://www.wikidata.org/wiki/Q3108920
-,glitch hop edm,edm,subgenre_of,Q106514601,31880ede-b5a4-48c0-b15a-dddc030d25c2,https://www.wikidata.org/wiki/Q106514601
-,grime,edm,subgenre_of,Q1166726,51cfaac4-6696-480b-8f1b-27cfc789109c,https://www.wikidata.org/wiki/Q1166726
-,hard drum,edm,subgenre_of,Q107697201,10a1ea21-63b0-42d3-b72d-551a5bf9100e,https://www.wikidata.org/wiki/Q107697201
-,hardcore,edm,subgenre_of,Q388906,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,https://www.wikidata.org/wiki/Q388906
-,hardtekk,edm,subgenre_of,Q140221083,e9a374e9-aef9-4714-9146-ade77640de5d,https://www.wikidata.org/wiki/Q140221083
-,hardvapour,edm,subgenre_of,Q30594541,35747abe-46a7-4491-b666-66f10abd5683,https://www.wikidata.org/wiki/Q30594541
-,house,edm,subgenre_of,Q20502,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,https://www.wikidata.org/wiki/Q20502
-,hypertechno,edm,subgenre_of,Q126335126,b931157c-80f7-42bb-b16d-24245fb4fe58,https://www.wikidata.org/wiki/Q126335126
-,idm,edm,subgenre_of,Q660984,8eb583f1-4fd7-460c-8246-dcdccc0e3ef9,https://www.wikidata.org/wiki/Q660984
-,japanese artcore,edm,subgenre_of,Q111442385,a9207ed8-8173-420d-a8d7-5add746d7304,https://www.wikidata.org/wiki/Q111442385
-,krushclub,edm,subgenre_of,Q131529620,fb2853d4-76fa-4c75-83f0-970894e342e5,https://www.wikidata.org/wiki/Q131529620
-,kuduro,edm,subgenre_of,Q1191544,8134acbd-8822-4042-8e17-276599a3a843,https://www.wikidata.org/wiki/Q1191544
-,manyao,edm,subgenre_of,Q109589387,5ab05a08-86cd-4461-9a9c-e5ef37ef0ea5,https://www.wikidata.org/wiki/Q109589387
-,moombahton,edm,subgenre_of,Q21092,ce92d27c-2d7a-439e-8182-e4ccdeee522a,https://www.wikidata.org/wiki/Q21092
-,nerdcore techno,edm,subgenre_of,Q106520965,f6412203-84a7-45db-9245-c4d57c36515c,https://www.wikidata.org/wiki/Q106520965
-,nortec,edm,subgenre_of,Q382343,d41531c8-99c2-4c3c-981d-4ee22ddb9a6f,https://www.wikidata.org/wiki/Q382343
-,nu disco,edm,subgenre_of,Q4045538,351424dd-91a3-4cf2-9edb-5df647743ec0,https://www.wikidata.org/wiki/Q4045538
-,ori deck,edm,subgenre_of,Q122932896,92cc82a2-5193-4056-ac1c-dcb74db3efa5,https://www.wikidata.org/wiki/Q122932896
-,outrun,edm,subgenre_of,Q140369806,0e03f72d-0423-4ed1-ab6c-51d5fa3e1bcd,https://www.wikidata.org/wiki/Q140369806
-,partyschlager,edm,subgenre_of,Q114443489,34dd0158-f504-499b-be6e-7e38ae35bb83,https://www.wikidata.org/wiki/Q114443489
-,post-dubstep,edm,subgenre_of,Q106130091,be85b02a-9cb7-47c8-a6c6-a214dde4b2b7,https://www.wikidata.org/wiki/Q106130091
-,rave,edm,subgenre_of,Q898709,660e755a-1b66-440b-9b7c-fbcf245f4415,https://www.wikidata.org/wiki/Q898709
-,shangaan electro,edm,subgenre_of,Q17146868,5a26133b-487a-4698-82b8-19c0efb827a3,https://www.wikidata.org/wiki/Q17146868
-,singeli,edm,subgenre_of,Q65330805,78aa8c4a-4846-43ed-a34e-cea07d1f556c,https://www.wikidata.org/wiki/Q65330805
-,skweee,edm,subgenre_of,Q888137,f3bab7c4-d649-4738-8a9a-d3874650c485,https://www.wikidata.org/wiki/Q888137
-,slimepunk,edm,subgenre_of,Q134380635,5338769c-f422-4222-bfc3-b5d84d197d73,https://www.wikidata.org/wiki/Q134380635
-,spacesynth,edm,subgenre_of,Q4049849,4e45ed10-6896-4911-8b5d-366f38af0f40,https://www.wikidata.org/wiki/Q4049849
-,techno,edm,subgenre_of,Q170611,41fe3260-fcc1-450b-bd5a-803886c56912,https://www.wikidata.org/wiki/Q170611
-,tecnorumba,edm,subgenre_of,Q30902501,d8cd64c6-5b28-47e1-a9a2-8766c5388a2a,https://www.wikidata.org/wiki/Q30902501
-,toytown techno,edm,subgenre_of,Q22909461,b3d3eddf-092e-482c-8d77-63dee15ad982,https://www.wikidata.org/wiki/Q22909461
-,trance,edm,subgenre_of,Q170435,2afc2320-384f-43a4-a71e-1b763c485045,https://www.wikidata.org/wiki/Q170435
-,tribal guarachero,edm,subgenre_of,Q7844612,7d0d95f7-eb36-4ec9-9492-0c0d51a6c2b8,https://www.wikidata.org/wiki/Q7844612
-,uk funky,edm,subgenre_of,Q9364028,31ec78f2-15c9-464b-a9e4-19e531028544,https://www.wikidata.org/wiki/Q9364028
-,uk garage,edm,subgenre_of,Q1165777,95c57cd7-7fb8-4405-ade1-775c2d27e54e,https://www.wikidata.org/wiki/Q1165777
-,wonky,edm,subgenre_of,Q1136045,449e7cdf-0d7e-46aa-852d-96d81078abf3,https://www.wikidata.org/wiki/Q1136045
-,dark electro,electro-industrial,subgenre_of,Q4155078,24db3574-7c54-4d9b-b238-8d17eb7e8d63,https://www.wikidata.org/wiki/Q4155078
-,acousmatic music,electroacoustic,subgenre_of,Q423918,0464c047-e7df-4555-a4e0-86c8620b2671,https://www.wikidata.org/wiki/Q423918
-,electroacoustic improvisation,electroacoustic,subgenre_of,Q3587612,a66b92bb-79dc-48ba-b9c8-bd501b984e2b,https://www.wikidata.org/wiki/Q3587612
-,neon pop punk,electronic rock,subgenre_of,Q25099691,2228bcbf-78ca-424a-bf37-9cfa1566d82e,https://www.wikidata.org/wiki/Q25099691
-,celtic electronica,electronica,subgenre_of,Q106641525,c4496647-f9f9-4b0b-b97f-22ef8f1a432a,https://www.wikidata.org/wiki/Q106641525
-,livetronica,electronica,subgenre_of,Q6658771,cf7c6a4f-9e37-4dac-b0b7-fd70fced51a2,https://www.wikidata.org/wiki/Q6658771
-,nu jazz,electronica,subgenre_of,Q1136331,848ecccf-e7fa-4439-a8ab-9dd3c31b4cf6,https://www.wikidata.org/wiki/Q1136331
-,algorave,experimental electronic,subgenre_of,Q16002495,e0a9d0d1-b86f-4344-82a9-022a84627087,https://www.wikidata.org/wiki/Q16002495
-,flashcore,experimental electronic,subgenre_of,Q108297242,0e4eae85-208b-4480-8b45-92df4bf446d8,https://www.wikidata.org/wiki/Q108297242
-,microsound,experimental electronic,subgenre_of,Q3503814,299c1b38-5c7b-4dfc-ab3a-f541c936987a,https://www.wikidata.org/wiki/Q3503814
-,avant-prog,experimental rock,subgenre_of,Q3630966,e5abef91-49eb-491c-b0ce-c6dd4e1f2d19,https://www.wikidata.org/wiki/Q3630966
-,brutal prog,experimental rock,subgenre_of,Q100151423,f223062a-27f4-4cb0-9336-7a1ea3eee7ec,https://www.wikidata.org/wiki/Q100151423
-,alpenrock,folk rock,subgenre_of,Q5389389,ef1d11cc-e70f-4885-ad6c-103f060d33b2,https://www.wikidata.org/wiki/Q5389389
-,british folk rock,folk rock,subgenre_of,Q2614533,5ac64352-db68-4fc2-9f4a-c434349657d3,https://www.wikidata.org/wiki/Q2614533
-,medieval folk rock,folk rock,subgenre_of,Q641318,a82ff86c-52d2-42b9-8989-10001a0bb86d,https://www.wikidata.org/wiki/Q641318
-,phleng phuea chiwit,folk rock,subgenre_of,Q6665252,08050245-2405-4dcd-97e9-a14b8987a311,https://www.wikidata.org/wiki/Q6665252
-,rock rural,folk rock,subgenre_of,Q123360735,5fe1c259-cabf-41bb-8778-ed4f495496b9,https://www.wikidata.org/wiki/Q123360735
-,minneapolis sound,funk rock,subgenre_of,Q6868046,c78afd93-92ee-4330-b9bd-3c610c37c8df,https://www.wikidata.org/wiki/Q6868046
-,frat rock,garage rock,subgenre_of,Q3752342,005eb40f-1f3d-4bd2-a2cd-0923b064a45d,https://www.wikidata.org/wiki/Q3752342
-,gengetone,genge,subgenre_of,Q122034475,691c7b1a-3734-4e17-af0e-73d7def0d47a,https://www.wikidata.org/wiki/Q122034475
-,glam punk,glam rock,subgenre_of,Q1123745,feb9bb2f-0756-41d2-990b-2bba8746a7a0,https://www.wikidata.org/wiki/Q1123745
-,bounce beat,go-go,subgenre_of,Q128792610,7c0d5f16-ab20-44f0-ae17-ff143a22f359,https://www.wikidata.org/wiki/Q128792610
-,glam metal,hard rock,subgenre_of,Q188539,818134e3-9392-4624-a13c-c4b19c54bccd,https://www.wikidata.org/wiki/Q188539
-,heavy psych,hard rock,subgenre_of,Q98528291,3bc3d7dd-2bc5-4848-a9ef-4b67c6f7c6f9,https://www.wikidata.org/wiki/Q98528291
-,occult rock,hard rock,subgenre_of,Q55296418,290afc44-ad41-4d51-9ca6-4ee88df0f4f8,https://www.wikidata.org/wiki/Q55296418
-,rock kapak,hard rock,subgenre_of,Q12702016,6d69d421-6547-4039-9ad3-93a8bef0460b,https://www.wikidata.org/wiki/Q12702016
-,britcore,hardcore hip hop,subgenre_of,Q918095,dfb59d7b-c690-4de7-a189-efe944ab60db,https://www.wikidata.org/wiki/Q918095
-,chopper,hardcore hip hop,subgenre_of,Q3791697,44c86fca-a84b-4967-abea-a3b5757c19b7,https://www.wikidata.org/wiki/Q3791697
-,gangsta rap,hardcore hip hop,subgenre_of,Q753679,bc8c2f79-dcea-43f3-962b-f0663868d42c,https://www.wikidata.org/wiki/Q753679
-,trap metal,hardcore hip hop,subgenre_of,Q55644985,260d1450-1055-4c5c-9c78-863253349a5a,https://www.wikidata.org/wiki/Q55644985
-,amapiano,house,subgenre_of,Q85741139,de3f8f85-1d8a-499f-9a1e-edad65a26dad,https://www.wikidata.org/wiki/Q85741139
-,bubbling house,house,subgenre_of,Q108297203,9ae2e708-136a-4954-8ec0-9ba13eae5e35,https://www.wikidata.org/wiki/Q108297203
-,changa tuki,house,subgenre_of,Q5071702,5c1976f4-700b-4737-95a6-fee0fa0a8442,https://www.wikidata.org/wiki/Q5071702
-,eletrofunk,house,subgenre_of,Q110101956,e5145fb2-e796-462d-bd53-fff2feedc996,https://www.wikidata.org/wiki/Q110101956
-,future funk,house,subgenre_of,Q80725127,4cc411c2-ec68-4aeb-8af5-d690e96eba88,https://www.wikidata.org/wiki/Q80725127
-,gqom,house,subgenre_of,Q29973057,51183839-ce7a-4d3b-9e04-78bd9de8c8d5,https://www.wikidata.org/wiki/Q29973057
-,kwaito,house,subgenre_of,Q956717,8894628d-7f01-4936-913f-949fcf6ae91b,https://www.wikidata.org/wiki/Q956717
-,phonk house,house,subgenre_of,Q123753500,6edcc882-b402-440c-975d-dd2f367956fb,https://www.wikidata.org/wiki/Q123753500
-,popcorn music,house,subgenre_of,Q109378734,afadfd9d-e7f3-48cc-89b7-e73eb04bc395,https://www.wikidata.org/wiki/Q109378734
-,speed garage,house,subgenre_of,Q780517,59c7776f-fd87-4cfb-a7a5-9fe66ec02b1b,https://www.wikidata.org/wiki/Q780517
-,jerk rap,hyphy,subgenre_of,Q135239105,f4462d4b-c7c1-4579-a0f9-907015ac9aee,https://www.wikidata.org/wiki/Q135239105
-,machine rock,industrial rock,subgenre_of,Q138830160,649ab447-fc25-4fb8-98ba-867dc97cac0f,https://www.wikidata.org/wiki/Q138830160
-,rautalanka,instrumental rock,subgenre_of,Q4390945,15d97569-718a-42e6-b740-c80b8aca8de5,https://www.wikidata.org/wiki/Q4390945
-,quiet storm,jazz fusion,subgenre_of,Q2746831,27b1c4a7-07f9-4dee-9362-b16530b5c73a,https://www.wikidata.org/wiki/Q2746831
-,math pop,math rock,subgenre_of,Q113676976,733c2be8-296b-41f4-abcb-3faa09591c43,https://www.wikidata.org/wiki/Q113676976
-,avant-garde metal,metal,subgenre_of,Q641357,77c0160b-8090-4493-b229-890addfee1df,https://www.wikidata.org/wiki/Q641357
-,drone metal,metal,subgenre_of,Q1433387,9e5374b1-1f09-4c27-827a-d4e6aff4cc29,https://www.wikidata.org/wiki/Q1433387
-,folk metal,metal,subgenre_of,Q484179,f5b0242a-ede0-4929-9361-4eddeb0516b5,https://www.wikidata.org/wiki/Q484179
-,glam metal,metal,subgenre_of,Q188539,818134e3-9392-4624-a13c-c4b19c54bccd,https://www.wikidata.org/wiki/Q188539
-,gothic metal,metal,subgenre_of,Q178145,c73392a9-adaf-4ee4-b911-97a5892ac917,https://www.wikidata.org/wiki/Q178145
-,heavy metal,metal,subgenre_of,Q38848,a6719055-99c4-47eb-beaa-71081f2376f9,https://www.wikidata.org/wiki/Q38848
-,industrial metal,metal,subgenre_of,Q208494,d4df54b5-67b4-4fb7-8f73-79e71717a501,https://www.wikidata.org/wiki/Q208494
-,kawaii metal,metal,subgenre_of,Q16096634,5319fada-431d-4b16-ac6f-37e24b2201b5,https://www.wikidata.org/wiki/Q16096634
-,neo-classical metal,metal,subgenre_of,Q725011,73c7a867-f928-480a-852b-179d59be79ec,https://www.wikidata.org/wiki/Q725011
-,pop metal,metal,subgenre_of,Q3908370,77365c92-f25b-4ed3-8d02-03aae8b6df0e,https://www.wikidata.org/wiki/Q3908370
-,post-metal,metal,subgenre_of,Q41343,e214700e-dae1-4b69-81e9-276e4e88fa32,https://www.wikidata.org/wiki/Q41343
-,power metal,metal,subgenre_of,Q57143,f0b0aa5f-ed81-456b-85ab-492002a29eeb,https://www.wikidata.org/wiki/Q57143
-,southern metal,metal,subgenre_of,Q56353998,6cac3aeb-00c3-4125-b1bc-ec5e074d6ea3,https://www.wikidata.org/wiki/Q56353998
-,stenchcore,metal,subgenre_of,Q112593597,dc90e0aa-c310-451f-ae06-de5184fdcb93,https://www.wikidata.org/wiki/Q112593597
-,stoner metal,metal,subgenre_of,Q1772422,5c76eb54-7342-4d1f-9d98-a93f2f6aa7f6,https://www.wikidata.org/wiki/Q1772422
-,symphonic metal,metal,subgenre_of,Q486415,2a4cae89-5a5a-44b7-9cf8-bf92c38a31dc,https://www.wikidata.org/wiki/Q486415
-,trance metal,metal,subgenre_of,Q5690120,a12fb710-1420-4e81-a24b-d82c7210c00f,https://www.wikidata.org/wiki/Q5690120
-,tamborzão,miami bass,subgenre_of,Q119438481,92b5b34b-c168-4883-8ccb-c37f720971b4,https://www.wikidata.org/wiki/Q119438481
-,techno bass,miami bass,subgenre_of,Q106522238,f89fe81d-acc4-4b34-ab75-6b8d15d60209,https://www.wikidata.org/wiki/Q106522238
-,mod revival,mod,subgenre_of,Q2280273,d7bed65c-06c4-4d3e-9cdf-3612728f9059,https://www.wikidata.org/wiki/Q2280273
-,jazz mugham,modal jazz,subgenre_of,Q17988509,0a84c545-a3c8-458a-b834-9556334d7287,https://www.wikidata.org/wiki/Q17988509
-,beat rock,new wave,subgenre_of,Q11331157,186a4056-03d6-4fa5-a987-fd8d680960a8,https://www.wikidata.org/wiki/Q11331157
-,neue deutsche welle,new wave,subgenre_of,Q646679,3ea5e230-c0e1-4c04-af91-2a4fb07b8afc,https://www.wikidata.org/wiki/Q646679
-,pigfuck,noise rock,subgenre_of,Q131535243,4a3546b4-ec9f-431f-8532-55434f1038ea,https://www.wikidata.org/wiki/Q131535243
-,shitgaze,noise rock,subgenre_of,Q120867282,72d66485-56c1-4b6a-8618-0aabad9bcd52,https://www.wikidata.org/wiki/Q120867282
-,bop,pop rap,subgenre_of,Q108297200,008fdc34-d27d-4400-bc39-21ce4db5d119,https://www.wikidata.org/wiki/Q108297200
-,frat rap,pop rap,subgenre_of,Q19708376,05299eea-f2bd-4de0-bc7f-1ab62d24947d,https://www.wikidata.org/wiki/Q19708376
-,beat music,pop rock,subgenre_of,Q546264,decc967b-5b70-453b-9107-0b4e7a00505f,https://www.wikidata.org/wiki/Q546264
-,beat rock,pop rock,subgenre_of,Q11331157,186a4056-03d6-4fa5-a987-fd8d680960a8,https://www.wikidata.org/wiki/Q11331157
-,britpop,pop rock,subgenre_of,Q189045,f1c9b874-7ef2-4e79-9419-c0bcb5f33a30,https://www.wikidata.org/wiki/Q189045
-,burmese stereo,pop rock,subgenre_of,Q109050964,3ead7360-888d-4858-aa03-4a1885c5dc61,https://www.wikidata.org/wiki/Q109050964
-,donosti sound,pop rock,subgenre_of,Q8770312,0c516b77-4590-4db7-93ba-9c2fa6f2a737,https://www.wikidata.org/wiki/Q8770312
-,jangle pop,pop rock,subgenre_of,Q1190565,6c207307-cac0-43cf-be8f-e2dde68a92f1,https://www.wikidata.org/wiki/Q1190565
-,manila sound,pop rock,subgenre_of,Q6749708,cd6aef47-745b-4f7e-a6e5-cfe8d28d9796,https://www.wikidata.org/wiki/Q6749708
-,neon pop punk,pop rock,subgenre_of,Q25099691,2228bcbf-78ca-424a-bf37-9cfa1566d82e,https://www.wikidata.org/wiki/Q25099691
-,pop yeh-yeh,pop rock,subgenre_of,Q12701217,d7c4cedb-ae3a-4905-b0f5-41713f472516,https://www.wikidata.org/wiki/Q12701217
-,tropical rock,pop rock,subgenre_of,Q6153278,8f2d1cd2-a4b3-4fec-b220-2c7074fddd94,https://www.wikidata.org/wiki/Q6153278
-,twee pop,pop rock,subgenre_of,Q370778,35709b28-c4d0-4019-b6ca-2eca017344b5,https://www.wikidata.org/wiki/Q370778
-,vocal surf,pop rock,subgenre_of,Q16011695,0bb94bd0-0025-479c-b398-41fb2f12f939,https://www.wikidata.org/wiki/Q16011695
-,motown,pop soul,subgenre_of,Q9078960,0c44a04f-f7ba-46a0-9dbe-1a21359cfa1e,https://www.wikidata.org/wiki/Q9078960
-,avant-prog,progressive rock,subgenre_of,Q3630966,e5abef91-49eb-491c-b0ce-c6dd4e1f2d19,https://www.wikidata.org/wiki/Q3630966
-,brutal prog,progressive rock,subgenre_of,Q100151423,f223062a-27f4-4cb0-9336-7a1ea3eee7ec,https://www.wikidata.org/wiki/Q100151423
-,canterbury scene,progressive rock,subgenre_of,Q727803,9c2f8b08-9bac-4bfd-b9ed-6381c65791e9,https://www.wikidata.org/wiki/Q727803
-,crossover prog,progressive rock,subgenre_of,Q65937817,eee90717-3eee-41bd-b463-003c180544bd,https://www.wikidata.org/wiki/Q65937817
-,symphonic prog,progressive rock,subgenre_of,Q106621063,166be36f-febb-4523-a005-1fb3603bd3f6,https://www.wikidata.org/wiki/Q106621063
-,heavy psych,psychedelic rock,subgenre_of,Q98528291,3bc3d7dd-2bc5-4848-a9ef-4b67c6f7c6f9,https://www.wikidata.org/wiki/Q98528291
-,cowpunk,punk,subgenre_of,Q2268922,ac4806f4-b2a8-43e8-8014-4f2bd9d64dad,https://www.wikidata.org/wiki/Q2268922
-,emo,punk,subgenre_of,Q10926,ef0c2769-9c8f-49fc-b66e-27b8242b004a,https://www.wikidata.org/wiki/Q10926
-,glam punk,punk,subgenre_of,Q1123745,feb9bb2f-0756-41d2-990b-2bba8746a7a0,https://www.wikidata.org/wiki/Q1123745
-,mod revival,punk,subgenre_of,Q2280273,d7bed65c-06c4-4d3e-9cdf-3612728f9059,https://www.wikidata.org/wiki/Q2280273
-,pigfuck,punk,subgenre_of,Q131535243,4a3546b4-ec9f-431f-8532-55434f1038ea,https://www.wikidata.org/wiki/Q131535243
-,proto-punk,punk,subgenre_of,Q27190,048a85aa-0713-40af-915f-7e34937ee23c,https://www.wikidata.org/wiki/Q27190
-,punk poetry audio recording,punk,subgenre_of,Q136445992,95b2b03c-6c84-4b5f-9385-ad185e32779b,https://www.wikidata.org/wiki/Q136445992
-,punk rock,punk,subgenre_of,Q3071,bd7e1d40-43b1-4ba5-97b3-05b891466962,https://www.wikidata.org/wiki/Q3071
-,celtic punk,punk rock,subgenre_of,Q1990122,36c0f210-b6c1-4481-bc7c-33de031a4046,https://www.wikidata.org/wiki/Q1990122
-,deathrock,punk rock,subgenre_of,Q1164252,d5e21e4f-f6fe-464d-b269-14cf670a6949,https://www.wikidata.org/wiki/Q1164252
-,gypsy punk,punk rock,subgenre_of,Q2715283,4ab0dfbd-1c0b-45e6-8cb8-3acf78a3bd77,https://www.wikidata.org/wiki/Q2715283
-,neue deutsche welle,punk rock,subgenre_of,Q646679,3ea5e230-c0e1-4c04-af91-2a4fb07b8afc,https://www.wikidata.org/wiki/Q646679
-,oi!,punk rock,subgenre_of,Q274401,221ff39c-4521-49e3-ab52-e4dde85efd1e,https://www.wikidata.org/wiki/Q274401
-,psychobilly,punk rock,subgenre_of,Q13627677,8a14f570-7297-438d-996d-8797f9b8cfcc,https://www.wikidata.org/wiki/Q13627677
-,punk rap,punk rock,subgenre_of,Q65089257,3385bb64-94ae-42bd-b43b-b8785835cfe7,https://www.wikidata.org/wiki/Q65089257
-,queercore,punk rock,subgenre_of,Q930995,2481fbdc-05ed-458d-9928-46f3336c343e,https://www.wikidata.org/wiki/Q930995
-,riot grrrl,punk rock,subgenre_of,Q677542,7f89796a-4b15-4d31-9d9b-639ec0be399a,https://www.wikidata.org/wiki/Q677542
-,surf punk,punk rock,subgenre_of,Q107697441,794ff79a-994a-4ecf-96e9-b7aa510a215f,https://www.wikidata.org/wiki/Q107697441
-,indorock,rock and roll,subgenre_of,Q2097664,fde4b353-2d97-4b57-af38-e7c53efa84f3,https://www.wikidata.org/wiki/Q2097664
-,tex-mex,roots rock,subgenre_of,Q107197766,532af7e7-79d1-4bd2-9416-7b7c5860a66e,https://www.wikidata.org/wiki/Q107197766
-,quiet storm,smooth jazz,subgenre_of,Q2746831,27b1c4a7-07f9-4dee-9362-b16530b5c73a,https://www.wikidata.org/wiki/Q2746831
-,quiet storm,smooth soul,subgenre_of,Q2746831,27b1c4a7-07f9-4dee-9362-b16530b5c73a,https://www.wikidata.org/wiki/Q2746831
-,red dirt,southern rock,subgenre_of,Q3422697,9a3ba843-1bdb-4bd9-a662-46a8396768ed,https://www.wikidata.org/wiki/Q3422697
-,hot rod music,surf,subgenre_of,Q112939200,cfeedbcb-3071-498e-8284-f58506096311,https://www.wikidata.org/wiki/Q112939200
-,surf punk,surf,subgenre_of,Q107697441,794ff79a-994a-4ecf-96e9-b7aa510a215f,https://www.wikidata.org/wiki/Q107697441
-,vocal surf,surf,subgenre_of,Q16011695,0bb94bd0-0025-479c-b398-41fb2f12f939,https://www.wikidata.org/wiki/Q16011695
-,swing revival,swing,subgenre_of,Q447962,6162d71d-6307-4021-8c50-a9524444f645,https://www.wikidata.org/wiki/Q447962
-,darksynth,synthwave,subgenre_of,Q60973191,c3632505-be72-487c-8430-f85bd6b3f7c9,https://www.wikidata.org/wiki/Q60973191
-,dreamwave,synthwave,subgenre_of,Q140005978,6fc0962d-52b9-4b38-ae43-26bd4b6af749,https://www.wikidata.org/wiki/Q140005978
-,outrun,synthwave,subgenre_of,Q140369806,0e03f72d-0423-4ed1-ab6c-51d5fa3e1bcd,https://www.wikidata.org/wiki/Q140369806
-,sovietwave,synthwave,subgenre_of,Q30895273,fa50a85d-fb61-441c-84a4-599482e190b6,https://www.wikidata.org/wiki/Q30895273
-,acid techno,techno,subgenre_of,Q341395,ba64013e-27bb-4f14-a530-8d25b296e0da,https://www.wikidata.org/wiki/Q341395
-,belgian hardcore techno,techno,subgenre_of,Q112663444,576ebd6b-d72f-4311-b445-cd30a1b6cb5c,https://www.wikidata.org/wiki/Q112663444
-,bleep techno,techno,subgenre_of,Q106522080,43ef7823-5f16-4c9b-840d-f6b0de83a9c4,https://www.wikidata.org/wiki/Q106522080
-,deep techno,techno,subgenre_of,Q106521662,6d9ae1bf-be62-4cf4-aa70-f6f831eea80f,https://www.wikidata.org/wiki/Q106521662
-,detroit techno,techno,subgenre_of,Q526463,88b01b1f-9151-4a1b-a9f7-608accdeaf20,https://www.wikidata.org/wiki/Q526463
-,hard techno,techno,subgenre_of,Q3084222,ed2e5e6b-2af6-4c7c-a9fb-e2e886bfda38,https://www.wikidata.org/wiki/Q3084222
-,melodic techno,techno,subgenre_of,Q110185782,7fc914c1-a44e-43fd-ace8-63a2c6550057,https://www.wikidata.org/wiki/Q110185782
-,minimal techno,techno,subgenre_of,Q1430587,c1313278-b276-4a79-9fc1-770dd62a8b83,https://www.wikidata.org/wiki/Q1430587
-,peak time techno,techno,subgenre_of,Q111182811,e7c41e03-c3df-4841-a9e8-3451bbbac0de,https://www.wikidata.org/wiki/Q111182811
-,techno body music,techno,subgenre_of,Q2693142,72b2e254-8ec9-4244-b1be-911a683ae0ff,https://www.wikidata.org/wiki/Q2693142
-,wonky techno,techno,subgenre_of,Q10856835,09a6e5f4-86e1-421c-9440-8da880dcc140,https://www.wikidata.org/wiki/Q10856835
-,brega funk,tecno brega,subgenre_of,Q97278139,719e578f-ebc9-4d47-bb40-14bd222900ed,https://www.wikidata.org/wiki/Q97278139
-,tecnofunk,tecno brega,subgenre_of,Q117193818,ead3ec76-41fa-4d3e-bddd-0c6f833a769f,https://www.wikidata.org/wiki/Q117193818
-,acid trance,trance,subgenre_of,Q481900,267433bc-721d-4d60-8455-e6ed1e0b922f,https://www.wikidata.org/wiki/Q481900
-,balearic trance,trance,subgenre_of,Q16837290,a57eaca8-4df0-4835-8581-1179a485729f,https://www.wikidata.org/wiki/Q16837290
-,big room trance,trance,subgenre_of,Q108831582,302123f6-aaa4-4dd1-91aa-aeb622536329,https://www.wikidata.org/wiki/Q108831582
-,dream trance,trance,subgenre_of,Q1339027,f32ff972-f3ea-41a4-80ae-650fe317abfc,https://www.wikidata.org/wiki/Q1339027
-,electro trance,trance,subgenre_of,Q11877639,cabec35a-16d0-47ff-9c89-398cc481c029,https://www.wikidata.org/wiki/Q11877639
-,eurotrance,trance,subgenre_of,Q890887,5549175d-c972-4038-b610-57e482c83608,https://www.wikidata.org/wiki/Q890887
-,hard nrg,trance,subgenre_of,Q5402470,b51565b2-b298-4f43-a775-e974e3ab063b,https://www.wikidata.org/wiki/Q5402470
-,hard trance,trance,subgenre_of,Q832665,c8acb78a-8337-4eae-9d19-48220dba03ac,https://www.wikidata.org/wiki/Q832665
-,hi-tech full-on,trance,subgenre_of,Q134997891,94eebdb4-b064-4e79-94b6-e4add8fdc784,https://www.wikidata.org/wiki/Q134997891
-,psychedelic trance,trance,subgenre_of,Q622871,b3cccf71-e843-4546-87fa-728055ba3147,https://www.wikidata.org/wiki/Q622871
-,tech trance,trance,subgenre_of,Q2302695,ec039eb4-e175-44af-82ed-f152349eca35,https://www.wikidata.org/wiki/Q2302695
-,trance 2.0,trance,subgenre_of,Q139807789,21326c45-a01b-4438-ac08-fed83d87c423,https://www.wikidata.org/wiki/Q139807789
-,uplifting trance,trance,subgenre_of,Q1136765,13e409d0-fe4a-4dd4-a957-6e06462b085f,https://www.wikidata.org/wiki/Q1136765
-,vocal trance,trance,subgenre_of,Q1027999,f4dec9c1-abe2-4f3f-adee-5aa8f395d5ce,https://www.wikidata.org/wiki/Q1027999
-,new jazz,trap,subgenre_of,Q125346571,4311c12a-ff5c-4099-b10e-a17470356412,https://www.wikidata.org/wiki/Q125346571
-,no melody trap,trap,subgenre_of,Q116960000,3ed50b54-98da-4854-bb72-807597a0ac2e,https://www.wikidata.org/wiki/Q116960000
-,phonk,trap,subgenre_of,Q116314630,38dd5ce2-96d8-4202-b477-75a857d78adb,https://www.wikidata.org/wiki/Q116314630
-,plugg music,trap,subgenre_of,Q109382160,213ac446-424b-43d9-8131-1ff1a23d192c,https://www.wikidata.org/wiki/Q109382160
-,regalia,trap,subgenre_of,Q122474221,2030b210-f0b8-4cb9-a59c-fa24f8cc2a92,https://www.wikidata.org/wiki/Q122474221
-,sigilkore,trap,subgenre_of,Q115485183,655210c4-70ea-4fc5-ba32-281a3579de5a,https://www.wikidata.org/wiki/Q115485183
-,trap metal,trap,subgenre_of,Q55644985,260d1450-1055-4c5c-9c78-863253349a5a,https://www.wikidata.org/wiki/Q55644985
-,trap shaabi,trap,subgenre_of,Q115063525,6bd59226-65ed-48b2-926f-8dc100071e2c,https://www.wikidata.org/wiki/Q115063525
-,tread rap,trap,subgenre_of,Q104847619,5ba3d031-03bb-4894-ab70-5db521a9c67a,https://www.wikidata.org/wiki/Q104847619
-,vocalese,vocal jazz,subgenre_of,Q2299060,5578942a-9ef8-4361-b473-daee384b301b,https://www.wikidata.org/wiki/Q2299060
-,hardwave,wave,subgenre_of,Q106388388,f9d29130-733d-443d-bb80-636701762220,https://www.wikidata.org/wiki/Q106388388
-,neo-grime,wave,subgenre_of,Q123009321,96fc9d7f-0406-4575-ab4d-37f705b1097d,https://www.wikidata.org/wiki/Q123009321
+approved,status,source_name,source_mbid,source_qid,relationship_type,target_name,target_mbid,target_qid,source_url
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q221772
+,existing_genre,acid jazz,7dc2b20f-3953-4874-b9bf-41b8ba06d20c,Q221772,influenced_by,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,https://www.wikidata.org/wiki/Q221772
+,existing_genre,ambient house,cc2327cf-88a3-476b-950c-296c382eabd9,Q2465085,influenced_by,ambient,608b0471-7531-4854-a348-e698c69cb699,Q193207,https://www.wikidata.org/wiki/Q2465085
+,existing_genre,ambient pop,2cdcecfe-3e7c-4055-ab34-78eceabe4d9b,Q33160145,influenced_by,ambient,608b0471-7531-4854-a348-e698c69cb699,Q193207,https://www.wikidata.org/wiki/Q33160145
+,existing_genre,ambient techno,1c6e4eae-915d-4662-a7ff-038920b67d9e,Q9149801,influenced_by,ambient,608b0471-7531-4854-a348-e698c69cb699,Q193207,https://www.wikidata.org/wiki/Q9149801
+,existing_genre,ambient techno,1c6e4eae-915d-4662-a7ff-038920b67d9e,Q9149801,influenced_by,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q9149801
+,existing_genre,ambient trance,b4b397c1-c3e8-4b8b-af20-be6fdac65994,Q4993553,influenced_by,trance,2afc2320-384f-43a4-a71e-1b763c485045,Q170435,https://www.wikidata.org/wiki/Q4993553
+,existing_genre,bachata,b413acf5-112a-4d44-a61f-9abe28f0dfac,Q40461,influenced_by,bolero,49fa872d-561c-4f8a-aea4-fbe7f67e1bd6,Q15830404,https://www.wikidata.org/wiki/Q40461
+,existing_genre,baroque pop,150eb95a-7739-4fde-a5fe-b62ca576a928,Q46046,influenced_by,baroque,9e44c2c9-8c44-4aa6-9de3-0f3e75b49f1b,Q8361,https://www.wikidata.org/wiki/Q46046
+,existing_genre,bedroom pop,cdb61215-4e59-4102-9f42-8ebf0f1db41b,Q28746819,influenced_by,lo-fi,65e2f3ad-e0bd-4627-bd83-cba7c8b6d011,Q1507298,https://www.wikidata.org/wiki/Q28746819
+,existing_genre,blackgaze,a687ea57-487a-440d-b5fd-2f1b2f8b1f57,Q16855754,influenced_by,post-metal,e214700e-dae1-4b69-81e9-276e4e88fa32,Q41343,https://www.wikidata.org/wiki/Q16855754
+,existing_genre,blackgaze,a687ea57-487a-440d-b5fd-2f1b2f8b1f57,Q16855754,influenced_by,post-rock,0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e,Q209137,https://www.wikidata.org/wiki/Q16855754
+,existing_genre,blackgaze,a687ea57-487a-440d-b5fd-2f1b2f8b1f57,Q16855754,influenced_by,shoegaze,a4012b2e-5c27-4f81-8781-9ae5998d882c,Q272167,https://www.wikidata.org/wiki/Q16855754
+,existing_genre,blues rock,58e325d5-54fd-4e98-b39a-3aa6bc319273,Q193355,influenced_by,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q193355
+,existing_genre,bossa nova,573a284f-2ae3-4636-af36-10fc1078d295,Q486263,influenced_by,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q486263
+,existing_genre,classical crossover,5e6d5394-6508-4ce2-87ee-90388b1a6b9c,Q56342556,influenced_by,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q56342556
+,existing_genre,country rap,9eb1c5f6-fa0a-495b-beb6-aba292fd3bbe,Q2706919,influenced_by,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q2706919
+,existing_genre,country rock,fb07b1e3-411d-4146-a0d6-3479c0e7557b,Q613408,influenced_by,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q613408
+,existing_genre,dariacore,5ea0841e-dd9b-46cd-85fc-b01373fa7b55,Q120484427,influenced_by,brostep,1dfc0cd3-bf39-4240-9265-96ced154425a,Q20903,https://www.wikidata.org/wiki/Q120484427
+,existing_genre,dariacore,5ea0841e-dd9b-46cd-85fc-b01373fa7b55,Q120484427,influenced_by,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,https://www.wikidata.org/wiki/Q120484427
+,existing_genre,dariacore,5ea0841e-dd9b-46cd-85fc-b01373fa7b55,Q120484427,influenced_by,jersey club,526c7a1e-d9da-4050-a567-be44c3cf1066,Q4965901,https://www.wikidata.org/wiki/Q120484427
+,existing_genre,dark disco,cbea6078-eff4-42e9-ad94-8a1a049ca5c5,Q109873537,influenced_by,coldwave,6f411023-a59f-4546-b8a3-ae8127911cec,Q2343562,https://www.wikidata.org/wiki/Q109873537
+,existing_genre,dark disco,cbea6078-eff4-42e9-ad94-8a1a049ca5c5,Q109873537,influenced_by,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q109873537
+,existing_genre,dark disco,cbea6078-eff4-42e9-ad94-8a1a049ca5c5,Q109873537,influenced_by,new beat,637d81ef-90b2-4385-9726-5ecf47daf4e4,Q1890098,https://www.wikidata.org/wiki/Q109873537
+,existing_genre,dark jazz,fd7b5582-e69c-40ad-90b1-d31db33be612,Q31837446,influenced_by,doom metal,db815815-60fe-44a3-9859-2232df479dc9,Q186170,https://www.wikidata.org/wiki/Q31837446
+,existing_genre,darksynth,c3632505-be72-487c-8430-f85bd6b3f7c9,Q60973191,influenced_by,french electro,bb55e7aa-ec06-4605-b867-ee66938713e1,Q113493820,https://www.wikidata.org/wiki/Q60973191
+,existing_genre,doom metal,db815815-60fe-44a3-9859-2232df479dc9,Q186170,influenced_by,acid rock,ef063b60-3206-466c-a7d8-7d317fcdf9fc,Q236932,https://www.wikidata.org/wiki/Q186170
+,existing_genre,drone,75c5866f-0212-4c02-9650-de475dda157e,Q650316,influenced_by,minimalism,8d9a00db-0b8b-41ff-9af7-d0f96793bdc5,Q572901,https://www.wikidata.org/wiki/Q650316
+,existing_genre,drone metal,9e5374b1-1f09-4c27-827a-d4e6aff4cc29,Q1433387,influenced_by,drone,75c5866f-0212-4c02-9650-de475dda157e,Q650316,https://www.wikidata.org/wiki/Q1433387
+,existing_genre,dub techno,16aab171-3dce-454e-bb96-2636f15813fc,Q1262781,influenced_by,dub,c72a5d45-75a8-4b35-9f48-67e49eb4b5e5,Q212688,https://www.wikidata.org/wiki/Q1262781
+,existing_genre,dubstep,1b50083b-1afa-4778-82c8-548b309af783,Q20474,influenced_by,2-step,db325bd7-ae64-40bd-966a-a3af3cef8bb9,Q1751409,https://www.wikidata.org/wiki/Q20474
+,existing_genre,dubstep,1b50083b-1afa-4778-82c8-548b309af783,Q20474,influenced_by,dub,c72a5d45-75a8-4b35-9f48-67e49eb4b5e5,Q212688,https://www.wikidata.org/wiki/Q20474
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,influenced_by,industrial,060beed7-e597-4c42-8e25-5bf8bd5dd3cb,Q487965,https://www.wikidata.org/wiki/Q372103
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,influenced_by,krautrock,ba318056-9ddf-46cd-8b95-61fc993b962d,Q320592,https://www.wikidata.org/wiki/Q372103
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,influenced_by,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q372103
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,influenced_by,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q372103
+,existing_genre,electro hop,6c1451bd-5d65-487d-8757-682a3592c702,Q784310,influenced_by,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q784310
+,existing_genre,electro hop,6c1451bd-5d65-487d-8757-682a3592c702,Q784310,influenced_by,electropop,3f3388b4-e36a-4bf8-a0be-66b10d92aaa4,Q188450,https://www.wikidata.org/wiki/Q784310
+,existing_genre,electro hop,6c1451bd-5d65-487d-8757-682a3592c702,Q784310,influenced_by,pop rap,da2fc3b4-b97d-491a-ac0f-8a731bee7237,Q2572585,https://www.wikidata.org/wiki/Q784310
+,existing_genre,electro trance,cabec35a-16d0-47ff-9c89-398cc481c029,Q11877639,influenced_by,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q11877639
+,existing_genre,electro-industrial,6e2e809f-8c54-4e0f-aca0-0642771ab3cf,Q1403744,influenced_by,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q1403744
+,existing_genre,electropop,3f3388b4-e36a-4bf8-a0be-66b10d92aaa4,Q188450,influenced_by,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q188450
+,existing_genre,electropop,3f3388b4-e36a-4bf8-a0be-66b10d92aaa4,Q188450,influenced_by,electroclash,cae57e98-c939-4b0e-ae49-8e0cb1bdc91d,Q861823,https://www.wikidata.org/wiki/Q188450
+,existing_genre,emo rap,f52f5fc5-3b75-4757-9d1f-4cabe6808856,Q12362064,influenced_by,alternative metal,7983ff25-ddf9-411e-a7f9-6cca238bff79,Q20378,https://www.wikidata.org/wiki/Q12362064
+,existing_genre,emo rap,f52f5fc5-3b75-4757-9d1f-4cabe6808856,Q12362064,influenced_by,rapcore,2cd7891d-c012-45f1-b1a1-86e34793f7fa,Q3930216,https://www.wikidata.org/wiki/Q12362064
+,existing_genre,ethereal wave,348a3ac2-4cad-4c93-8b3d-ec595ba60f80,Q284543,influenced_by,gothic rock,d9858aef-25bf-478b-b135-b900aa1f0fd1,Q485395,https://www.wikidata.org/wiki/Q284543
+,existing_genre,ethereal wave,348a3ac2-4cad-4c93-8b3d-ec595ba60f80,Q284543,influenced_by,new wave,56407f9d-3398-4bf3-bbbd-ea372fa5adeb,Q187760,https://www.wikidata.org/wiki/Q284543
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,eurobeat,8de96944-cabb-4864-893a-ed072d802046,Q848852,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,eurodance,e9a67960-9b49-4967-a1c9-c26360e9c612,Q216961,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,italo-disco,97a4a75a-6e49-4519-9684-ae2ccb2fc0f9,Q744417,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,uplifting trance,13e409d0-fe4a-4dd4-a957-6e06462b085f,Q1136765,https://www.wikidata.org/wiki/Q517415
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,influenced_by,vocal trance,f4dec9c1-abe2-4f3f-adee-5aa8f395d5ce,Q1027999,https://www.wikidata.org/wiki/Q517415
+,existing_genre,folk punk,6cec5b4d-3c64-44a6-914d-3e833432f631,Q1425661,influenced_by,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q1425661
+,existing_genre,folk rock,445dc48f-5233-4b4f-987f-867ff9ade836,Q186472,influenced_by,folk,a91eed3a-fdd0-494e-ade0-95ea4117f6eb,Q43343,https://www.wikidata.org/wiki/Q186472
+,existing_genre,funktronica,2fe74485-a939-4aa5-958f-ce09ba16906c,Q1091056,influenced_by,italo-disco,97a4a75a-6e49-4519-9684-ae2ccb2fc0f9,Q744417,https://www.wikidata.org/wiki/Q1091056
+,existing_genre,funktronica,2fe74485-a939-4aa5-958f-ce09ba16906c,Q1091056,influenced_by,synth funk,4dcf868a-cbcb-4969-beff-d75c91d0bd47,Q30632022,https://www.wikidata.org/wiki/Q1091056
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,influenced_by,big room house,d4b71a23-7dc0-4291-9a8d-a27d5dbbf9f2,Q15300817,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,influenced_by,melodic techno,7fc914c1-a44e-43fd-ace8-63a2c6550057,Q110185782,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,influenced_by,peak time techno,e7c41e03-c3df-4841-a9e8-3451bbbac0de,Q111182811,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,influenced_by,tech house,1f9c4b4a-c43d-40bd-b806-357153641fd0,Q598593,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,influenced_by,trance,2afc2320-384f-43a4-a71e-1b763c485045,Q170435,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,gengetone,691c7b1a-3734-4e17-af0e-73d7def0d47a,Q122034475,influenced_by,reggaeton,bb14fb18-af6b-4547-9130-47fc4b208f48,Q202930,https://www.wikidata.org/wiki/Q122034475
+,existing_genre,glam metal,818134e3-9392-4624-a13c-c4b19c54bccd,Q188539,influenced_by,glam rock,54d89e62-5bfb-42bc-a321-9230e6fdcd75,Q76092,https://www.wikidata.org/wiki/Q188539
+,existing_genre,gospel house,2f90721b-70be-4657-920f-4978ed0fc801,Q116875230,influenced_by,garage house,092f40b5-9157-41f2-8243-68b704cd0ed1,Q928825,https://www.wikidata.org/wiki/Q116875230
+,existing_genre,gospel house,2f90721b-70be-4657-920f-4978ed0fc801,Q116875230,influenced_by,gospel,08289b42-7e41-4987-9263-c28bb4c59da0,Q180268,https://www.wikidata.org/wiki/Q116875230
+,existing_genre,grime,51cfaac4-6696-480b-8f1b-27cfc789109c,Q1166726,influenced_by,dubstep,1b50083b-1afa-4778-82c8-548b309af783,Q20474,https://www.wikidata.org/wiki/Q1166726
+,existing_genre,grime,51cfaac4-6696-480b-8f1b-27cfc789109c,Q1166726,influenced_by,jungle,ea9b6ec3-fc8f-4c55-b2f9-19bd4511a986,Q1102161,https://www.wikidata.org/wiki/Q1166726
+,existing_genre,grime,51cfaac4-6696-480b-8f1b-27cfc789109c,Q1166726,influenced_by,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,https://www.wikidata.org/wiki/Q1166726
+,existing_genre,groove metal,1a85800e-945e-4a9d-824e-dbd21ca15757,Q241662,influenced_by,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,https://www.wikidata.org/wiki/Q241662
+,existing_genre,groove metal,1a85800e-945e-4a9d-824e-dbd21ca15757,Q241662,influenced_by,thrash metal,cc4cf136-5690-4ee3-a62b-b172febfe322,Q483352,https://www.wikidata.org/wiki/Q241662
+,existing_genre,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,influenced_by,blues rock,58e325d5-54fd-4e98-b39a-3aa6bc319273,Q193355,https://www.wikidata.org/wiki/Q38848
+,existing_genre,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,influenced_by,hard rock,51cb9f91-e6a2-41bf-891f-e78e3f1e52ab,Q83270,https://www.wikidata.org/wiki/Q38848
+,existing_genre,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,influenced_by,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q38848
+,existing_genre,hip hop soul,e031ab53-f85c-4d6a-a932-4000666e54de,Q2256407,influenced_by,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q2256407
+,existing_genre,hip hop soul,e031ab53-f85c-4d6a-a932-4000666e54de,Q2256407,influenced_by,new jack swing,dd497eac-e915-49a9-b1e4-482792acf397,Q840065,https://www.wikidata.org/wiki/Q2256407
+,existing_genre,hyperpop,a8a72860-0bf8-44fd-90a1-b947a8ac2c56,Q104695865,influenced_by,bubblegum pop,6fd83b83-9b63-47fa-a208-5f9e762f40ab,Q997481,https://www.wikidata.org/wiki/Q104695865
+,existing_genre,j-pop,eba7715e-ee26-4989-8d49-9db382955419,Q131578,influenced_by,kayōkyoku,7054e8e2-7c7b-4432-83b9-93423b361792,Q1418683,https://www.wikidata.org/wiki/Q131578
+,existing_genre,jazz rap,6061fb1b-d733-4643-a3d4-940c9a5e2ab8,Q255406,influenced_by,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q255406
+,existing_genre,jerk,54809f85-0ba7-40a6-ba5c-11e621062581,Q124692508,influenced_by,jerk rap,f4462d4b-c7c1-4579-a0f9-907015ac9aee,Q135239105,https://www.wikidata.org/wiki/Q124692508
+,existing_genre,jersey club rap,4d59de45-c22d-45f4-aee6-ae86ea8ea3fd,Q124399713,influenced_by,jersey club,526c7a1e-d9da-4050-a567-be44c3cf1066,Q4965901,https://www.wikidata.org/wiki/Q124399713
+,existing_genre,jersey drill,a0d184ef-df74-4d91-b82b-5a24dc658218,Q115483855,influenced_by,jersey club,526c7a1e-d9da-4050-a567-be44c3cf1066,Q4965901,https://www.wikidata.org/wiki/Q115483855
+,existing_genre,kawaii metal,5319fada-431d-4b16-ac6f-37e24b2201b5,Q16096634,influenced_by,j-pop,eba7715e-ee26-4989-8d49-9db382955419,Q131578,https://www.wikidata.org/wiki/Q16096634
+,existing_genre,kuduro,8134acbd-8822-4042-8e17-276599a3a843,Q1191544,influenced_by,garage house,092f40b5-9157-41f2-8243-68b704cd0ed1,Q928825,https://www.wikidata.org/wiki/Q1191544
+,existing_genre,kuduro,8134acbd-8822-4042-8e17-276599a3a843,Q1191544,influenced_by,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,https://www.wikidata.org/wiki/Q1191544
+,existing_genre,kuduro,8134acbd-8822-4042-8e17-276599a3a843,Q1191544,influenced_by,zouk,34d6235e-91cd-452f-95fb-2f8ce6508471,Q227045,https://www.wikidata.org/wiki/Q1191544
+,existing_genre,lofi hip-hop,d92aaf30-5941-4a65-b741-d9d48c80772a,Q97265899,influenced_by,lo-fi,65e2f3ad-e0bd-4627-bd83-cba7c8b6d011,Q1507298,https://www.wikidata.org/wiki/Q97265899
+,existing_genre,manila sound,cd6aef47-745b-4f7e-a6e5-cfe8d28d9796,Q6749708,influenced_by,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q6749708
+,existing_genre,manila sound,cd6aef47-745b-4f7e-a6e5-cfe8d28d9796,Q6749708,influenced_by,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q6749708
+,existing_genre,manila sound,cd6aef47-745b-4f7e-a6e5-cfe8d28d9796,Q6749708,influenced_by,soft rock,7d0c6a6b-5d56-4b1e-a8c7-e32194f246b9,Q217191,https://www.wikidata.org/wiki/Q6749708
+,existing_genre,melodic bass,2fa3bd85-9165-4773-b807-5ea5937cbee0,Q135493744,influenced_by,future bass,e254f865-58ea-4483-9b2f-1bc65febcd71,Q22908553,https://www.wikidata.org/wiki/Q135493744
+,existing_genre,melodic house,bd7072d4-359f-4441-9e04-2a8e39f6a279,Q116296482,influenced_by,deep house,7fa479e7-3d35-40d1-96f7-b619a5ca9d9f,Q874038,https://www.wikidata.org/wiki/Q116296482
+,existing_genre,melodic house,bd7072d4-359f-4441-9e04-2a8e39f6a279,Q116296482,influenced_by,organic house,640fb6e1-c2b9-40be-bbd0-4da3c4d4832c,Q109148913,https://www.wikidata.org/wiki/Q116296482
+,existing_genre,melodic house,bd7072d4-359f-4441-9e04-2a8e39f6a279,Q116296482,influenced_by,progressive house,70adb285-e1f7-458a-823f-5cbda5e291c4,Q915152,https://www.wikidata.org/wiki/Q116296482
+,existing_genre,melodic techno,7fc914c1-a44e-43fd-ace8-63a2c6550057,Q110185782,influenced_by,trance,2afc2320-384f-43a4-a71e-1b763c485045,Q170435,https://www.wikidata.org/wiki/Q110185782
+,existing_genre,midtempo bass,dc54ca20-4fd0-44bb-ac2c-0a004234ecc0,Q106477753,influenced_by,electro-industrial,6e2e809f-8c54-4e0f-aca0-0642771ab3cf,Q1403744,https://www.wikidata.org/wiki/Q106477753
+,existing_genre,midtempo bass,dc54ca20-4fd0-44bb-ac2c-0a004234ecc0,Q106477753,influenced_by,new beat,637d81ef-90b2-4385-9726-5ecf47daf4e4,Q1890098,https://www.wikidata.org/wiki/Q106477753
+,existing_genre,minneapolis sound,c78afd93-92ee-4330-b9bd-3c610c37c8df,Q6868046,influenced_by,new wave,56407f9d-3398-4bf3-bbbd-ea372fa5adeb,Q187760,https://www.wikidata.org/wiki/Q6868046
+,existing_genre,minneapolis sound,c78afd93-92ee-4330-b9bd-3c610c37c8df,Q6868046,influenced_by,synth-pop,988e91a3-3341-416d-b7f8-7dbef6848dac,Q1298934,https://www.wikidata.org/wiki/Q6868046
+,existing_genre,neo-classical metal,73c7a867-f928-480a-852b-179d59be79ec,Q725011,influenced_by,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q725011
+,existing_genre,neo-medieval folk,4910de6b-f795-4695-a758-5dcfb664e423,Q446241,influenced_by,medieval,4fc769b7-acac-4061-9129-ee8c6875b4c3,Q163775,https://www.wikidata.org/wiki/Q446241
+,existing_genre,operatic pop,dc9637d5-d505-4fc8-9841-8c4fd41fa056,Q2336819,influenced_by,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2336819
+,existing_genre,pop metal,77365c92-f25b-4ed3-8d02-03aae8b6df0e,Q3908370,influenced_by,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q3908370
+,existing_genre,pop rap,da2fc3b4-b97d-491a-ac0f-8a731bee7237,Q2572585,influenced_by,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2572585
+,existing_genre,post-dubstep,be85b02a-9cb7-47c8-a6c6-a214dde4b2b7,Q106130091,influenced_by,future garage,ad6d7f8d-2224-4708-8a00-0fdd838d4676,Q5510816,https://www.wikidata.org/wiki/Q106130091
+,existing_genre,post-dubstep,be85b02a-9cb7-47c8-a6c6-a214dde4b2b7,Q106130091,influenced_by,wonky,449e7cdf-0d7e-46aa-852d-96d81078abf3,Q1136045,https://www.wikidata.org/wiki/Q106130091
+,existing_genre,post-metal,e214700e-dae1-4b69-81e9-276e4e88fa32,Q41343,influenced_by,post-rock,0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e,Q209137,https://www.wikidata.org/wiki/Q41343
+,existing_genre,post-metal,e214700e-dae1-4b69-81e9-276e4e88fa32,Q41343,influenced_by,shoegaze,a4012b2e-5c27-4f81-8781-9ae5998d882c,Q272167,https://www.wikidata.org/wiki/Q41343
+,existing_genre,post-rock,0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e,Q209137,influenced_by,krautrock,ba318056-9ddf-46cd-8b95-61fc993b962d,Q320592,https://www.wikidata.org/wiki/Q209137
+,existing_genre,post-rock,0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e,Q209137,influenced_by,shoegaze,a4012b2e-5c27-4f81-8781-9ae5998d882c,Q272167,https://www.wikidata.org/wiki/Q209137
+,existing_genre,progressive rock,ae9b8279-3959-48d8-8a88-741a7f6d4a48,Q49451,influenced_by,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q49451
+,existing_genre,reggae rock,fab69fe7-de95-43f7-9629-67e520dfbebb,Q7308175,influenced_by,rock and roll,e4581b76-a842-440b-9b0f-1aa7a00a5c57,Q7749,https://www.wikidata.org/wiki/Q7308175
+,existing_genre,reggae rock,fab69fe7-de95-43f7-9629-67e520dfbebb,Q7308175,influenced_by,rocksteady,81638671-c67c-47cf-b21d-e92261068cf6,Q573484,https://www.wikidata.org/wiki/Q7308175
+,existing_genre,sambass,ea1dbc68-c880-4487-8656-6c273acb948e,Q3179786,influenced_by,samba,2447a0ec-e65f-48c7-b402-05cfe5c62cb7,Q11403,https://www.wikidata.org/wiki/Q3179786
+,existing_genre,shoegaze,a4012b2e-5c27-4f81-8781-9ae5998d882c,Q272167,influenced_by,post-rock,0bfffa19-4e4a-4bf7-bf53-6ec44f0a2f8e,Q209137,https://www.wikidata.org/wiki/Q272167
+,existing_genre,skweee,f3bab7c4-d649-4738-8a9a-d3874650c485,Q888137,influenced_by,chiptune,103a65bb-35d9-4d27-9c9b-f35a458621ba,Q135637,https://www.wikidata.org/wiki/Q888137
+,existing_genre,skweee,f3bab7c4-d649-4738-8a9a-d3874650c485,Q888137,influenced_by,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q888137
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,arena rock,26af3760-750a-4b5e-a699-78c87697585a,Q379033,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,blues rock,58e325d5-54fd-4e98-b39a-3aa6bc319273,Q193355,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,glam punk,feb9bb2f-0756-41d2-990b-2bba8746a7a0,Q1123745,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,glam rock,54d89e62-5bfb-42bc-a321-9230e6fdcd75,Q76092,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,hard rock,51cb9f91-e6a2-41bf-891f-e78e3f1e52ab,Q83270,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,influenced_by,pop metal,77365c92-f25b-4ed3-8d02-03aae8b6df0e,Q3908370,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,soul blues,83730b31-acac-49c5-b636-4f66231f8e23,Q2521569,influenced_by,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,https://www.wikidata.org/wiki/Q2521569
+,existing_genre,stoner metal,5c76eb54-7342-4d1f-9d98-a93f2f6aa7f6,Q1772422,influenced_by,blues rock,58e325d5-54fd-4e98-b39a-3aa6bc319273,Q193355,https://www.wikidata.org/wiki/Q1772422
+,existing_genre,stoner metal,5c76eb54-7342-4d1f-9d98-a93f2f6aa7f6,Q1772422,influenced_by,doom metal,db815815-60fe-44a3-9859-2232df479dc9,Q186170,https://www.wikidata.org/wiki/Q1772422
+,existing_genre,stoner metal,5c76eb54-7342-4d1f-9d98-a93f2f6aa7f6,Q1772422,influenced_by,psychedelic rock,146ef761-5ad9-48b4-b0b3-483104f7da48,Q206159,https://www.wikidata.org/wiki/Q1772422
+,existing_genre,stoner rock,aa5f0254-403e-496a-a388-c01abf62f39a,Q617240,influenced_by,acid rock,ef063b60-3206-466c-a7d8-7d317fcdf9fc,Q236932,https://www.wikidata.org/wiki/Q617240
+,existing_genre,stoner rock,aa5f0254-403e-496a-a388-c01abf62f39a,Q617240,influenced_by,doom metal,db815815-60fe-44a3-9859-2232df479dc9,Q186170,https://www.wikidata.org/wiki/Q617240
+,existing_genre,stoner rock,aa5f0254-403e-496a-a388-c01abf62f39a,Q617240,influenced_by,psychedelic rock,146ef761-5ad9-48b4-b0b3-483104f7da48,Q206159,https://www.wikidata.org/wiki/Q617240
+,existing_genre,tech house,1f9c4b4a-c43d-40bd-b806-357153641fd0,Q598593,influenced_by,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,https://www.wikidata.org/wiki/Q598593
+,existing_genre,tech trance,ec039eb4-e175-44af-82ed-f152349eca35,Q2302695,influenced_by,hard trance,c8acb78a-8337-4eae-9d19-48220dba03ac,Q832665,https://www.wikidata.org/wiki/Q2302695
+,existing_genre,tech trance,ec039eb4-e175-44af-82ed-f152349eca35,Q2302695,influenced_by,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,https://www.wikidata.org/wiki/Q2302695
+,existing_genre,thrash metal,cc4cf136-5690-4ee3-a62b-b172febfe322,Q483352,influenced_by,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q483352
+,existing_genre,toytown techno,b3d3eddf-092e-482c-8d77-63dee15ad982,Q22909461,influenced_by,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q22909461
+,existing_genre,toytown techno,b3d3eddf-092e-482c-8d77-63dee15ad982,Q22909461,influenced_by,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,https://www.wikidata.org/wiki/Q22909461
+,existing_genre,trance 2.0,21326c45-a01b-4438-ac08-fed83d87c423,Q139807789,influenced_by,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q139807789
+,existing_genre,trance 2.0,21326c45-a01b-4438-ac08-fed83d87c423,Q139807789,influenced_by,festival progressive house,3a50f3eb-f0fd-49e2-b51c-e79df3e025c1,Q106634944,https://www.wikidata.org/wiki/Q139807789
+,existing_genre,trap metal,260d1450-1055-4c5c-9c78-863253349a5a,Q55644985,influenced_by,metal,cc28f5aa-5e19-487c-88e1-e56b022f1fdd,Q12326776,https://www.wikidata.org/wiki/Q55644985
+,existing_genre,trip hop,45eb1d9c-588c-4dc8-9394-a14b7c8f02bc,Q205560,influenced_by,electronica,53a3cea3-17af-4421-a07a-5824b540aeb5,Q817138,https://www.wikidata.org/wiki/Q205560
+,existing_genre,trip hop,45eb1d9c-588c-4dc8-9394-a14b7c8f02bc,Q205560,influenced_by,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q205560
+,existing_genre,uk jackin',682002e1-0573-4162-8708-369aced0ef97,Q119438497,influenced_by,bassline,8ae6fbbe-2dd0-432e-a176-6678f48dffb4,Q4846346,https://www.wikidata.org/wiki/Q119438497
+,existing_genre,wave,dc935785-4fbf-4e18-b733-77917cde0c49,Q106369996,influenced_by,cloud rap,2346fb3e-8546-4119-a929-601db8e0a733,Q16829781,https://www.wikidata.org/wiki/Q106369996
+,existing_genre,wave,dc935785-4fbf-4e18-b733-77917cde0c49,Q106369996,influenced_by,trap,9a339aa8-a0e5-450c-95a7-b11517bb508f,Q2913982,https://www.wikidata.org/wiki/Q106369996
+,existing_genre,wave,dc935785-4fbf-4e18-b733-77917cde0c49,Q106369996,influenced_by,witch house,34ec5538-a91a-454f-b500-18253bb45c20,Q1840167,https://www.wikidata.org/wiki/Q106369996
+,existing_genre,2 tone,18797864-41b0-4602-8241-adbee761774c,Q209498,subgenre_of,ska,65877068-2116-4af6-89a2-838179a7e103,Q54365,https://www.wikidata.org/wiki/Q209498
+,existing_genre,2-step,db325bd7-ae64-40bd-966a-a3af3cef8bb9,Q1751409,subgenre_of,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,https://www.wikidata.org/wiki/Q1751409
+,existing_genre,acid house,54c01942-22fd-4184-9877-1db0089b18f1,Q341364,subgenre_of,rave,660e755a-1b66-440b-9b7c-fbcf245f4415,Q898709,https://www.wikidata.org/wiki/Q341364
+,existing_genre,acoustic texas blues,1fe1e0e3-b1fd-4b56-ab97-5a0517341579,Q98528141,subgenre_of,country blues,1a46845c-ed4d-48c5-a93f-45bb85cf56d1,Q649823,https://www.wikidata.org/wiki/Q98528141
+,existing_genre,acoustic texas blues,1fe1e0e3-b1fd-4b56-ab97-5a0517341579,Q98528141,subgenre_of,texas blues,6a579e9e-69ae-42ce-ad7d-d16baaec8255,Q1271752,https://www.wikidata.org/wiki/Q98528141
+,existing_genre,african blues,7f1133a5-0d7b-43e6-b238-7dbf2a7de1e2,Q2907328,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q2907328
+,existing_genre,afrobeats,b8793fdb-bbc8-4418-a6f8-05eafbbe07ef,Q25099840,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q25099840
+,existing_genre,afropiano,d42b567f-0952-424b-959d-bee6e5961cc0,Q116745991,subgenre_of,amapiano,de3f8f85-1d8a-499f-9a1e-edad65a26dad,Q85741139,https://www.wikidata.org/wiki/Q116745991
+,existing_genre,algorave,e0a9d0d1-b86f-4344-82a9-022a84627087,Q16002495,subgenre_of,experimental electronic,3832a068-e169-40cb-9638-d0b04342f3a3,Q105763581,https://www.wikidata.org/wiki/Q16002495
+,existing_genre,alternative folk,0b48a36c-630f-4ee7-8cf3-480e3dd8be65,Q28401204,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q28401204
+,existing_genre,ambient dub,9c143ab1-1506-4134-ba40-1660fbad7f51,Q3613770,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q3613770
+,existing_genre,ambient pop,2cdcecfe-3e7c-4055-ab34-78eceabe4d9b,Q33160145,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q33160145
+,existing_genre,ambient techno,1c6e4eae-915d-4662-a7ff-038920b67d9e,Q9149801,subgenre_of,deep techno,6d9ae1bf-be62-4cf4-aa70-f6f831eea80f,Q106521662,https://www.wikidata.org/wiki/Q9149801
+,existing_genre,ambient trance,b4b397c1-c3e8-4b8b-af20-be6fdac65994,Q4993553,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q4993553
+,existing_genre,anti-folk,19c3396c-edab-4bf7-ac53-6057788f0a48,Q574651,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q574651
+,existing_genre,art song,a93d203b-7399-4bcb-8600-579a508698d9,Q4797274,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q4797274
+,existing_genre,avant-folk,44830131-da6a-40b5-b3de-e2d241cced5f,Q108297184,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q108297184
+,existing_genre,avant-garde,b1c0c2ad-e5ae-4bb6-a1be-d66e195fd2d7,Q2332751,subgenre_of,classical,6ed4e4d1-9a97-4e2c-b8df-083754f154f4,Q1583807,https://www.wikidata.org/wiki/Q2332751
+,existing_genre,avant-garde pop,0e7a3c6a-4fbc-4b66-8201-9196032768ac,Q9162904,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q9162904
+,existing_genre,baggy,013161b9-3f21-468f-aa1f-28adf1eae085,Q4841596,subgenre_of,neo-psychedelia,cd99451c-f6d5-47c7-8d49-6c08b51e61aa,Q703778,https://www.wikidata.org/wiki/Q4841596
+,existing_genre,balani show,6f5d9680-2932-4901-b88b-60c2e7e3f814,Q108297187,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q108297187
+,existing_genre,balearic beat,2df69460-a03a-4557-8b0f-0bf95b8b0d36,Q2866725,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q2866725
+,existing_genre,balearic beat,2df69460-a03a-4557-8b0f-0bf95b8b0d36,Q2866725,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q2866725
+,existing_genre,balearic trance,a57eaca8-4df0-4835-8581-1179a485729f,Q16837290,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q16837290
+,existing_genre,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q4851628
+,existing_genre,ballet de cour,53a912f2-8883-4201-86f8-2d2c842c0706,Q122034643,subgenre_of,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,https://www.wikidata.org/wiki/Q122034643
+,existing_genre,baltimore club,6889a005-a736-4131-b399-510094d86db0,Q4852979,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q4852979
+,existing_genre,barber beats,6af98bb7-9232-48a7-b559-5f27dcbff3c2,Q115456684,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q115456684
+,existing_genre,barber beats,6af98bb7-9232-48a7-b559-5f27dcbff3c2,Q115456684,subgenre_of,vaporwave,e837fa08-f314-428f-af96-ceed9858e3b2,Q15733887,https://www.wikidata.org/wiki/Q115456684
+,existing_genre,battle rap,a0b9959b-15df-4372-8a72-5a581e55ae71,Q12302979,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q12302979
+,existing_genre,batucada,5ed45c54-2d5c-4b5f-adc2-55adb19269ea,Q19816,subgenre_of,samba,2447a0ec-e65f-48c7-b402-05cfe5c62cb7,Q11403,https://www.wikidata.org/wiki/Q19816
+,existing_genre,beat rock,186a4056-03d6-4fa5-a987-fd8d680960a8,Q11331157,subgenre_of,new wave,56407f9d-3398-4bf3-bbbd-ea372fa5adeb,Q187760,https://www.wikidata.org/wiki/Q11331157
+,existing_genre,beatdown hardcore,396d50dc-bf7c-40a8-90fd-30b81a50b31c,Q5724040,subgenre_of,hardcore punk,055a6e4d-d929-42ac-ba7a-9d063b254ea5,Q10922,https://www.wikidata.org/wiki/Q5724040
+,existing_genre,bedroom pop,cdb61215-4e59-4102-9f42-8ebf0f1db41b,Q28746819,subgenre_of,indie pop,f390be72-360b-41bb-a310-6a2e638779d2,Q842324,https://www.wikidata.org/wiki/Q28746819
+,existing_genre,belgian hardcore techno,576ebd6b-d72f-4311-b445-cd30a1b6cb5c,Q112663444,subgenre_of,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,https://www.wikidata.org/wiki/Q112663444
+,existing_genre,belgian hardcore techno,576ebd6b-d72f-4311-b445-cd30a1b6cb5c,Q112663444,subgenre_of,rave,660e755a-1b66-440b-9b7c-fbcf245f4415,Q898709,https://www.wikidata.org/wiki/Q112663444
+,existing_genre,big band,e7bb9a21-9556-4b85-bc78-5f69a3d0577d,Q105756581,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q105756581
+,existing_genre,big beat,aac07ae0-8acf-4249-b5c0-2762b53947a2,Q858579,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q858579
+,existing_genre,blue-eyed soul,650bda08-20ca-4012-b873-3b68c5768bdf,Q885561,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q885561
+,existing_genre,bluegrass,a1a7b40d-f6e6-48c1-a5fc-b15af73d7381,Q213714,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q213714
+,existing_genre,bluegrass,a1a7b40d-f6e6-48c1-a5fc-b15af73d7381,Q213714,subgenre_of,traditional country,037150a6-d83b-4307-908a-84201867186d,Q65943778,https://www.wikidata.org/wiki/Q213714
+,existing_genre,bluegrass gospel,01a2c709-21ce-404d-b338-14bc389ac753,Q21327441,subgenre_of,bluegrass,a1a7b40d-f6e6-48c1-a5fc-b15af73d7381,Q213714,https://www.wikidata.org/wiki/Q21327441
+,existing_genre,bluegrass gospel,01a2c709-21ce-404d-b338-14bc389ac753,Q21327441,subgenre_of,gospel,08289b42-7e41-4987-9263-c28bb4c59da0,Q180268,https://www.wikidata.org/wiki/Q21327441
+,existing_genre,blues rock,58e325d5-54fd-4e98-b39a-3aa6bc319273,Q193355,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q193355
+,existing_genre,bomba,bfcda809-1a59-49a5-abe9-e51d26ac8594,Q2278063,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q2278063
+,existing_genre,boogaloo,e195386e-6140-4b20-be18-4fbe4fd6ea5a,Q892958,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q892958
+,existing_genre,boogaloo,e195386e-6140-4b20-be18-4fbe4fd6ea5a,Q892958,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q892958
+,existing_genre,boogie,10fd28e3-51aa-4110-a3dd-032d8a141f99,Q4942839,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q4942839
+,existing_genre,bop,008fdc34-d27d-4400-bc39-21ce4db5d119,Q108297200,subgenre_of,chicago drill,b11f3064-4c98-472b-8877-2c69a9ede4e8,Q115691081,https://www.wikidata.org/wiki/Q108297200
+,existing_genre,bounce,ccd103a5-bf71-43a2-b715-244a81ac9950,Q4949812,subgenre_of,southern hip hop,7abbbbea-21ea-4167-bcea-48147bf642b8,Q1253172,https://www.wikidata.org/wiki/Q4949812
+,existing_genre,bounce beat,7c0d5f16-ab20-44f0-ae17-ff143a22f359,Q128792610,subgenre_of,go-go,6a84e9c9-87e8-423a-8c14-6d176d2a26b8,Q2697917,https://www.wikidata.org/wiki/Q128792610
+,existing_genre,brazilian phonk,4519564f-98ae-4c33-af8d-e9968ea41ab3,Q125455905,subgenre_of,drift phonk,5a401ed0-7024-40e5-981d-4aed335fe2f4,Q112997482,https://www.wikidata.org/wiki/Q125455905
+,existing_genre,brazilian phonk,4519564f-98ae-4c33-af8d-e9968ea41ab3,Q125455905,subgenre_of,funk mandelão,a9f57c3b-fede-4e59-b3fa-15cc036b210d,Q107010629,https://www.wikidata.org/wiki/Q125455905
+,existing_genre,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q663519
+,existing_genre,breakcore,8aad8a03-be38-48e4-aa43-5ca0f826c569,Q903735,subgenre_of,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,https://www.wikidata.org/wiki/Q903735
+,existing_genre,breaks,63eddc75-dbad-4a05-a365-e30d1e87bca8,Q65937774,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q65937774
+,existing_genre,brega funk,719e578f-ebc9-4d47-bb40-14bd222900ed,Q97278139,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q97278139
+,existing_genre,brill building,8c5defb4-95b6-42f6-bfee-8791f670f3a8,Q28206879,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q28206879
+,existing_genre,britcore,dfb59d7b-c690-4de7-a189-efe944ab60db,Q918095,subgenre_of,hardcore hip hop,12b013ff-cf03-4fa0-8e1b-c9b7f5d27f90,Q966564,https://www.wikidata.org/wiki/Q918095
+,existing_genre,british blues,a2658d31-5ee4-4e8b-95de-caad82a41e9a,Q918542,subgenre_of,electric blues,8164d906-055d-4ca8-9ab2-14204b301cc3,Q640097,https://www.wikidata.org/wiki/Q918542
+,existing_genre,british rhythm & blues,31e04673-75cd-4ae0-af3c-ad9081e39f5b,Q4971442,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q4971442
+,existing_genre,british rhythm & blues,31e04673-75cd-4ae0-af3c-ad9081e39f5b,Q4971442,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q4971442
+,existing_genre,bro-country,f3739c4c-7297-48e6-a3d7-1ab737c0d9a0,Q16954055,subgenre_of,country pop,2de61e9c-de1d-47c8-999d-5b44c0cfeca1,Q2280497,https://www.wikidata.org/wiki/Q16954055
+,existing_genre,broken beat,cf9daa9d-74e2-4eff-b0eb-7269bbca6501,Q2406633,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q2406633
+,existing_genre,brostep,1dfc0cd3-bf39-4240-9265-96ced154425a,Q20903,subgenre_of,dubstep,1b50083b-1afa-4778-82c8-548b309af783,Q20474,https://www.wikidata.org/wiki/Q20903
+,existing_genre,bubblegum pop,6fd83b83-9b63-47fa-a208-5f9e762f40ab,Q997481,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q997481
+,existing_genre,bubbling,d58c4439-f191-4344-80b9-f8887db4485f,Q106876075,subgenre_of,dancehall,6c3503e3-bae3-42de-9e4c-7861f2053fbe,Q474027,https://www.wikidata.org/wiki/Q106876075
+,existing_genre,bubbling,d58c4439-f191-4344-80b9-f8887db4485f,Q106876075,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q106876075
+,existing_genre,budots,7321525e-30a2-441e-aeb1-549f47f6a26f,Q100922002,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q100922002
+,existing_genre,burmese stereo,3ead7360-888d-4858-aa03-4a1885c5dc61,Q109050964,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q109050964
+,existing_genre,candombe beat,98c1efff-ea21-470e-9e40-e19f6dff1211,Q24935256,subgenre_of,beat music,decc967b-5b70-453b-9107-0b4e7a00505f,Q546264,https://www.wikidata.org/wiki/Q24935256
+,existing_genre,cantata,ce70ed18-0f2d-47a9-bcee-45a1b3cc3225,Q174873,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q174873
+,existing_genre,celtic electronica,c4496647-f9f9-4b0b-b97f-22ef8f1a432a,Q106641525,subgenre_of,celtic,34edc6ac-d431-4b36-be15-ecd17533e5e2,Q854451,https://www.wikidata.org/wiki/Q106641525
+,existing_genre,celtic new age,fff215c1-bded-4749-9d44-d29bf44c6be4,Q98528207,subgenre_of,celtic,34edc6ac-d431-4b36-be15-ecd17533e5e2,Q854451,https://www.wikidata.org/wiki/Q98528207
+,existing_genre,celtic new age,fff215c1-bded-4749-9d44-d29bf44c6be4,Q98528207,subgenre_of,new age,6c76d9ec-0924-4fc9-bb22-91a695ca09d6,Q213121,https://www.wikidata.org/wiki/Q98528207
+,existing_genre,celtic punk,36c0f210-b6c1-4481-bc7c-33de031a4046,Q1990122,subgenre_of,folk punk,6cec5b4d-3c64-44a6-914d-3e833432f631,Q1425661,https://www.wikidata.org/wiki/Q1990122
+,existing_genre,chamber folk,f0c26658-95b8-46b8-b167-fdc9a659465b,Q98528178,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q98528178
+,existing_genre,chamber pop,f0843e91-c025-4dd7-8aef-6fe3d35470d9,Q22991878,subgenre_of,indie pop,f390be72-360b-41bb-a310-6a2e638779d2,Q842324,https://www.wikidata.org/wiki/Q22991878
+,existing_genre,chanson à texte,5ac95ee1-e4ea-48fa-b87a-3ced0ecab745,Q2956176,subgenre_of,singer-songwriter,455f264b-db00-4716-991d-fbd32dc24523,Q89363113,https://www.wikidata.org/wiki/Q2956176
+,existing_genre,chicago blues,f1e26a78-3e85-4365-a34d-dc4b5389b29d,Q1071873,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1071873
+,existing_genre,chicago blues,f1e26a78-3e85-4365-a34d-dc4b5389b29d,Q1071873,subgenre_of,electric blues,8164d906-055d-4ca8-9ab2-14204b301cc3,Q640097,https://www.wikidata.org/wiki/Q1071873
+,existing_genre,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q757143
+,existing_genre,chopped and screwed,8a2e8d9c-3402-4e83-b35d-a23e8016461a,Q2261628,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q2261628
+,existing_genre,chopper,44c86fca-a84b-4967-abea-a3b5757c19b7,Q3791697,subgenre_of,hardcore hip hop,12b013ff-cf03-4fa0-8e1b-c9b7f5d27f90,Q966564,https://www.wikidata.org/wiki/Q3791697
+,existing_genre,christian metal,8e7216a9-c5c2-4d47-b70b-2ef148c727c6,Q822914,subgenre_of,christian rock,c02cd2c5-9316-4046-a241-f74b773fee06,Q753520,https://www.wikidata.org/wiki/Q822914
+,existing_genre,christian metal,8e7216a9-c5c2-4d47-b70b-2ef148c727c6,Q822914,subgenre_of,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,https://www.wikidata.org/wiki/Q822914
+,existing_genre,cinematic classical,23b490c7-69f9-418c-8e63-32f1a683dcf1,Q106594706,subgenre_of,contemporary classical,a190bb32-e0a7-4c56-b142-5cf9cfcfa713,Q612024,https://www.wikidata.org/wiki/Q106594706
+,existing_genre,city pop,5fef47af-772b-48e2-8e49-855f7d999e81,Q11307326,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q11307326
+,existing_genre,classic rock,93244085-20e5-4f16-9067-1d19143b3810,Q56351111,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q56351111
+,existing_genre,classical period,095695ad-5a3e-4eda-b169-6f3f9cc9fa0d,Q17723,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q17723
+,existing_genre,close harmony,87b252c8-74f8-40f1-9bd6-8e86ca666ebc,Q135687210,subgenre_of,traditional country,037150a6-d83b-4307-908a-84201867186d,Q65943778,https://www.wikidata.org/wiki/Q135687210
+,existing_genre,cocktail nation,5d86d992-3444-4528-a385-a0fdb34ff093,Q108297218,subgenre_of,easy listening,ca06817d-8622-4120-b49d-96921c8bb767,Q848399,https://www.wikidata.org/wiki/Q108297218
+,existing_genre,coke rap,caca7aa8-7c7f-47e0-b2a2-40dd55340b48,Q137541541,subgenre_of,gangsta rap,bc8c2f79-dcea-43f3-962b-f0663868d42c,Q753679,https://www.wikidata.org/wiki/Q137541541
+,existing_genre,coldwave,6f411023-a59f-4546-b8a3-ae8127911cec,Q2343562,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q2343562
+,existing_genre,comedy hip hop,a8ee2ad0-eadd-4082-9585-904def112c70,Q602646,subgenre_of,comedy,119ecf69-7d87-4f63-bc83-2959a0111a55,Q5151495,https://www.wikidata.org/wiki/Q602646
+,existing_genre,comedy hip hop,a8ee2ad0-eadd-4082-9585-904def112c70,Q602646,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q602646
+,existing_genre,comedy rock,8b945b77-ccf8-4e55-a9a5-103cca5c1c96,Q1391336,subgenre_of,comedy,119ecf69-7d87-4f63-bc83-2959a0111a55,Q5151495,https://www.wikidata.org/wiki/Q1391336
+,existing_genre,complextro,d20c40f8-935f-43f3-80cb-b65857abb7fc,Q11691380,subgenre_of,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q11691380
+,existing_genre,comédie-ballet,88b6d28d-3bd6-4082-9fcc-f5b04928f870,Q1123381,subgenre_of,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,https://www.wikidata.org/wiki/Q1123381
+,existing_genre,concerto for orchestra,99a5cadf-4c04-430e-9ffb-29fae682e125,Q96870628,subgenre_of,concerto,7969288f-182d-4cef-b68d-870cc4c753da,Q9748,https://www.wikidata.org/wiki/Q96870628
+,existing_genre,conscious hip hop,c0e73bb6-37a4-485e-aaea-11c63b40c9f3,Q141459,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q141459
+,existing_genre,contemporary classical,a190bb32-e0a7-4c56-b142-5cf9cfcfa713,Q612024,subgenre_of,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,https://www.wikidata.org/wiki/Q612024
+,existing_genre,contemporary country,31c0b6ff-a356-4c73-91d7-203c80e6646b,Q65937954,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q65937954
+,existing_genre,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,subgenre_of,folk,a91eed3a-fdd0-494e-ade0-95ea4117f6eb,Q43343,https://www.wikidata.org/wiki/Q106298881
+,existing_genre,contemporary gospel,6aeacd9a-3964-4ca4-9e3c-23ec8bd8848d,Q5967604,subgenre_of,contemporary christian,2b4f0036-79a0-4ce0-a38c-4c0c8e61c579,Q1379958,https://www.wikidata.org/wiki/Q5967604
+,existing_genre,contemporary gospel,6aeacd9a-3964-4ca4-9e3c-23ec8bd8848d,Q5967604,subgenre_of,gospel,08289b42-7e41-4987-9263-c28bb4c59da0,Q180268,https://www.wikidata.org/wiki/Q5967604
+,existing_genre,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q850412
+,existing_genre,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q850412
+,existing_genre,corrido,d60ef35c-e367-4272-9b25-e3f2ecebb2aa,Q869210,subgenre_of,ballad,17b58d38-1110-4f5a-9412-b0314329622b,Q116690343,https://www.wikidata.org/wiki/Q869210
+,existing_genre,country blues,1a46845c-ed4d-48c5-a93f-45bb85cf56d1,Q649823,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q649823
+,existing_genre,country folk,984e6cb2-823e-4709-a23b-233f7f2ee3aa,Q1773654,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q1773654
+,existing_genre,country folk,984e6cb2-823e-4709-a23b-233f7f2ee3aa,Q1773654,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q1773654
+,existing_genre,country gospel,91748dd2-616c-4ba4-8178-90a08dfc3780,Q5110317,subgenre_of,gospel,08289b42-7e41-4987-9263-c28bb4c59da0,Q180268,https://www.wikidata.org/wiki/Q5110317
+,existing_genre,country gospel,91748dd2-616c-4ba4-8178-90a08dfc3780,Q5110317,subgenre_of,traditional country,037150a6-d83b-4307-908a-84201867186d,Q65943778,https://www.wikidata.org/wiki/Q5110317
+,existing_genre,country pop,2de61e9c-de1d-47c8-999d-5b44c0cfeca1,Q2280497,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q2280497
+,existing_genre,country pop,2de61e9c-de1d-47c8-999d-5b44c0cfeca1,Q2280497,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2280497
+,existing_genre,countrypolitan,284af738-d94d-44c6-8971-d998bbf46356,Q106561868,subgenre_of,country pop,2de61e9c-de1d-47c8-999d-5b44c0cfeca1,Q2280497,https://www.wikidata.org/wiki/Q106561868
+,existing_genre,countrypolitan,284af738-d94d-44c6-8971-d998bbf46356,Q106561868,subgenre_of,nashville sound,2684d72e-76ea-406d-ad64-fa292209b5ac,Q1751782,https://www.wikidata.org/wiki/Q106561868
+,existing_genre,coupé-décalé,9d966bd4-89d5-4d6a-a408-eeb8c300c426,Q513357,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q513357
+,existing_genre,cowboy poetry,3ab617e2-a0b0-478d-9684-38b76869d5e5,Q5179572,subgenre_of,poetry,15570d3c-756e-429e-ad67-653cb29ae886,Q108669571,https://www.wikidata.org/wiki/Q5179572
+,existing_genre,crime jazz,cf64f76d-35a1-4d15-93a2-9ead67f67da7,Q113493826,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q113493826
+,existing_genre,cruise,6abf434f-9122-4150-a21c-cb87d67df462,Q117198196,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q117198196
+,existing_genre,crunkcore,03ea79fb-02a5-46e3-914b-49ca5dd67a86,Q2426383,subgenre_of,crunk,44c375ed-1041-4aa7-a2a0-05fb28135da3,Q936573,https://www.wikidata.org/wiki/Q2426383
+,existing_genre,crunkcore,03ea79fb-02a5-46e3-914b-49ca5dd67a86,Q2426383,subgenre_of,post-hardcore,aec382b7-b635-470c-9051-2f84e0b5ea1e,Q377910,https://www.wikidata.org/wiki/Q2426383
+,existing_genre,cyberpunk,75858cef-eb30-4787-b524-3e04a41698cc,Q106582942,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q106582942
+,existing_genre,dance-pop,b739a895-85ed-4ad3-8717-4e9ef5387dd8,Q211756,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q211756
+,existing_genre,dance-punk,509c006f-67c2-4c54-a568-d2b415cb0642,Q1643549,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q1643549
+,existing_genre,dance-punk revival,c988e593-ee53-4b23-a99f-7a9b75d58acd,Q133501932,subgenre_of,dance-punk,509c006f-67c2-4c54-a568-d2b415cb0642,Q1643549,https://www.wikidata.org/wiki/Q133501932
+,existing_genre,dance-punk revival,c988e593-ee53-4b23-a99f-7a9b75d58acd,Q133501932,subgenre_of,post-punk revival,b8495241-e3c7-445b-82db-cea5ebe9ea7a,Q1899347,https://www.wikidata.org/wiki/Q133501932
+,existing_genre,dancehall,6c3503e3-bae3-42de-9e4c-7861f2053fbe,Q474027,subgenre_of,reggae,02b2f720-d06e-42ce-85c2-1ecd4191ffcb,Q9794,https://www.wikidata.org/wiki/Q474027
+,existing_genre,dariacore,5ea0841e-dd9b-46cd-85fc-b01373fa7b55,Q120484427,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q120484427
+,existing_genre,dark ambient,01ecf8e4-7f7a-4145-ae97-504d3109633d,Q756956,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q756956
+,existing_genre,dark disco,cbea6078-eff4-42e9-ad94-8a1a049ca5c5,Q109873537,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q109873537
+,existing_genre,dark electro,24db3574-7c54-4d9b-b238-8d17eb7e8d63,Q4155078,subgenre_of,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q4155078
+,existing_genre,dark folk,16103855-c0f1-4221-81d8-eafc53b1b41c,Q106621114,subgenre_of,neofolk,e94c28db-21a2-43de-9e58-8113fba2c732,Q775614,https://www.wikidata.org/wiki/Q106621114
+,existing_genre,dark wave,c4a72fcd-e291-43c8-a546-9ce1764ff31b,Q3840596,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q3840596
+,existing_genre,deathcore,d39cbc30-7dc6-4194-8f99-6d35dd602451,Q475221,subgenre_of,death metal,eacfa027-2fad-413f-a2f1-80fa43674f0b,Q483251,https://www.wikidata.org/wiki/Q475221
+,existing_genre,deathcore,d39cbc30-7dc6-4194-8f99-6d35dd602451,Q475221,subgenre_of,metalcore,62f88295-0605-4ce8-958b-2e0063ece47e,Q183862,https://www.wikidata.org/wiki/Q475221
+,existing_genre,deathrock,d5e21e4f-f6fe-464d-b269-14cf670a6949,Q1164252,subgenre_of,gothic rock,d9858aef-25bf-478b-b135-b900aa1f0fd1,Q485395,https://www.wikidata.org/wiki/Q1164252
+,existing_genre,deejay,0de2f24b-96ba-4358-8daf-b10ce0b2f2d2,Q98528252,subgenre_of,reggae,02b2f720-d06e-42ce-85c2-1ecd4191ffcb,Q9794,https://www.wikidata.org/wiki/Q98528252
+,existing_genre,deep tech,82c2ef18-d28a-48fa-992e-793328bcc117,Q112829330,subgenre_of,tech house,1f9c4b4a-c43d-40bd-b806-357153641fd0,Q598593,https://www.wikidata.org/wiki/Q112829330
+,existing_genre,delta blues,b0702eb4-2951-4e1f-bbcd-dd9b0ec63c7c,Q1127539,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1127539
+,existing_genre,delta blues,b0702eb4-2951-4e1f-bbcd-dd9b0ec63c7c,Q1127539,subgenre_of,country blues,1a46845c-ed4d-48c5-a93f-45bb85cf56d1,Q649823,https://www.wikidata.org/wiki/Q1127539
+,existing_genre,desert blues,47394ce1-1a4d-45d2-8ee2-9b6340bb124a,Q7800608,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q7800608
+,existing_genre,digicore,b48ff5e2-b1da-4938-ad94-8411171d5170,Q107515261,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q107515261
+,existing_genre,digital cumbia,bcdbf8df-f5b0-4f30-b01e-5d2ad5ac48e8,Q1143744,subgenre_of,cumbia,7cd4173c-fef8-4e99-a527-98a25b6487c0,Q723418,https://www.wikidata.org/wiki/Q1143744
+,existing_genre,digital hardcore,6d12e828-40a5-4ebc-a5b0-aa5506e2efd0,Q56580,subgenre_of,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,https://www.wikidata.org/wiki/Q56580
+,existing_genre,dirty south,4f9a1d5e-ee21-474a-b9a2-720ace91a641,Q8560269,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q8560269
+,existing_genre,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q58339
+,existing_genre,donosti sound,0c516b77-4590-4db7-93ba-9c2fa6f2a737,Q8770312,subgenre_of,indie pop,f390be72-360b-41bb-a310-6a2e638779d2,Q842324,https://www.wikidata.org/wiki/Q8770312
+,existing_genre,donosti sound,0c516b77-4590-4db7-93ba-9c2fa6f2a737,Q8770312,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q8770312
+,existing_genre,doo-wop,1696f12e-9f01-4309-be9d-116e31ac65b7,Q546359,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q546359
+,existing_genre,dream pop,6242615b-5620-465b-b6fb-2e593e90cbad,Q592330,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q592330
+,existing_genre,dreampunk,8c8caf98-9744-4073-b4ad-9c226163f9e5,Q106583068,subgenre_of,vaporwave,e837fa08-f314-428f-af96-ceed9858e3b2,Q15733887,https://www.wikidata.org/wiki/Q106583068
+,existing_genre,drift phonk,5a401ed0-7024-40e5-981d-4aed335fe2f4,Q112997482,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q112997482
+,existing_genre,drone,75c5866f-0212-4c02-9650-de475dda157e,Q650316,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q650316
+,existing_genre,drum and bass,462f9321-6103-49c9-b6db-96219bce6f62,Q188994,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q188994
+,existing_genre,drumstep,685717fe-3d0d-4d99-a4bf-1b9d89112de2,Q24876318,subgenre_of,brostep,1dfc0cd3-bf39-4240-9265-96ced154425a,Q20903,https://www.wikidata.org/wiki/Q24876318
+,existing_genre,dub techno,16aab171-3dce-454e-bb96-2636f15813fc,Q1262781,subgenre_of,deep techno,6d9ae1bf-be62-4cf4-aa70-f6f831eea80f,Q106521662,https://www.wikidata.org/wiki/Q1262781
+,existing_genre,dungeon synth,c89a76aa-2149-499e-946b-8299aa2f4ab3,Q48971892,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q48971892
+,existing_genre,dutch house,7201af41-f0f5-4b21-b09b-d0bf86e7b3e6,Q1228230,subgenre_of,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q1228230
+,existing_genre,easycore,a437d67e-493d-4933-85b7-1c3e0c170d96,Q3046632,subgenre_of,metalcore,62f88295-0605-4ce8-958b-2e0063ece47e,Q183862,https://www.wikidata.org/wiki/Q3046632
+,existing_genre,easycore,a437d67e-493d-4933-85b7-1c3e0c170d96,Q3046632,subgenre_of,pop punk,60e21d01-ce21-4127-86b7-aada79558dab,Q487914,https://www.wikidata.org/wiki/Q3046632
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q372103
+,existing_genre,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q372103
+,existing_genre,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q851213
+,existing_genre,electric blues,8164d906-055d-4ca8-9ab2-14204b301cc3,Q640097,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q640097
+,existing_genre,electric texas blues,567040ee-90a1-4da9-9697-f49e31603898,Q98528142,subgenre_of,electric blues,8164d906-055d-4ca8-9ab2-14204b301cc3,Q640097,https://www.wikidata.org/wiki/Q98528142
+,existing_genre,electric texas blues,567040ee-90a1-4da9-9697-f49e31603898,Q98528142,subgenre_of,texas blues,6a579e9e-69ae-42ce-ad7d-d16baaec8255,Q1271752,https://www.wikidata.org/wiki/Q98528142
+,existing_genre,electro,60f00d05-df4d-496e-8f5a-c45c03a56ad4,Q217597,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q217597
+,existing_genre,electro latino,904c0b6b-8008-4feb-9410-4ed61c7ce07a,Q19358266,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q19358266
+,existing_genre,electro swing,9b1af4d0-2196-43d4-bbca-845a2e02d962,Q602561,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q602561
+,existing_genre,electro-disco,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,Q98528149,subgenre_of,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q98528149
+,existing_genre,electro-disco,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,Q98528149,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q98528149
+,existing_genre,electro-funk,4f476710-cd29-400f-98fe-7782e1f00e06,Q1325963,subgenre_of,funk,fe4ba6a1-9873-4fd0-a12b-a70c81818514,Q164444,https://www.wikidata.org/wiki/Q1325963
+,existing_genre,electro-industrial,6e2e809f-8c54-4e0f-aca0-0642771ab3cf,Q1403744,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q1403744
+,existing_genre,electroacoustic,463066ef-ac54-4dae-9c83-73824c2c8432,Q1326777,subgenre_of,contemporary classical,a190bb32-e0a7-4c56-b142-5cf9cfcfa713,Q612024,https://www.wikidata.org/wiki/Q1326777
+,existing_genre,electroacoustic,463066ef-ac54-4dae-9c83-73824c2c8432,Q1326777,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q1326777
+,existing_genre,electroacoustic,463066ef-ac54-4dae-9c83-73824c2c8432,Q1326777,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q1326777
+,existing_genre,electroacoustic improvisation,a66b92bb-79dc-48ba-b9c8-bd501b984e2b,Q3587612,subgenre_of,free improvisation,6a1ba2f9-1e5b-446f-9ffa-c0b0963aa08f,Q592060,https://www.wikidata.org/wiki/Q3587612
+,existing_genre,electroclash,cae57e98-c939-4b0e-ae49-8e0cb1bdc91d,Q861823,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q861823
+,existing_genre,electronicore,f9720c77-3574-4fe8-823b-c290b117222e,Q2084353,subgenre_of,metalcore,62f88295-0605-4ce8-958b-2e0063ece47e,Q183862,https://www.wikidata.org/wiki/Q2084353
+,existing_genre,electronicore,f9720c77-3574-4fe8-823b-c290b117222e,Q2084353,subgenre_of,post-hardcore,aec382b7-b635-470c-9051-2f84e0b5ea1e,Q377910,https://www.wikidata.org/wiki/Q2084353
+,existing_genre,electrotango,b4d22964-4640-474e-a86a-0bdac986ca87,Q362515,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q362515
+,existing_genre,eletrofunk,e5145fb2-e796-462d-bd53-fff2feedc996,Q110101956,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q110101956
+,existing_genre,emo pop,17466ce1-b750-4f75-9341-c68b16531ba3,Q3724735,subgenre_of,emo,ef0c2769-9c8f-49fc-b66e-27b8242b004a,Q10926,https://www.wikidata.org/wiki/Q3724735
+,existing_genre,emocore,1d6489a9-5837-43c9-8155-94a126e8a951,Q3724778,subgenre_of,emo,ef0c2769-9c8f-49fc-b66e-27b8242b004a,Q10926,https://www.wikidata.org/wiki/Q3724778
+,existing_genre,emocore,1d6489a9-5837-43c9-8155-94a126e8a951,Q3724778,subgenre_of,post-hardcore,aec382b7-b635-470c-9051-2f84e0b5ea1e,Q377910,https://www.wikidata.org/wiki/Q3724778
+,existing_genre,ethereal wave,348a3ac2-4cad-4c93-8b3d-ec595ba60f80,Q284543,subgenre_of,dark wave,c4a72fcd-e291-43c8-a546-9ce1764ff31b,Q3840596,https://www.wikidata.org/wiki/Q284543
+,existing_genre,ethereal wave,348a3ac2-4cad-4c93-8b3d-ec595ba60f80,Q284543,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q284543
+,existing_genre,euro-disco,b8881630-243e-4c9b-b091-fc79ef3a16d3,Q1374731,subgenre_of,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q1374731
+,existing_genre,eurobeat,8de96944-cabb-4864-893a-ed072d802046,Q848852,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q848852
+,existing_genre,eurodance,e9a67960-9b49-4967-a1c9-c26360e9c612,Q216961,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q216961
+,existing_genre,europop,50e3ff0e-1abb-4577-9bf3-95d5c539ce2d,Q517415,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q517415
+,existing_genre,exotica,1b757a82-3b28-4522-81d9-82d3d10b00c0,Q916387,subgenre_of,easy listening,ca06817d-8622-4120-b49d-96921c8bb767,Q848399,https://www.wikidata.org/wiki/Q916387
+,existing_genre,experimental electronic,3832a068-e169-40cb-9638-d0b04342f3a3,Q105763581,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q105763581
+,existing_genre,experimental electronic,3832a068-e169-40cb-9638-d0b04342f3a3,Q105763581,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q105763581
+,existing_genre,experimental hip hop,13a4ac4a-8291-4a03-ab7b-311dec6457de,Q5421158,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q5421158
+,existing_genre,experimental hip hop,13a4ac4a-8291-4a03-ab7b-311dec6457de,Q5421158,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q5421158
+,existing_genre,experimental rock,65c97e89-b42b-45c2-a70e-0eca1b8f0ff7,Q1641839,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q1641839
+,existing_genre,fantasia,96544aeb-bb2a-4591-b4f6-85aeda327000,Q836571,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q836571
+,existing_genre,field recording,95eda19f-fb80-49af-a7e4-4e7c156768e2,Q360982,subgenre_of,non-music,018b7630-8941-4966-90e4-3774daea4e04,Q89362829,https://www.wikidata.org/wiki/Q360982
+,existing_genre,flamenco,961c6dad-8cf0-47ab-bc09-ccd011f9ef28,Q9764,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q9764
+,existing_genre,flamenco jazz,93ebcf80-bbe0-4e0d-ba0c-0591df462d91,Q1426909,subgenre_of,nuevo flamenco,57ab94f1-8407-45d5-a9d4-16c339bd86f0,Q3053954,https://www.wikidata.org/wiki/Q1426909
+,existing_genre,flex dance music,7025a3b9-0f54-47dd-b310-f89cb7b7181e,Q108297243,subgenre_of,dancehall,6c3503e3-bae3-42de-9e4c-7861f2053fbe,Q474027,https://www.wikidata.org/wiki/Q108297243
+,existing_genre,flex dance music,7025a3b9-0f54-47dd-b310-f89cb7b7181e,Q108297243,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q108297243
+,existing_genre,folk pop,abb2374f-30e5-4d3e-b417-2caf78ef1f6c,Q11700058,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q11700058
+,existing_genre,folk pop,abb2374f-30e5-4d3e-b417-2caf78ef1f6c,Q11700058,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q11700058
+,existing_genre,footwork jungle,a5b58e91-7764-4aa5-9609-4ce61cd0ddfd,Q110967939,subgenre_of,footwork,405b97cf-e1d9-48aa-97cd-53212730589c,Q5466607,https://www.wikidata.org/wiki/Q110967939
+,existing_genre,forró eletrônico,d6c5fa61-1ffe-4bd9-9be4-088e7654d54b,Q10283582,subgenre_of,forró,8b8567eb-b8b8-466f-962d-948942eef8c2,Q586110,https://www.wikidata.org/wiki/Q10283582
+,existing_genre,freak folk,8103927c-5f4b-4bbc-9d8c-7a1241d2bab8,Q2404568,subgenre_of,psychedelic folk,507757f0-a63c-422b-93f1-f1d77462033f,Q1500364,https://www.wikidata.org/wiki/Q2404568
+,existing_genre,freakbeat,1fb25dfa-0c71-4ecb-9ae8-560474d9413b,Q2607836,subgenre_of,beat music,decc967b-5b70-453b-9107-0b4e7a00505f,Q546264,https://www.wikidata.org/wiki/Q2607836
+,existing_genre,free car music,eada8627-d6ac-4d03-80d8-5d39de65d462,Q132473088,subgenre_of,drill,1e5e18e5-4e70-4a73-942a-c6c79c1aefe2,Q15697534,https://www.wikidata.org/wiki/Q132473088
+,existing_genre,free folk,1b92a7f2-3229-47ac-9b18-40c66775775e,Q98528183,subgenre_of,psychedelic folk,507757f0-a63c-422b-93f1-f1d77462033f,Q1500364,https://www.wikidata.org/wiki/Q98528183
+,existing_genre,free funk,fed27b98-6da1-4a15-b56a-6c1a92d4011a,Q5500244,subgenre_of,avant-garde jazz,8d901306-d4a3-436c-a1c3-75550e5b6eaf,Q790188,https://www.wikidata.org/wiki/Q5500244
+,existing_genre,free improvisation,6a1ba2f9-1e5b-446f-9ffa-c0b0963aa08f,Q592060,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q592060
+,existing_genre,freestyle,c37edb66-6712-46e2-b5fd-c4d386cf844f,Q655514,subgenre_of,dance-pop,b739a895-85ed-4ad3-8717-4e9ef5387dd8,Q211756,https://www.wikidata.org/wiki/Q655514
+,existing_genre,freestyle,c37edb66-6712-46e2-b5fd-c4d386cf844f,Q655514,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q655514
+,existing_genre,french electro,bb55e7aa-ec06-4605-b867-ee66938713e1,Q113493820,subgenre_of,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q113493820
+,existing_genre,funk carioca,62619990-1f83-4043-9cd5-df3e8110f2dc,Q1931130,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q1931130
+,existing_genre,funk mandelão,a9f57c3b-fede-4e59-b3fa-15cc036b210d,Q107010629,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q107010629
+,existing_genre,funkot,c81d4b3d-e4cd-426c-b5c9-b175d81f81aa,Q11332204,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q11332204
+,existing_genre,funky breaks,53ab2484-e9f7-4709-9f0e-275446e7ff7c,Q106521759,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q106521759
+,existing_genre,future bounce,499b4153-64ff-4f0a-ad79-97828bc898aa,Q106634926,subgenre_of,future house,593ac826-8e72-4544-abc1-53192b683751,Q20021059,https://www.wikidata.org/wiki/Q106634926
+,existing_genre,future funk,4cc411c2-ec68-4aeb-8af5-d690e96eba88,Q80725127,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q80725127
+,existing_genre,future funk,4cc411c2-ec68-4aeb-8af5-d690e96eba88,Q80725127,subgenre_of,vaporwave,e837fa08-f314-428f-af96-ceed9858e3b2,Q15733887,https://www.wikidata.org/wiki/Q80725127
+,existing_genre,future garage,ad6d7f8d-2224-4708-8a00-0fdd838d4676,Q5510816,subgenre_of,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,https://www.wikidata.org/wiki/Q5510816
+,existing_genre,future rave,8a5393de-f9eb-41ca-beae-03282d4783c7,Q101109587,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q101109587
+,existing_genre,futurepop,6df6e38b-2a6f-4990-94dc-ea48eba4f8ad,Q828243,subgenre_of,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q828243
+,existing_genre,futurepop,6df6e38b-2a6f-4990-94dc-ea48eba4f8ad,Q828243,subgenre_of,synth-pop,988e91a3-3341-416d-b7f8-7dbef6848dac,Q1298934,https://www.wikidata.org/wiki/Q828243
+,existing_genre,g-funk,b37aef4d-0029-4fc7-b634-6338197335a8,Q1045541,subgenre_of,gangsta rap,bc8c2f79-dcea-43f3-962b-f0663868d42c,Q753679,https://www.wikidata.org/wiki/Q1045541
+,existing_genre,gangsta rap,bc8c2f79-dcea-43f3-962b-f0663868d42c,Q753679,subgenre_of,hardcore hip hop,12b013ff-cf03-4fa0-8e1b-c9b7f5d27f90,Q966564,https://www.wikidata.org/wiki/Q753679
+,existing_genre,garage rock revival,8875a441-7b19-4729-9a02-89525ad84574,Q98528290,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q98528290
+,existing_genre,glam metal,818134e3-9392-4624-a13c-c4b19c54bccd,Q188539,subgenre_of,glam,bc08993e-b188-43e8-b358-b84f2db6bfe6,Q65937876,https://www.wikidata.org/wiki/Q188539
+,existing_genre,glam rock,54d89e62-5bfb-42bc-a321-9230e6fdcd75,Q76092,subgenre_of,glam,bc08993e-b188-43e8-b358-b84f2db6bfe6,Q65937876,https://www.wikidata.org/wiki/Q76092
+,existing_genre,glitch hop,aa3215ae-28e6-4993-908e-ed3807e1ce54,Q3108920,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q3108920
+,existing_genre,glitch hop,aa3215ae-28e6-4993-908e-ed3807e1ce54,Q3108920,subgenre_of,glitch,18b010d7-7d85-4445-a4a8-1889a4688308,Q1100989,https://www.wikidata.org/wiki/Q3108920
+,existing_genre,glitch hop edm,31880ede-b5a4-48c0-b15a-dddc030d25c2,Q106514601,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q106514601
+,existing_genre,glitch pop,997baf8b-203b-4567-a475-1c1fe348d206,Q106528422,subgenre_of,indietronica,9e7ae1de-d5f2-46a5-b105-11c7367dc70d,Q325397,https://www.wikidata.org/wiki/Q106528422
+,existing_genre,glitch pop,997baf8b-203b-4567-a475-1c1fe348d206,Q106528422,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q106528422
+,existing_genre,gothic country,ef7f6b36-cf15-408d-9eb4-fd7a46d0602b,Q65052052,subgenre_of,gothic,d9f42dc1-3a92-4217-8ae5-e9672f595b8e,Q13646229,https://www.wikidata.org/wiki/Q65052052
+,existing_genre,gothic rock,d9858aef-25bf-478b-b135-b900aa1f0fd1,Q485395,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q485395
+,existing_genre,grime,51cfaac4-6696-480b-8f1b-27cfc789109c,Q1166726,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q1166726
+,existing_genre,grindcore,093149ea-d1bc-4f93-bd5a-8fdcd055ea2f,Q188534,subgenre_of,hardcore punk,055a6e4d-d929-42ac-ba7a-9d063b254ea5,Q10922,https://www.wikidata.org/wiki/Q188534
+,existing_genre,hands up,e7e26200-8939-4623-af75-32ba5e04e854,Q733804,subgenre_of,eurotrance,5549175d-c972-4038-b610-57e482c83608,Q890887,https://www.wikidata.org/wiki/Q733804
+,existing_genre,happy hardcore,bd477a3e-9235-4597-9ce5-3caa994baef7,Q339906,subgenre_of,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,https://www.wikidata.org/wiki/Q339906
+,existing_genre,hard drum,10a1ea21-63b0-42d3-b72d-551a5bf9100e,Q107697201,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q107697201
+,existing_genre,hardcore,3308d0b0-3c7f-45e2-b835-5c2a0d433f02,Q388906,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q388906
+,existing_genre,hardcore hip hop,12b013ff-cf03-4fa0-8e1b-c9b7f5d27f90,Q966564,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q966564
+,existing_genre,hardtekk,e9a374e9-aef9-4714-9146-ade77640de5d,Q140221083,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q140221083
+,existing_genre,hardvapour,35747abe-46a7-4491-b666-66f10abd5683,Q30594541,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q30594541
+,existing_genre,hardvapour,35747abe-46a7-4491-b666-66f10abd5683,Q30594541,subgenre_of,vaporwave,e837fa08-f314-428f-af96-ceed9858e3b2,Q15733887,https://www.wikidata.org/wiki/Q30594541
+,existing_genre,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,subgenre_of,metal,cc28f5aa-5e19-487c-88e1-e56b022f1fdd,Q12326776,https://www.wikidata.org/wiki/Q38848
+,existing_genre,hi-nrg,61d50e81-17bb-4b8b-ab36-7ae1759bc589,Q606393,subgenre_of,electro-disco,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,Q98528149,https://www.wikidata.org/wiki/Q606393
+,existing_genre,hill country blues,8c992c10-bc0d-465e-8b53-f4d37559dff1,Q5762403,subgenre_of,country blues,1a46845c-ed4d-48c5-a93f-45bb85cf56d1,Q649823,https://www.wikidata.org/wiki/Q5762403
+,existing_genre,hindustani classical,92ccf7a7-c886-4e06-9aff-e432593653df,Q1770695,subgenre_of,indian classical,4a2f8fe1-477a-4dfd-9a40-41c59ca3c0d8,Q1323698,https://www.wikidata.org/wiki/Q1770695
+,existing_genre,hip hop soul,e031ab53-f85c-4d6a-a932-4000666e54de,Q2256407,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q2256407
+,existing_genre,honky tonk,59b8a806-8bdd-45b5-978a-b5e404c910aa,Q3140141,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q3140141
+,existing_genre,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q20502
+,existing_genre,hybrid trap,93dbdf64-39ab-4956-9f4c-550692d2cc2b,Q111653578,subgenre_of,trap edm,a21ea484-efba-4119-8120-429b26f98728,Q47781397,https://www.wikidata.org/wiki/Q111653578
+,existing_genre,hypertechno,b931157c-80f7-42bb-b16d-24245fb4fe58,Q126335126,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q126335126
+,existing_genre,hypnagogic pop,c0dccaaa-171d-4355-b5c6-10ae392c1087,Q25345818,subgenre_of,neo-psychedelia,cd99451c-f6d5-47c7-8d49-6c08b51e61aa,Q703778,https://www.wikidata.org/wiki/Q25345818
+,existing_genre,idm,8eb583f1-4fd7-460c-8246-dcdccc0e3ef9,Q660984,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q660984
+,existing_genre,impressionism,792e652b-fbf6-4c18-8cc9-48ce80e96e79,Q105697765,subgenre_of,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,https://www.wikidata.org/wiki/Q105697765
+,existing_genre,indeterminacy,8cac332f-48e0-4e20-8a00-6da8b353c3a2,Q4993367,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q4993367
+,existing_genre,indian classical,4a2f8fe1-477a-4dfd-9a40-41c59ca3c0d8,Q1323698,subgenre_of,classical,6ed4e4d1-9a97-4e2c-b8df-083754f154f4,Q1583807,https://www.wikidata.org/wiki/Q1323698
+,existing_genre,indian pop,18487371-4890-4e10-be97-9f59da1cec76,Q3535998,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q3535998
+,existing_genre,indie folk,36917620-240a-4fed-abcb-7be611ac3834,Q1317816,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q1317816
+,existing_genre,indie pop,f390be72-360b-41bb-a310-6a2e638779d2,Q842324,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q842324
+,existing_genre,indie surf,0ef9454d-94fa-416d-97b8-b7864c3e0ed7,Q110141586,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q110141586
+,existing_genre,industrial,060beed7-e597-4c42-8e25-5bf8bd5dd3cb,Q487965,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q487965
+,existing_genre,industrial hip hop,5f216b90-4ed2-4297-a243-d623db4c8235,Q2004156,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q2004156
+,existing_genre,industrial metal,d4df54b5-67b4-4fb7-8f73-79e71717a501,Q208494,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q208494
+,existing_genre,industrial rock,ffbc9907-c9be-4ace-876b-b7fd5b9d51f9,Q968730,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q968730
+,existing_genre,industrial techno,39b5ca66-873c-4a3d-94a3-3d31176b545e,Q29480448,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q29480448
+,existing_genre,instrumental hip hop,24695813-4a26-4872-bc95-b3378e0ae1b4,Q1077172,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q1077172
+,existing_genre,instrumental hip hop,24695813-4a26-4872-bc95-b3378e0ae1b4,Q1077172,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q1077172
+,existing_genre,instrumental jazz,c1a4860e-720f-4f4c-8a54-a8032aac08fa,Q65937893,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q65937893
+,existing_genre,instrumental jazz,c1a4860e-720f-4f4c-8a54-a8032aac08fa,Q65937893,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q65937893
+,existing_genre,instrumental rock,6b3903aa-8abe-4645-b363-558483b1586f,Q1650296,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q1650296
+,existing_genre,instrumental rock,6b3903aa-8abe-4645-b363-558483b1586f,Q1650296,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q1650296
+,existing_genre,interview,629103ac-e282-47ab-9793-59eee88eb548,Q108679208,subgenre_of,spoken word,c774791e-1b78-4794-a109-befb712ef44d,Q108676430,https://www.wikidata.org/wiki/Q108679208
+,existing_genre,italo-disco,97a4a75a-6e49-4519-9684-ae2ccb2fc0f9,Q744417,subgenre_of,electro-disco,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,Q98528149,https://www.wikidata.org/wiki/Q744417
+,existing_genre,j-rock,d181e978-c908-4f33-b2a2-f7454d0cb2c1,Q1055871,subgenre_of,alternative rock,ceeaa283-5d7b-4202-8d1d-e25d116b2a18,Q11366,https://www.wikidata.org/wiki/Q1055871
+,existing_genre,jam band,ee4c47d7-4afe-4410-ab3e-0100a204ec23,Q106581777,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q106581777
+,existing_genre,japanese artcore,a9207ed8-8173-420d-a8d7-5add746d7304,Q111442385,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q111442385
+,existing_genre,jazz blues,9702d99a-823f-47ba-b8c2-af0538c9640b,Q1684520,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1684520
+,existing_genre,jazz poetry,d690e28c-828d-4011-ad0e-b157a222597e,Q6168405,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q6168405
+,existing_genre,jazz pop,c88a8b97-ba4b-4d45-916f-4c4a779ccd89,Q2104067,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2104067
+,existing_genre,jerk,54809f85-0ba7-40a6-ba5c-11e621062581,Q124692508,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q124692508
+,existing_genre,jerk rap,f4462d4b-c7c1-4579-a0f9-907015ac9aee,Q135239105,subgenre_of,hyphy,0822d395-7bf7-4b43-b944-54c4457f76c1,Q2043175,https://www.wikidata.org/wiki/Q135239105
+,existing_genre,jug band,36f1aaab-3e53-4148-936a-b9369ae2e31a,Q1075338,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1075338
+,existing_genre,jump blues,fd63003f-01aa-4f4c-a21d-036c46470257,Q1515757,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1515757
+,existing_genre,kayōkyoku,7054e8e2-7c7b-4432-83b9-93423b361792,Q1418683,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q1418683
+,existing_genre,krushclub,fb2853d4-76fa-4c75-83f0-970894e342e5,Q131529620,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q131529620
+,existing_genre,kuduro,8134acbd-8822-4042-8e17-276599a3a843,Q1191544,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q1191544
+,existing_genre,kwaito,8894628d-7f01-4936-913f-949fcf6ae91b,Q956717,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q956717
+,existing_genre,latin ballad,5c6ed789-779a-4851-ae85-0f0305084c2b,Q6496560,subgenre_of,latin pop,2b9b7ea8-cb90-428c-adb2-d55b2faa4f1d,Q547137,https://www.wikidata.org/wiki/Q6496560
+,existing_genre,latin disco,fb38e44e-d73c-42d2-b070-4fd1ca1618a0,Q106588727,subgenre_of,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q106588727
+,existing_genre,latin disco,fb38e44e-d73c-42d2-b070-4fd1ca1618a0,Q106588727,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q106588727
+,existing_genre,latin funk,5af9759a-49d7-4027-821e-c854cbe1cc53,Q109048162,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q109048162
+,existing_genre,latin house,14e05f33-e086-4232-8e62-ef4b2ae05c38,Q3056538,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q3056538
+,existing_genre,latin jazz,48095aaf-c31d-4bfc-9578-8755c71d44af,Q837389,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q837389
+,existing_genre,latin pop,2b9b7ea8-cb90-428c-adb2-d55b2faa4f1d,Q547137,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q547137
+,existing_genre,latin pop,2b9b7ea8-cb90-428c-adb2-d55b2faa4f1d,Q547137,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q547137
+,existing_genre,latin rock,b07b5eec-c7f0-4529-a876-e0dd6b350084,Q185162,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q185162
+,existing_genre,latin soul,4ae8eaa5-91f7-49d5-a2b9-e81a97f4cc12,Q6496549,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q6496549
+,existing_genre,leftfield,32bea60c-e201-4241-8ed4-228636d34a97,Q65937906,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q65937906
+,existing_genre,lied,6077a563-2935-4c77-ae93-f6a97ddf9d08,Q216860,subgenre_of,art song,a93d203b-7399-4bcb-8600-579a508698d9,Q4797274,https://www.wikidata.org/wiki/Q216860
+,existing_genre,livetronica,cf7c6a4f-9e37-4dac-b0b7-fd70fced51a2,Q6658771,subgenre_of,jam band,ee4c47d7-4afe-4410-ab3e-0100a204ec23,Q106581777,https://www.wikidata.org/wiki/Q6658771
+,existing_genre,lofi hip-hop,d92aaf30-5941-4a65-b741-d9d48c80772a,Q97265899,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q97265899
+,existing_genre,louisiana blues,effc87e4-295b-40df-b64d-7413dfe67efa,Q515074,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q515074
+,existing_genre,lounge,de2785b2-f282-4718-a422-37dc93964bdd,Q1141081,subgenre_of,easy listening,ca06817d-8622-4120-b49d-96921c8bb767,Q848399,https://www.wikidata.org/wiki/Q1141081
+,existing_genre,lovers rock,97b15117-c3e2-47ec-9d64-79f90b528a9c,Q1872505,subgenre_of,reggae,02b2f720-d06e-42ce-85c2-1ecd4191ffcb,Q9794,https://www.wikidata.org/wiki/Q1872505
+,existing_genre,mafioso rap,a115aea0-3fa8-410d-b8de-4106d79e4858,Q9302696,subgenre_of,gangsta rap,bc8c2f79-dcea-43f3-962b-f0663868d42c,Q753679,https://www.wikidata.org/wiki/Q9302696
+,existing_genre,mainstream rock,caec8f8d-d862-4b62-9942-5622c2c18446,Q2526653,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q2526653
+,existing_genre,mallsoft,4f09664e-7f63-4431-b2b8-4b0184cd88db,Q80725067,subgenre_of,lounge,de2785b2-f282-4718-a422-37dc93964bdd,Q1141081,https://www.wikidata.org/wiki/Q80725067
+,existing_genre,mallsoft,4f09664e-7f63-4431-b2b8-4b0184cd88db,Q80725067,subgenre_of,vaporwave,e837fa08-f314-428f-af96-ceed9858e3b2,Q15733887,https://www.wikidata.org/wiki/Q80725067
+,existing_genre,manila sound,cd6aef47-745b-4f7e-a6e5-cfe8d28d9796,Q6749708,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q6749708
+,existing_genre,manyao,5ab05a08-86cd-4461-9a9c-e5ef37ef0ea5,Q109589387,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q109589387
+,existing_genre,mariachi,55fe39b6-1675-42cd-90ac-feeb7362a986,Q464129,subgenre_of,regional mexicano,c5c255f9-a93d-4940-9c17-223ac887958e,Q7309098,https://www.wikidata.org/wiki/Q464129
+,existing_genre,math pop,733c2be8-296b-41f4-abcb-3faa09591c43,Q113676976,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q113676976
+,existing_genre,melbourne bounce,ffb5811c-7e3c-4807-82ef-4caec5167344,Q20047305,subgenre_of,electro house,05247982-e44f-4c58-96f8-a5453be69f5f,Q627906,https://www.wikidata.org/wiki/Q20047305
+,existing_genre,melodic death metal,5eeb0431-8160-40a7-ae44-c2ad01fed156,Q253918,subgenre_of,death metal,eacfa027-2fad-413f-a2f1-80fa43674f0b,Q483251,https://www.wikidata.org/wiki/Q253918
+,existing_genre,melodic dubstep,3b3a9490-18bf-437b-970a-cb4b31bd4099,Q106404229,subgenre_of,dubstep,1b50083b-1afa-4778-82c8-548b309af783,Q20474,https://www.wikidata.org/wiki/Q106404229
+,existing_genre,melodic metalcore,4f2cd717-7259-48df-8d0a-c17ccd9203b9,Q4490718,subgenre_of,metalcore,62f88295-0605-4ce8-958b-2e0063ece47e,Q183862,https://www.wikidata.org/wiki/Q4490718
+,existing_genre,merseybeat,c979d6c8-fa9e-47c3-86d6-754a7f89ea18,Q2344635,subgenre_of,beat music,decc967b-5b70-453b-9107-0b4e7a00505f,Q546264,https://www.wikidata.org/wiki/Q2344635
+,existing_genre,metal,cc28f5aa-5e19-487c-88e1-e56b022f1fdd,Q12326776,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q12326776
+,existing_genre,metalcore,62f88295-0605-4ce8-958b-2e0063ece47e,Q183862,subgenre_of,hardcore punk,055a6e4d-d929-42ac-ba7a-9d063b254ea5,Q10922,https://www.wikidata.org/wiki/Q183862
+,existing_genre,midwest emo,e85a2565-d33d-4697-b55b-82803901d1a0,Q39052425,subgenre_of,emo,ef0c2769-9c8f-49fc-b66e-27b8242b004a,Q10926,https://www.wikidata.org/wiki/Q39052425
+,existing_genre,midwest emo,e85a2565-d33d-4697-b55b-82803901d1a0,Q39052425,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q39052425
+,existing_genre,minimalism,8d9a00db-0b8b-41ff-9af7-d0f96793bdc5,Q572901,subgenre_of,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,https://www.wikidata.org/wiki/Q572901
+,existing_genre,minneapolis sound,c78afd93-92ee-4330-b9bd-3c610c37c8df,Q6868046,subgenre_of,funk rock,eca476ac-d63b-431f-9347-c45f530dc15d,Q835891,https://www.wikidata.org/wiki/Q6868046
+,existing_genre,mod,f5ce6b81-b277-4a23-ba23-2e1e2a7e51ac,Q98528293,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q98528293
+,existing_genre,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q65937946
+,existing_genre,modern creative,c8aa5344-6063-41b6-bf18-ac9867f50fa1,Q742341,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q742341
+,existing_genre,moombahton,ce92d27c-2d7a-439e-8182-e4ccdeee522a,Q21092,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q21092
+,existing_genre,motown,0c44a04f-f7ba-46a0-9dbe-1a21359cfa1e,Q9078960,subgenre_of,pop soul,64e0bd76-822f-4549-a6fe-9858561282d1,Q11700065,https://www.wikidata.org/wiki/Q9078960
+,existing_genre,musique concrète,edc96a6f-e8d0-4006-b065-d0fe188191c9,Q823560,subgenre_of,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,https://www.wikidata.org/wiki/Q823560
+,existing_genre,nashville sound,2684d72e-76ea-406d-ad64-fa292209b5ac,Q1751782,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q1751782
+,existing_genre,neo-grime,96fc9d7f-0406-4575-ab4d-37f705b1097d,Q123009321,subgenre_of,grime,51cfaac4-6696-480b-8f1b-27cfc789109c,Q1166726,https://www.wikidata.org/wiki/Q123009321
+,existing_genre,neo-medieval folk,4910de6b-f795-4695-a758-5dcfb664e423,Q446241,subgenre_of,folk,a91eed3a-fdd0-494e-ade0-95ea4117f6eb,Q43343,https://www.wikidata.org/wiki/Q446241
+,existing_genre,neo-traditional country,b5220905-bd0a-41d5-b534-ed5401be80c2,Q458480,subgenre_of,contemporary country,31c0b6ff-a356-4c73-91d7-203c80e6646b,Q65937954,https://www.wikidata.org/wiki/Q458480
+,existing_genre,neoclassical dark wave,3fddb093-2e8d-4cbd-85c5-2b5e7b0e5c43,Q899116,subgenre_of,dark wave,c4a72fcd-e291-43c8-a546-9ce1764ff31b,Q3840596,https://www.wikidata.org/wiki/Q899116
+,existing_genre,neoclassical new age,27f6e0f8-8d02-4f15-ac9f-45c5798978b7,Q613874,subgenre_of,new age,6c76d9ec-0924-4fc9-bb22-91a695ca09d6,Q213121,https://www.wikidata.org/wiki/Q613874
+,existing_genre,neoclassicism,25a86f18-e17e-46af-9633-01133b2cf042,Q106576145,subgenre_of,modern classical,e328c306-8e35-46d2-93c3-623412ec7c13,Q65937946,https://www.wikidata.org/wiki/Q106576145
+,existing_genre,neofolk,e94c28db-21a2-43de-9e58-8113fba2c732,Q775614,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q775614
+,existing_genre,neon pop punk,2228bcbf-78ca-424a-bf37-9cfa1566d82e,Q25099691,subgenre_of,electronic rock,c4a69842-f891-4569-9506-1882aa5db433,Q325504,https://www.wikidata.org/wiki/Q25099691
+,existing_genre,neon pop punk,2228bcbf-78ca-424a-bf37-9cfa1566d82e,Q25099691,subgenre_of,pop punk,60e21d01-ce21-4127-86b7-aada79558dab,Q487914,https://www.wikidata.org/wiki/Q25099691
+,existing_genre,neoperreo,46481d3d-f9f4-4fe3-af5b-c861c5e18aad,Q96395212,subgenre_of,reggaeton,bb14fb18-af6b-4547-9130-47fc4b208f48,Q202930,https://www.wikidata.org/wiki/Q96395212
+,existing_genre,nerdcore techno,f6412203-84a7-45db-9245-c4d57c36515c,Q106520965,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q106520965
+,existing_genre,neue deutsche härte,28f8cf28-d1d6-4df9-8bee-ab0c6a9f0721,Q213572,subgenre_of,industrial metal,d4df54b5-67b4-4fb7-8f73-79e71717a501,Q208494,https://www.wikidata.org/wiki/Q213572
+,existing_genre,neue deutsche welle,3ea5e230-c0e1-4c04-af91-2a4fb07b8afc,Q646679,subgenre_of,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q646679
+,existing_genre,neurohop,669f7533-2739-48a7-a46c-d67bf3295dd5,Q18432631,subgenre_of,glitch hop edm,31880ede-b5a4-48c0-b15a-dddc030d25c2,Q106514601,https://www.wikidata.org/wiki/Q18432631
+,existing_genre,new beat,637d81ef-90b2-4385-9726-5ecf47daf4e4,Q1890098,subgenre_of,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q1890098
+,existing_genre,new jack swing,dd497eac-e915-49a9-b1e4-482792acf397,Q840065,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q840065
+,existing_genre,new jazz,4311c12a-ff5c-4099-b10e-a17470356412,Q125346571,subgenre_of,trap,9a339aa8-a0e5-450c-95a7-b11517bb508f,Q2913982,https://www.wikidata.org/wiki/Q125346571
+,existing_genre,new orleans blues,126b5875-8fe4-4e0f-b33a-580aacf40601,Q516568,subgenre_of,louisiana blues,effc87e4-295b-40df-b64d-7413dfe67efa,Q515074,https://www.wikidata.org/wiki/Q516568
+,existing_genre,new rave,041b2388-b2d7-4fd9-a3cd-fa49e3195089,Q1995980,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q1995980
+,existing_genre,no wave,3188a961-88e0-4b12-9b9e-47f79e53d780,Q823080,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q823080
+,existing_genre,nocturne,3b5250e0-f88d-4232-8a05-fd2e3edab2c6,Q194172,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q194172
+,existing_genre,noise,89c7c9b3-215e-482f-bce3-3219ffd0a222,Q726239,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q726239
+,existing_genre,noise pop,1208a8e7-e5bd-4891-9f81-9a9fdfceeb39,Q2545135,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q2545135
+,existing_genre,noise rock,8e5474b7-f445-49a7-866d-0f8e34b0a519,Q181861,subgenre_of,noise,89c7c9b3-215e-482f-bce3-3219ffd0a222,Q726239,https://www.wikidata.org/wiki/Q181861
+,existing_genre,nortec,d41531c8-99c2-4c3c-981d-4ee22ddb9a6f,Q382343,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q382343
+,existing_genre,norteño,3e226375-1286-40e3-92b3-d257e3a1babb,Q1780056,subgenre_of,regional mexicano,c5c255f9-a93d-4940-9c17-223ac887958e,Q7309098,https://www.wikidata.org/wiki/Q1780056
+,existing_genre,nu disco,351424dd-91a3-4cf2-9edb-5df647743ec0,Q4045538,subgenre_of,disco,a04d680b-b5c5-4f6a-87a3-f9f1ff98e3ea,Q58339,https://www.wikidata.org/wiki/Q4045538
+,existing_genre,nu disco,351424dd-91a3-4cf2-9edb-5df647743ec0,Q4045538,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q4045538
+,existing_genre,nu jazz,848ecccf-e7fa-4439-a8ab-9dd3c31b4cf6,Q1136331,subgenre_of,electronica,53a3cea3-17af-4421-a07a-5824b540aeb5,Q817138,https://www.wikidata.org/wiki/Q1136331
+,existing_genre,nuevo flamenco,57ab94f1-8407-45d5-a9d4-16c339bd86f0,Q3053954,subgenre_of,flamenco,961c6dad-8cf0-47ab-bc09-ccd011f9ef28,Q9764,https://www.wikidata.org/wiki/Q3053954
+,existing_genre,nuevo tango,62449ed2-795f-46e8-91ca-09f56922a7a8,Q1632601,subgenre_of,tango,267b14aa-3e3c-4615-803c-0255a81c8203,Q14390274,https://www.wikidata.org/wiki/Q1632601
+,existing_genre,nyū myūjikku,e1a4e0f4-cfca-4faa-adfb-fdf8630d5e88,Q11324951,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q11324951
+,existing_genre,old school hip hop,4a28dad3-1224-4b9b-bd4b-e03e03791856,Q868855,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q868855
+,existing_genre,opera,56e0b906-1018-4a55-8ec7-86746272116e,Q1344,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q1344
+,existing_genre,operatic pop,dc9637d5-d505-4fc8-9841-8c4fd41fa056,Q2336819,subgenre_of,classical crossover,5e6d5394-6508-4ce2-87ee-90388b1a6b9c,Q56342556,https://www.wikidata.org/wiki/Q2336819
+,existing_genre,opéra-ballet,321d1e0d-4cd9-440a-a4d8-b5c8d74df286,Q1084127,subgenre_of,ballet,2bc5a478-0f82-4d2f-af42-f862a95c354a,Q4851628,https://www.wikidata.org/wiki/Q1084127
+,existing_genre,opéra-ballet,321d1e0d-4cd9-440a-a4d8-b5c8d74df286,Q1084127,subgenre_of,opera,56e0b906-1018-4a55-8ec7-86746272116e,Q1344,https://www.wikidata.org/wiki/Q1084127
+,existing_genre,orchestral,f3fe6570-1e79-4ed5-8eb9-9ed64d631871,Q3328774,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q3328774
+,existing_genre,orchestral,f3fe6570-1e79-4ed5-8eb9-9ed64d631871,Q3328774,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q3328774
+,existing_genre,ori deck,92cc82a2-5193-4056-ac1c-dcb74db3efa5,Q122932896,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q122932896
+,existing_genre,outlaw country,f30d5ce4-559c-45c2-897c-089599ac9a83,Q964658,subgenre_of,progressive country,b612bf3b-65fe-42d0-9a2f-1d90872ccaee,Q4490991,https://www.wikidata.org/wiki/Q964658
+,existing_genre,outrun,0e03f72d-0423-4ed1-ab6c-51d5fa3e1bcd,Q140369806,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q140369806
+,existing_genre,overture,0a7624fd-25b3-4153-b804-e99f49d8bf15,Q202287,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q202287
+,existing_genre,overture,0a7624fd-25b3-4153-b804-e99f49d8bf15,Q202287,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q202287
+,existing_genre,paisley underground,77f67575-46ed-4447-afc1-ebcd2ab36b66,Q1432934,subgenre_of,jangle pop,6c207307-cac0-43cf-be8f-e2dde68a92f1,Q1190565,https://www.wikidata.org/wiki/Q1432934
+,existing_genre,paisley underground,77f67575-46ed-4447-afc1-ebcd2ab36b66,Q1432934,subgenre_of,neo-psychedelia,cd99451c-f6d5-47c7-8d49-6c08b51e61aa,Q703778,https://www.wikidata.org/wiki/Q1432934
+,existing_genre,partyschlager,34dd0158-f504-499b-be6e-7e38ae35bb83,Q114443489,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q114443489
+,existing_genre,partyschlager,34dd0158-f504-499b-be6e-7e38ae35bb83,Q114443489,subgenre_of,schlager,7edde935-8094-409e-ba33-34779b4668f8,Q959583,https://www.wikidata.org/wiki/Q114443489
+,existing_genre,philly soul,779b2d38-deb0-4838-a0e2-18170323ca13,Q1546028,subgenre_of,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,https://www.wikidata.org/wiki/Q1546028
+,existing_genre,piano blues,e671e0de-b37d-4a49-8bb3-7fec87f49975,Q2603965,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q2603965
+,existing_genre,piedmont blues,5a59a652-e5fb-45ae-9ebe-26940b78a268,Q1109497,subgenre_of,country blues,1a46845c-ed4d-48c5-a93f-45bb85cf56d1,Q649823,https://www.wikidata.org/wiki/Q1109497
+,existing_genre,plunderphonics,8302fd70-150f-4f74-b11c-10a7ff7586b9,Q7205507,subgenre_of,sound collage,dd5ad210-043c-4af3-86bd-91bedd9ca827,Q1744304,https://www.wikidata.org/wiki/Q7205507
+,existing_genre,poetry,15570d3c-756e-429e-ad67-653cb29ae886,Q108669571,subgenre_of,spoken word,c774791e-1b78-4794-a109-befb712ef44d,Q108676430,https://www.wikidata.org/wiki/Q108669571
+,existing_genre,political hip hop,aa92e307-b2bc-4802-8953-48b8c912fe9a,Q969663,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q969663
+,existing_genre,pop punk,60e21d01-ce21-4127-86b7-aada79558dab,Q487914,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q487914
+,existing_genre,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q484641
+,existing_genre,pop screamo,30335a76-0814-4202-b8a1-31d8b987e4d8,Q131481683,subgenre_of,alternative rock,ceeaa283-5d7b-4202-8d1d-e25d116b2a18,Q11366,https://www.wikidata.org/wiki/Q131481683
+,existing_genre,pop screamo,30335a76-0814-4202-b8a1-31d8b987e4d8,Q131481683,subgenre_of,emo,ef0c2769-9c8f-49fc-b66e-27b8242b004a,Q10926,https://www.wikidata.org/wiki/Q131481683
+,existing_genre,pop screamo,30335a76-0814-4202-b8a1-31d8b987e4d8,Q131481683,subgenre_of,post-hardcore,aec382b7-b635-470c-9051-2f84e0b5ea1e,Q377910,https://www.wikidata.org/wiki/Q131481683
+,existing_genre,pop soul,64e0bd76-822f-4549-a6fe-9858561282d1,Q11700065,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q11700065
+,existing_genre,pop yeh-yeh,d7c4cedb-ae3a-4905-b0f5-41713f472516,Q12701217,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q12701217
+,existing_genre,popcorn music,afadfd9d-e7f3-48cc-89b7-e73eb04bc395,Q109378734,subgenre_of,dance-pop,b739a895-85ed-4ad3-8717-4e9ef5387dd8,Q211756,https://www.wikidata.org/wiki/Q109378734
+,existing_genre,popcorn music,afadfd9d-e7f3-48cc-89b7-e73eb04bc395,Q109378734,subgenre_of,house,a2782cb6-1cd0-477c-a61d-b3f8b42dd1b3,Q20502,https://www.wikidata.org/wiki/Q109378734
+,existing_genre,post-classical,842008b8-1c67-4c8c-b450-7f5adf20fb7f,Q65943744,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q65943744
+,existing_genre,post-dubstep,be85b02a-9cb7-47c8-a6c6-a214dde4b2b7,Q106130091,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q106130091
+,existing_genre,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,subgenre_of,industrial,060beed7-e597-4c42-8e25-5bf8bd5dd3cb,Q487965,https://www.wikidata.org/wiki/Q936942
+,existing_genre,post-minimalism,435ca3eb-0191-48d7-97ca-d45ba7b0f915,Q98528143,subgenre_of,minimalism,8d9a00db-0b8b-41ff-9af7-d0f96793bdc5,Q572901,https://www.wikidata.org/wiki/Q98528143
+,existing_genre,post-punk revival,b8495241-e3c7-445b-82db-cea5ebe9ea7a,Q1899347,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q1899347
+,existing_genre,post-punk revival,b8495241-e3c7-445b-82db-cea5ebe9ea7a,Q1899347,subgenre_of,post-punk,f6d8cadd-6a5e-4ec9-9c2b-996b5332a639,Q598929,https://www.wikidata.org/wiki/Q1899347
+,existing_genre,power noise,ceadd212-a669-4981-b05c-7e8889df55ae,Q1913888,subgenre_of,noise,89c7c9b3-215e-482f-bce3-3219ffd0a222,Q726239,https://www.wikidata.org/wiki/Q1913888
+,existing_genre,power noise,ceadd212-a669-4981-b05c-7e8889df55ae,Q1913888,subgenre_of,post-industrial,53ceafec-ced4-4bec-ac57-d00cbf3a0c29,Q936942,https://www.wikidata.org/wiki/Q1913888
+,existing_genre,progressive bluegrass,b67e5475-9b31-4772-bc2c-30ed0823a1b7,Q3307225,subgenre_of,bluegrass,a1a7b40d-f6e6-48c1-a5fc-b15af73d7381,Q213714,https://www.wikidata.org/wiki/Q3307225
+,existing_genre,progressive bluegrass,b67e5475-9b31-4772-bc2c-30ed0823a1b7,Q3307225,subgenre_of,progressive country,b612bf3b-65fe-42d0-9a2f-1d90872ccaee,Q4490991,https://www.wikidata.org/wiki/Q3307225
+,existing_genre,progressive breaks,93b7938a-ff65-4eae-8b95-4301ce161b27,Q25389262,subgenre_of,breakbeat,3b8f3f65-6caa-47c8-b076-fa59dfb69c43,Q663519,https://www.wikidata.org/wiki/Q25389262
+,existing_genre,progressive country,b612bf3b-65fe-42d0-9a2f-1d90872ccaee,Q4490991,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q4490991
+,existing_genre,progressive country,b612bf3b-65fe-42d0-9a2f-1d90872ccaee,Q4490991,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q4490991
+,existing_genre,progressive electronic,2d069613-cd1b-4ce8-ad90-d0925e4ff9c9,Q79784514,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q79784514
+,existing_genre,progressive folk,34d08b64-7426-42e1-959e-48af44352fcd,Q649634,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q649634
+,existing_genre,progressive folk,34d08b64-7426-42e1-959e-48af44352fcd,Q649634,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q649634
+,existing_genre,progressive metal,5c7785e6-a0b4-4441-a1e6-4fd4c0066a5f,Q484344,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q484344
+,existing_genre,progressive pop,489ebed8-1299-4761-ba0b-29d381085f82,Q3397882,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q3397882
+,existing_genre,progressive pop,489ebed8-1299-4761-ba0b-29d381085f82,Q3397882,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q3397882
+,existing_genre,progressive rock,ae9b8279-3959-48d8-8a88-741a7f6d4a48,Q49451,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q49451
+,existing_genre,progressive soul,597e93aa-2a1b-4a9b-961b-25993b5e1cf6,Q105334717,subgenre_of,progressive,8d275a8d-154a-4bcb-8b5a-f56306ad4bcb,Q7248857,https://www.wikidata.org/wiki/Q105334717
+,existing_genre,psybient,fee8ccf9-8def-4855-9e6a-7d03da945f32,Q749475,subgenre_of,chillout,7232e5df-8466-421f-ad5a-ce2048e5522d,Q757143,https://www.wikidata.org/wiki/Q749475
+,existing_genre,psychedelic folk,507757f0-a63c-422b-93f1-f1d77462033f,Q1500364,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q1500364
+,existing_genre,psychedelic folk,507757f0-a63c-422b-93f1-f1d77462033f,Q1500364,subgenre_of,psychedelic,d698ece0-6fed-4262-b446-42c98b73b65a,Q846119,https://www.wikidata.org/wiki/Q1500364
+,existing_genre,psychedelic pop,2aeb5340-c474-4677-b9a6-35ddac9b6a58,Q383982,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q383982
+,existing_genre,psychedelic pop,2aeb5340-c474-4677-b9a6-35ddac9b6a58,Q383982,subgenre_of,psychedelic,d698ece0-6fed-4262-b446-42c98b73b65a,Q846119,https://www.wikidata.org/wiki/Q383982
+,existing_genre,psychedelic rock,146ef761-5ad9-48b4-b0b3-483104f7da48,Q206159,subgenre_of,psychedelic,d698ece0-6fed-4262-b446-42c98b73b65a,Q846119,https://www.wikidata.org/wiki/Q206159
+,existing_genre,psychedelic soul,8e30c7c0-f268-4138-9aff-1403e07eb2c6,Q2743435,subgenre_of,psychedelic,d698ece0-6fed-4262-b446-42c98b73b65a,Q846119,https://www.wikidata.org/wiki/Q2743435
+,existing_genre,psychobilly,8a14f570-7297-438d-996d-8797f9b8cfcc,Q13627677,subgenre_of,rockabilly,f1a053eb-61bb-448a-964d-35784c4ae8c1,Q203720,https://www.wikidata.org/wiki/Q13627677
+,existing_genre,punk,8cc9b280-230b-4a3a-b1e2-8acab0744dd3,Q25554481,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q25554481
+,existing_genre,punk poetry audio recording,95b2b03c-6c84-4b5f-9385-ad185e32779b,Q136445992,subgenre_of,poetry,15570d3c-756e-429e-ad67-653cb29ae886,Q108669571,https://www.wikidata.org/wiki/Q136445992
+,existing_genre,punk poetry audio recording,95b2b03c-6c84-4b5f-9385-ad185e32779b,Q136445992,subgenre_of,punk,8cc9b280-230b-4a3a-b1e2-8acab0744dd3,Q25554481,https://www.wikidata.org/wiki/Q136445992
+,existing_genre,punk rap,3385bb64-94ae-42bd-b43b-b8785835cfe7,Q65089257,subgenre_of,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q65089257
+,existing_genre,qawwali,ab01fbff-c7da-462a-93a9-71ad62b64d80,Q512410,subgenre_of,hindustani classical,92ccf7a7-c886-4e06-9aff-e432593653df,Q1770695,https://www.wikidata.org/wiki/Q512410
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,jazz fusion,2377ff19-83e7-4873-b425-dce6d1ad4ef4,Q105527,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,smooth jazz,a1f1dcc8-6078-4c12-90b7-47e3080e330c,Q831354,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,smooth soul,d4eafdc7-1a86-422b-b598-79e6bb81745c,Q3963051,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,quiet storm,27b1c4a7-07f9-4dee-9362-b16530b5c73a,Q2746831,subgenre_of,soft rock,7d0c6a6b-5d56-4b1e-a8c7-e32194f246b9,Q217191,https://www.wikidata.org/wiki/Q2746831
+,existing_genre,ragga,0d15e596-3374-4590-bdb0-0a95d38ab4dc,Q740911,subgenre_of,dancehall,6c3503e3-bae3-42de-9e4c-7861f2053fbe,Q474027,https://www.wikidata.org/wiki/Q740911
+,existing_genre,ragga,0d15e596-3374-4590-bdb0-0a95d38ab4dc,Q740911,subgenre_of,reggae,02b2f720-d06e-42ce-85c2-1ecd4191ffcb,Q9794,https://www.wikidata.org/wiki/Q740911
+,existing_genre,ragga hip-hop,4080e55b-ac2e-4907-a724-491b3bfdba63,Q1109947,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q1109947
+,existing_genre,ragga hip-hop,4080e55b-ac2e-4907-a724-491b3bfdba63,Q1109947,subgenre_of,ragga,0d15e596-3374-4590-bdb0-0a95d38ab4dc,Q740911,https://www.wikidata.org/wiki/Q1109947
+,existing_genre,rapcore,2cd7891d-c012-45f1-b1a1-86e34793f7fa,Q3930216,subgenre_of,punk rock,bd7e1d40-43b1-4ba5-97b3-05b891466962,Q3071,https://www.wikidata.org/wiki/Q3930216
+,existing_genre,rapcore,2cd7891d-c012-45f1-b1a1-86e34793f7fa,Q3930216,subgenre_of,rap rock,b4b184b7-6224-478e-a273-f9da9ee30136,Q877693,https://www.wikidata.org/wiki/Q3930216
+,existing_genre,rautalanka,15d97569-718a-42e6-b740-c80b8aca8de5,Q4390945,subgenre_of,surf rock,b76ee78d-ec97-49e9-8ea6-cfc46ecc3b23,Q106581470,https://www.wikidata.org/wiki/Q4390945
+,existing_genre,rave,660e755a-1b66-440b-9b7c-fbcf245f4415,Q898709,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q898709
+,existing_genre,red dirt,9a3ba843-1bdb-4bd9-a662-46a8396768ed,Q3422697,subgenre_of,outlaw country,f30d5ce4-559c-45c2-897c-089599ac9a83,Q964658,https://www.wikidata.org/wiki/Q3422697
+,existing_genre,red dirt,9a3ba843-1bdb-4bd9-a662-46a8396768ed,Q3422697,subgenre_of,southern rock,905c1899-3027-4d29-8d9c-bbeef2c8628a,Q852767,https://www.wikidata.org/wiki/Q3422697
+,existing_genre,reggae-pop,125f8214-a25d-4047-a96e-0fee46d30716,Q98528253,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q98528253
+,existing_genre,renaissance,54a4ff47-c153-4337-8a0c-c6e3a4ee9aa9,Q201405,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q201405
+,existing_genre,requiem,627d27d1-4ea4-44c2-a6a7-74daf9445ba7,Q6941842,subgenre_of,mass,de77d1c8-eae4-41f2-930c-91efd9979915,Q217295,https://www.wikidata.org/wiki/Q6941842
+,existing_genre,rock opera,baaf713d-1e4e-459e-a058-60d89ce1f9df,Q253137,subgenre_of,musical,ff6d73e8-bf1a-431e-9911-88ae7ffcfdfb,Q2743,https://www.wikidata.org/wiki/Q253137
+,existing_genre,rock opera,baaf713d-1e4e-459e-a058-60d89ce1f9df,Q253137,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q253137
+,existing_genre,romantic classical,bdebe8fd-c5b6-4b89-bb2a-ece612f1caa7,Q207591,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q207591
+,existing_genre,roots reggae,f2d4991d-97fa-4c1c-8e09-15ec7668aa43,Q1299260,subgenre_of,reggae,02b2f720-d06e-42ce-85c2-1ecd4191ffcb,Q9794,https://www.wikidata.org/wiki/Q1299260
+,existing_genre,samba rap,efedf5ea-8f9b-4db0-9a8a-417738b46912,Q10367225,subgenre_of,samba,2447a0ec-e65f-48c7-b402-05cfe5c62cb7,Q11403,https://www.wikidata.org/wiki/Q10367225
+,existing_genre,samba-jazz,b79b9937-5cb9-418d-a0c4-63192689f4ae,Q13634037,subgenre_of,samba,2447a0ec-e65f-48c7-b402-05cfe5c62cb7,Q11403,https://www.wikidata.org/wiki/Q13634037
+,existing_genre,samba-rock,e52cb48b-1d55-447f-82e2-9b9098591ded,Q834959,subgenre_of,samba,2447a0ec-e65f-48c7-b402-05cfe5c62cb7,Q11403,https://www.wikidata.org/wiki/Q834959
+,existing_genre,schlager,7edde935-8094-409e-ba33-34779b4668f8,Q959583,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q959583
+,existing_genre,screamo,8fea0cb0-4205-49cb-95e8-bc1122857c7d,Q11363,subgenre_of,emo,ef0c2769-9c8f-49fc-b66e-27b8242b004a,Q10926,https://www.wikidata.org/wiki/Q11363
+,existing_genre,screamo,8fea0cb0-4205-49cb-95e8-bc1122857c7d,Q11363,subgenre_of,post-hardcore,aec382b7-b635-470c-9051-2f84e0b5ea1e,Q377910,https://www.wikidata.org/wiki/Q11363
+,existing_genre,sean-nós,8dca11a8-7cf2-4c6e-9e6b-9c94afc204c6,Q771291,subgenre_of,irish folk,3d88ed41-624d-4be9-bf9d-ca11991eb250,Q7482056,https://www.wikidata.org/wiki/Q771291
+,existing_genre,shangaan electro,5a26133b-487a-4698-82b8-19c0efb827a3,Q17146868,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q17146868
+,existing_genre,shitgaze,72d66485-56c1-4b6a-8618-0aabad9bcd52,Q120867282,subgenre_of,slacker rock,f2e920a2-a2b4-4688-b9c4-913224e9f140,Q108123046,https://www.wikidata.org/wiki/Q120867282
+,existing_genre,singeli,78aa8c4a-4846-43ed-a34e-cea07d1f556c,Q65330805,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q65330805
+,existing_genre,skacore,7aabc697-7c79-4f12-bb6f-ee5d70298a3f,Q2657409,subgenre_of,hardcore punk,055a6e4d-d929-42ac-ba7a-9d063b254ea5,Q10922,https://www.wikidata.org/wiki/Q2657409
+,existing_genre,skacore,7aabc697-7c79-4f12-bb6f-ee5d70298a3f,Q2657409,subgenre_of,ska punk,89e34d8e-6562-412f-8da3-d040e159e6cd,Q460674,https://www.wikidata.org/wiki/Q2657409
+,existing_genre,skiffle,9322a638-95ba-467c-992d-d1e641e8ee9a,Q606089,subgenre_of,contemporary folk,c11e4253-a888-4a2a-adde-c274b748d0b3,Q106298881,https://www.wikidata.org/wiki/Q606089
+,existing_genre,skweee,f3bab7c4-d649-4738-8a9a-d3874650c485,Q888137,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q888137
+,existing_genre,slacker rock,f2e920a2-a2b4-4688-b9c4-913224e9f140,Q108123046,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q108123046
+,existing_genre,sleaze rock,27157216-605d-44a8-8a3f-8020a6cf0f25,Q1785028,subgenre_of,glam metal,818134e3-9392-4624-a13c-c4b19c54bccd,Q188539,https://www.wikidata.org/wiki/Q1785028
+,existing_genre,slimepunk,5338769c-f422-4222-bfc3-b5d84d197d73,Q134380635,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q134380635
+,existing_genre,slowcore,8d3d9402-79df-4d91-946c-ea041acfb3cc,Q1490170,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q1490170
+,existing_genre,son montuno,7f0d2b34-d0ea-4ab5-a169-934f131bc40c,Q290869,subgenre_of,son cubano,db48f46a-6467-49b0-a6b2-beb059584d9d,Q4428744,https://www.wikidata.org/wiki/Q290869
+,existing_genre,sonata,ef8227d2-a286-47af-85c8-d5b6bec1f9db,Q131269,subgenre_of,instrumental,4ae63770-68af-4fae-b0f1-5e53f372c743,Q639197,https://www.wikidata.org/wiki/Q131269
+,existing_genre,sonata,ef8227d2-a286-47af-85c8-d5b6bec1f9db,Q131269,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q131269
+,existing_genre,sophisti-pop,d13290c7-581a-4aa7-85ad-450b35261bf8,Q264289,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q264289
+,existing_genre,soul,1b5e7b16-336b-473e-a364-5120413a9827,Q131272,subgenre_of,r&b,31be54b2-4d0c-42df-aa44-c496c7b4c3c3,Q45981,https://www.wikidata.org/wiki/Q131272
+,existing_genre,soul blues,83730b31-acac-49c5-b636-4f66231f8e23,Q2521569,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q2521569
+,existing_genre,sound art,1ec74b4b-4f9f-4aa4-9a46-b840382f3a59,Q1744327,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q1744327
+,existing_genre,southern gospel,d8a2d193-431d-418c-9ec5-69be9fa60f79,Q2022163,subgenre_of,gospel,08289b42-7e41-4987-9263-c28bb4c59da0,Q180268,https://www.wikidata.org/wiki/Q2022163
+,existing_genre,space age pop,18e297f0-8fd3-46ac-9953-1a9a91b69596,Q1779294,subgenre_of,easy listening,ca06817d-8622-4120-b49d-96921c8bb767,Q848399,https://www.wikidata.org/wiki/Q1779294
+,existing_genre,space age pop,18e297f0-8fd3-46ac-9953-1a9a91b69596,Q1779294,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q1779294
+,existing_genre,space disco,0e0b8d87-7a4c-44d1-a279-1076782af19f,Q2608506,subgenre_of,electro-disco,f6cd97fb-7c7c-483e-9f98-e5c0abe1b1b2,Q98528149,https://www.wikidata.org/wiki/Q2608506
+,existing_genre,space rock revival,11c85378-c3d2-4f21-a189-56fac6e3de24,Q109077288,subgenre_of,neo-psychedelia,cd99451c-f6d5-47c7-8d49-6c08b51e61aa,Q703778,https://www.wikidata.org/wiki/Q109077288
+,existing_genre,space rock revival,11c85378-c3d2-4f21-a189-56fac6e3de24,Q109077288,subgenre_of,space rock,532dcf83-5641-446d-b007-51292b401650,Q236913,https://www.wikidata.org/wiki/Q109077288
+,existing_genre,spacesynth,4e45ed10-6896-4911-8b5d-366f38af0f40,Q4049849,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q4049849
+,existing_genre,speech,79df049c-2d75-4f30-95f4-edf83b4b9fa2,Q108680236,subgenre_of,spoken word,c774791e-1b78-4794-a109-befb712ef44d,Q108676430,https://www.wikidata.org/wiki/Q108680236
+,existing_genre,speed garage,59c7776f-fd87-4cfb-a7a5-9fe66ec02b1b,Q780517,subgenre_of,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,https://www.wikidata.org/wiki/Q780517
+,existing_genre,speed metal,13b9a3d0-cadd-483d-9bf5-9c2b32a946a7,Q211723,subgenre_of,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,https://www.wikidata.org/wiki/Q211723
+,existing_genre,spoken word,c774791e-1b78-4794-a109-befb712ef44d,Q108676430,subgenre_of,non-music,018b7630-8941-4966-90e4-3774daea4e04,Q89362829,https://www.wikidata.org/wiki/Q108676430
+,existing_genre,stomp and holler,a6ab1691-d34c-40fa-a46d-13b43f01738b,Q123421101,subgenre_of,folk pop,abb2374f-30e5-4d3e-b417-2caf78ef1f6c,Q11700058,https://www.wikidata.org/wiki/Q123421101
+,existing_genre,stomp and holler,a6ab1691-d34c-40fa-a46d-13b43f01738b,Q123421101,subgenre_of,indie folk,36917620-240a-4fed-abcb-7be611ac3834,Q1317816,https://www.wikidata.org/wiki/Q123421101
+,existing_genre,stoner rock,aa5f0254-403e-496a-a388-c01abf62f39a,Q617240,subgenre_of,heavy metal,a6719055-99c4-47eb-beaa-71081f2376f9,Q38848,https://www.wikidata.org/wiki/Q617240
+,existing_genre,street punk,c2ca3275-7e83-40cc-8f13-7ccae588144d,Q383615,subgenre_of,hardcore punk,055a6e4d-d929-42ac-ba7a-9d063b254ea5,Q10922,https://www.wikidata.org/wiki/Q383615
+,existing_genre,stride piano,b5313d5a-f910-4fa8-a31c-0152897ed840,Q181897,subgenre_of,ragtime,d017dd87-704b-4ad4-8b67-39fb401b8339,Q185652,https://www.wikidata.org/wiki/Q181897
+,existing_genre,sunshine pop,68b80b55-c919-4258-ac7a-55fb6c927ed9,Q2461933,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q2461933
+,existing_genre,surf,6a325db6-8c10-44e1-b17a-b7c8dda50546,Q220830,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q220830
+,existing_genre,symphonic poem,9bcd245f-6644-41a9-901d-9697e2e1f0a9,Q271802,subgenre_of,orchestral,f3fe6570-1e79-4ed5-8eb9-9ed64d631871,Q3328774,https://www.wikidata.org/wiki/Q271802
+,existing_genre,tamborzão,92b5b34b-c168-4883-8ccb-c37f720971b4,Q119438481,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q119438481
+,existing_genre,tango,267b14aa-3e3c-4615-803c-0255a81c8203,Q14390274,subgenre_of,latin,7369bb8b-3399-4180-8cb2-4e37e0e7b0e7,Q18345375,https://www.wikidata.org/wiki/Q14390274
+,existing_genre,technical thrash metal,54495e1c-4f04-4bba-8dab-d3d8c2d3e8c1,Q56377253,subgenre_of,thrash metal,cc4cf136-5690-4ee3-a62b-b172febfe322,Q483352,https://www.wikidata.org/wiki/Q56377253
+,existing_genre,techno,41fe3260-fcc1-450b-bd5a-803886c56912,Q170611,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q170611
+,existing_genre,techno bass,f89fe81d-acc4-4b34-ab75-6b8d15d60209,Q106522238,subgenre_of,electro,60f00d05-df4d-496e-8f5a-c45c03a56ad4,Q217597,https://www.wikidata.org/wiki/Q106522238
+,existing_genre,techno body music,72b2e254-8ec9-4244-b1be-911a683ae0ff,Q2693142,subgenre_of,ebm,f3818817-6235-48d5-82f7-b223eb0261d9,Q372103,https://www.wikidata.org/wiki/Q2693142
+,existing_genre,tecnofunk,ead3ec76-41fa-4d3e-bddd-0c6f833a769f,Q117193818,subgenre_of,funk brasileiro,dfdf3e46-3b2b-417e-9346-86f9a5bac360,Q117745223,https://www.wikidata.org/wiki/Q117193818
+,existing_genre,tecnorumba,d8cd64c6-5b28-47e1-a9a2-8766c5388a2a,Q30902501,subgenre_of,dance-pop,b739a895-85ed-4ad3-8717-4e9ef5387dd8,Q211756,https://www.wikidata.org/wiki/Q30902501
+,existing_genre,tecnorumba,d8cd64c6-5b28-47e1-a9a2-8766c5388a2a,Q30902501,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q30902501
+,existing_genre,teen pop,4b7c8e31-462b-4e06-acfd-fa508ad26e0c,Q739138,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q739138
+,existing_genre,tex-mex,532af7e7-79d1-4bd2-9416-7b7c5860a66e,Q107197766,subgenre_of,roots rock,883d75d5-1365-46ee-8cbe-d3ae2facdd93,Q1929352,https://www.wikidata.org/wiki/Q107197766
+,existing_genre,texas blues,6a579e9e-69ae-42ce-ad7d-d16baaec8255,Q1271752,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1271752
+,existing_genre,texas country,7557c05c-e767-48a2-a9d9-701d44a1f54a,Q14493900,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q14493900
+,existing_genre,theme and variations,1b1a2518-44a9-482e-a8c1-25be4b74f8aa,Q214981,subgenre_of,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,https://www.wikidata.org/wiki/Q214981
+,existing_genre,totalism,6e3f8c78-8144-4d1a-8f90-ceea1fac6fbf,Q9089200,subgenre_of,post-minimalism,435ca3eb-0191-48d7-97ca-d45ba7b0f915,Q98528143,https://www.wikidata.org/wiki/Q9089200
+,existing_genre,township bubblegum,c372342c-dfc3-497b-9a99-163c02215de1,Q110230812,subgenre_of,dance-pop,b739a895-85ed-4ad3-8717-4e9ef5387dd8,Q211756,https://www.wikidata.org/wiki/Q110230812
+,existing_genre,toytown pop,03db4625-33c4-4169-9fd6-2aedc43660ef,Q133862566,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q133862566
+,existing_genre,toytown techno,b3d3eddf-092e-482c-8d77-63dee15ad982,Q22909461,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q22909461
+,existing_genre,traditional country,037150a6-d83b-4307-908a-84201867186d,Q65943778,subgenre_of,country,5f665615-7fb3-49d8-b541-62a7b239edbe,Q83440,https://www.wikidata.org/wiki/Q65943778
+,existing_genre,traditional pop,70c145aa-fed6-4b20-9d75-48b2c3b208f2,Q1196752,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q1196752
+,existing_genre,trance,2afc2320-384f-43a4-a71e-1b763c485045,Q170435,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q170435
+,existing_genre,trap,9a339aa8-a0e5-450c-95a7-b11517bb508f,Q2913982,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q2913982
+,existing_genre,trap metal,260d1450-1055-4c5c-9c78-863253349a5a,Q55644985,subgenre_of,hardcore hip hop,12b013ff-cf03-4fa0-8e1b-c9b7f5d27f90,Q966564,https://www.wikidata.org/wiki/Q55644985
+,existing_genre,trap soul,bbfa4b39-8bb2-47e0-b457-55fee5e51511,Q119889474,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q119889474
+,existing_genre,tribal guarachero,7d0d95f7-eb36-4ec9-9492-0c0d51a6c2b8,Q7844612,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q7844612
+,existing_genre,trip hop,45eb1d9c-588c-4dc8-9394-a14b7c8f02bc,Q205560,subgenre_of,downtempo,cc38aba3-48ed-439a-83b9-f81a34a66598,Q251192,https://www.wikidata.org/wiki/Q205560
+,existing_genre,tropical rock,8f2d1cd2-a4b3-4fec-b220-2c7074fddd94,Q6153278,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q6153278
+,existing_genre,turkish pop,81f71a6c-bb20-41f8-8755-061a57c5d1be,Q7855391,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q7855391
+,existing_genre,turntablism,cfe47781-460e-498a-92f5-399d68076727,Q1046801,subgenre_of,experimental,68c81274-5770-4e7b-a4bf-ab0d7d425d99,Q1640319,https://www.wikidata.org/wiki/Q1046801
+,existing_genre,turntablism,cfe47781-460e-498a-92f5-399d68076727,Q1046801,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q1046801
+,existing_genre,twee pop,35709b28-c4d0-4019-b6ca-2eca017344b5,Q370778,subgenre_of,indie pop,f390be72-360b-41bb-a310-6a2e638779d2,Q842324,https://www.wikidata.org/wiki/Q370778
+,existing_genre,twee pop,35709b28-c4d0-4019-b6ca-2eca017344b5,Q370778,subgenre_of,indie rock,ccd19ebf-052c-4afe-8ad9-fbb0a73f94a7,Q183504,https://www.wikidata.org/wiki/Q370778
+,existing_genre,twerk,6018aa23-b08d-49f9-86c7-0c6f21a0766e,Q109753757,subgenre_of,trap edm,a21ea484-efba-4119-8120-429b26f98728,Q47781397,https://www.wikidata.org/wiki/Q109753757
+,existing_genre,uk funky,31ec78f2-15c9-464b-a9e4-19e531028544,Q9364028,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q9364028
+,existing_genre,uk garage,95c57cd7-7fb8-4405-ade1-775c2d27e54e,Q1165777,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q1165777
+,existing_genre,uk street soul,cd1ad933-1ca9-4de4-a60d-ad5fe143c827,Q106876903,subgenre_of,contemporary r&b,4bb4043a-0ee5-4b84-93fa-6ba4567a6ba0,Q850412,https://www.wikidata.org/wiki/Q106876903
+,existing_genre,underground hip hop,03a8749c-93e6-4b71-8204-b33de116d8fd,Q965635,subgenre_of,hip hop,52faa157-6bad-4d86-a0ab-d4dec7d2513c,Q11401,https://www.wikidata.org/wiki/Q965635
+,existing_genre,urban cowboy,0f721ac3-ac72-4854-bda9-3bb86f0518d4,Q16295131,subgenre_of,country pop,2de61e9c-de1d-47c8-999d-5b44c0cfeca1,Q2280497,https://www.wikidata.org/wiki/Q16295131
+,existing_genre,vaudeville blues,c5ae8349-f729-4271-a9a5-9bf77c94b28b,Q1309336,subgenre_of,blues,fe12b346-a10e-450f-bf81-fa20894b5ea2,Q9759,https://www.wikidata.org/wiki/Q1309336
+,existing_genre,vocal surf,0bb94bd0-0025-479c-b398-41fb2f12f939,Q16011695,subgenre_of,pop rock,797e2e85-5ffd-495c-a757-8b4079052f0e,Q484641,https://www.wikidata.org/wiki/Q16011695
+,existing_genre,wave,dc935785-4fbf-4e18-b733-77917cde0c49,Q106369996,subgenre_of,electronic,89255676-1f14-4dd8-bbad-fca839d6aff4,Q9778,https://www.wikidata.org/wiki/Q106369996
+,existing_genre,western classical,bf9955d6-c3eb-466d-95ca-30f3848fc9ea,Q9730,subgenre_of,classical,6ed4e4d1-9a97-4e2c-b8df-083754f154f4,Q1583807,https://www.wikidata.org/wiki/Q9730
+,existing_genre,wonky,449e7cdf-0d7e-46aa-852d-96d81078abf3,Q1136045,subgenre_of,edm,3976e9ba-16d0-461d-b732-99408a0374ba,Q851213,https://www.wikidata.org/wiki/Q1136045
+,existing_genre,world fusion,7af339eb-e666-4aa6-a6ca-8444ca573fe0,Q4020968,subgenre_of,jazz,a715278f-1580-409f-8078-4ffbc800e08b,Q8341,https://www.wikidata.org/wiki/Q4020968
+,existing_genre,yacht rock,6d39ad19-fbd6-407b-baf3-ad6ad46a5518,Q28401124,subgenre_of,soft rock,7d0c6a6b-5d56-4b1e-a8c7-e32194f246b9,Q217191,https://www.wikidata.org/wiki/Q28401124
+,existing_genre,yé-yé,e6d6a58f-6c00-484e-9bc7-12e2c4d024e2,Q1636684,subgenre_of,pop,911c7bbb-172d-4df8-9478-dbff4296e791,Q37073,https://www.wikidata.org/wiki/Q1636684
+,existing_genre,zolo,53590d7d-d8a8-445d-93e7-090f61412fc8,Q106654134,subgenre_of,rock,0e3fc579-2d24-4f20-9dae-736e1ec78798,Q11399,https://www.wikidata.org/wiki/Q106654134

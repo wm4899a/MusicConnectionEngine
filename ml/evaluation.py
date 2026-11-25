@@ -1,4 +1,5 @@
 import numpy as np
+from ml.similarity_model import iter_similarity_batches
 
 
 def compare_similarity_matrices(baseline_scores, hierarchical_scores):
@@ -78,3 +79,84 @@ def get_top_k_recommendations(
     )
 
     return recommendations[:k]
+
+def compare_similarity_batches(
+    baseline_features,
+    enriched_features,
+    batch_size=256,
+    tolerance=1e-6,
+):
+    """Compare similarity models without storing full score matrices."""
+
+    if baseline_features.shape[0] != enriched_features.shape[0]:
+        raise ValueError("Models must contain the same albums.")
+
+    stats = {
+        "total_pairs": 0,
+        "new_connections": 0,
+        "increased_similarity": 0,
+        "decreased_similarity": 0,
+        "unchanged_similarity": 0,
+    }
+
+    baseline_sum = 0.0
+    enriched_sum = 0.0
+
+    baseline_batches = iter_similarity_batches(
+        baseline_features, batch_size
+    )
+
+    enriched_batches = iter_similarity_batches(
+        enriched_features, batch_size
+    )
+
+    for baseline_batch, enriched_batch in zip(
+        baseline_batches, enriched_batches
+    ):
+        start, end, baseline_scores = baseline_batch
+        _, _, enriched_scores = enriched_batch
+
+        for local_index, global_index in enumerate(range(start, end)):
+            baseline = baseline_scores[
+                local_index, global_index + 1:
+            ]
+
+            enriched = enriched_scores[
+                local_index, global_index + 1:
+            ]
+
+            difference = enriched - baseline
+
+            stats["total_pairs"] += baseline.size
+
+            stats["new_connections"] += int(np.sum(
+                (baseline <= tolerance)
+                & (enriched > tolerance)
+            ))
+
+            stats["increased_similarity"] += int(np.sum(
+                difference > tolerance
+            ))
+
+            stats["decreased_similarity"] += int(np.sum(
+                difference < -tolerance
+            ))
+
+            stats["unchanged_similarity"] += int(np.sum(
+                np.abs(difference) <= tolerance
+            ))
+
+            baseline_sum += baseline.sum(dtype=np.float64)
+            enriched_sum += enriched.sum(dtype=np.float64)
+
+    total = stats["total_pairs"]
+
+    stats["mean_baseline_similarity"] = (
+        float(baseline_sum / total) if total else 0.0
+    )
+
+    stats["mean_enriched_similarity"] = (
+        float(enriched_sum / total) if total else 0.0
+    )
+
+    return stats

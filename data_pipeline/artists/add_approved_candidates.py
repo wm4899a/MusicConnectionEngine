@@ -1,7 +1,7 @@
 import csv
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parent.parent
 
 manifest_path = BASE / "data" / "artists" / "artist_manifest.csv"
 approvals_path = BASE / "data" / "artists" / "incoming" / "artist_candidates_approvals.csv"

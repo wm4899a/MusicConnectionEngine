@@ -137,3 +137,76 @@ def test_find_genres_http_error():
 
         with pytest.raises(requests.exceptions.HTTPError):
             find_genres_by_musicbrainz_ids([mbid])
+
+def test_sparql_retries_temporary_server_error():
+    import requests
+    from unittest.mock import Mock, patch
+
+    from data_pipeline.clients.wikidata_sparql_client import (
+        execute_sparql_query,
+    )
+
+    failed_response = Mock()
+    failed_response.status_code = 502
+    failed_response.raise_for_status.side_effect = (
+        requests.exceptions.HTTPError(
+            response=failed_response
+        )
+    )
+
+    successful_response = Mock()
+    successful_response.json.return_value = {
+        "results": {"bindings": []}
+    }
+
+    module = "data_pipeline.clients.wikidata_sparql_client"
+
+    with (
+        patch(
+            f"{module}.requests.get",
+            side_effect=[failed_response, successful_response],
+        ) as mock_get,
+        patch(f"{module}.time.sleep") as mock_sleep,
+    ):
+        result = execute_sparql_query("SELECT * WHERE {}")
+
+    assert result == []
+    assert mock_get.call_count == 2
+    mock_sleep.assert_called_once_with(2)
+
+def test_sparql_respects_retry_after():
+    import requests
+    from unittest.mock import Mock, patch
+
+    from data_pipeline.clients.wikidata_sparql_client import (
+        execute_sparql_query,
+    )
+
+    failed_response = Mock()
+    failed_response.status_code = 429
+    failed_response.headers = {"Retry-After": "15"}
+    failed_response.raise_for_status.side_effect = (
+        requests.exceptions.HTTPError(
+            response=failed_response
+        )
+    )
+
+    successful_response = Mock()
+    successful_response.json.return_value = {
+        "results": {"bindings": []}
+    }
+
+    module = "data_pipeline.clients.wikidata_sparql_client"
+
+    with (
+        patch(
+            f"{module}.requests.get",
+            side_effect=[failed_response, successful_response],
+        ) as mock_get,
+        patch(f"{module}.time.sleep") as mock_sleep,
+    ):
+        result = execute_sparql_query("SELECT * WHERE {}")
+
+    assert result == []
+    assert mock_get.call_count == 2
+    mock_sleep.assert_called_once_with(15)

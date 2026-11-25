@@ -1,5 +1,7 @@
 from sklearn.metrics.pairwise import cosine_similarity
-
+import numpy as np
+from scipy.sparse import csr_matrix
+from sklearn.preprocessing import normalize
 from ml.feature_engineering import (
     load_album_genres,
     build_genre_matrix,
@@ -68,3 +70,85 @@ def get_similar_albums(album_id, top_n=5):
     )
 
     return ranked_albums[:top_n]
+
+def prepare_sparse_features(genre_matrix):
+    """Convert genre features into normalized sparse vectors."""
+
+    features = csr_matrix(
+        genre_matrix.to_numpy(dtype=np.float32)
+    )
+
+    features.eliminate_zeros()
+
+    return normalize(
+        features,
+        norm="l2",
+        axis=1,
+        copy=False,
+    )
+
+def iter_similarity_batches(features, batch_size=256):
+    """Yield cosine similarity scores in memory-efficient batches."""
+
+    if batch_size < 1:
+        raise ValueError("batch_size must be positive.")
+
+    total_albums = features.shape[0]
+    transposed = features.T
+
+    for start in range(0, total_albums, batch_size):
+        end = min(start + batch_size, total_albums)
+
+        scores = (
+            features[start:end] @ transposed
+        ).toarray()
+
+        yield start, end, scores
+
+def get_sparse_top_k_recommendations(
+    features,
+    album_ids,
+    target_album_id,
+    k=5,
+):
+    """Retrieve ranked recommendations without an all-pairs matrix."""
+
+    album_ids = np.asarray(album_ids)
+
+    if features.shape[0] != len(album_ids):
+        raise ValueError("Features and album IDs must align.")
+
+    if k < 1:
+        raise ValueError("k must be positive.")
+
+    positions = np.flatnonzero(
+        album_ids == target_album_id
+    )
+
+    if len(positions) == 0:
+        return None
+
+    position = positions[0]
+
+    scores = (
+        features[position] @ features.T
+    ).toarray().ravel()
+
+    # Exclude the requested album.
+    scores[position] = -1
+
+    # Sort by descending similarity, then album ID.
+    ranked = np.lexsort((album_ids, -scores))
+
+    top = [
+        i for i in ranked
+        if scores[i] > 1e-6
+    ][:k]
+
+    return [
+        {
+            "album_id": int(album_ids[i]),
+            "similarity": float(scores[i]),
+        }
+        for i in top
+    ]

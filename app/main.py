@@ -10,6 +10,11 @@ from app.geography import (
     get_country_statistics,
     get_artists_by_country
 )
+from app.artist_history import get_artist_history
+from app.historical_connections import (
+    get_artist_id,
+    get_historical_connections,
+)
 
 
 app = Flask(
@@ -57,6 +62,48 @@ def artist_profile(artist_name):
         }), 404
 
     return jsonify(profile)
+
+@app.get("/api/artists/<artist_name>/history")
+def artist_history(artist_name):
+    """Return an artist's historical and musical relationships."""
+
+    artist_name = artist_name.strip()
+
+    if not artist_name or len(artist_name) > 120:
+        return jsonify({"error": "Invalid artist name."}), 400
+
+    history = get_artist_history(artist_name)
+
+    if history is None:
+        return jsonify({
+            "error": f"Artist '{artist_name}' was not found."
+        }), 404
+
+    return jsonify(history)
+
+@app.get("/api/connections/history/<artist_name_1>/<artist_name_2>")
+def historical_connections(artist_name_1, artist_name_2):
+    """Return shared historical relationships between two artists."""
+    artist_name_1 = artist_name_1.strip()
+    artist_name_2 = artist_name_2.strip()
+
+    if (
+        not artist_name_1
+        or not artist_name_2
+        or len(artist_name_1) > 120
+        or len(artist_name_2) > 120
+    ):
+        return jsonify({"error": "Invalid artist name."}), 400
+
+    artist_id_1 = get_artist_id(artist_name_1)
+    artist_id_2 = get_artist_id(artist_name_2)
+
+    if artist_id_1 is None or artist_id_2 is None:
+        return jsonify({"error": "One or both artists were not found."}), 404
+
+    return jsonify(
+        get_historical_connections(artist_id_1, artist_id_2)
+    )
 
 @app.route("/api/artists/<artist_name>/graph")
 def get_artist_graph(artist_name):

@@ -13,6 +13,8 @@ import csv
 from collections import Counter, defaultdict
 from pathlib import Path
 from uuid import UUID
+import json
+import time
 
 from database.connection import get_connection
 from data_pipeline.clients.wikidata_sparql_client import (
@@ -23,6 +25,9 @@ from data_pipeline.genres.import_genres import load_genre, normalize_genre_name
 from data_pipeline.genres.import_genre_relationships import insert_genre_relationship
 
 DEFAULT_CSV = Path("data_pipeline/data/genres/wikidata_relationship_candidates.csv")
+DEFAULT_CHECKPOINT = Path(
+    "data_pipeline/data/genres/relationship_discovery_checkpoint.json"
+)
 COLUMNS = [
     "approved", "status", "source_name", "source_mbid", "source_qid",
     "relationship_type", "target_name", "target_mbid", "target_qid",
@@ -97,17 +102,144 @@ def build_candidates(existing_genres, matches, relationships):
         })
     return candidates
 
+def load_checkpoint(path):
+    """Load previously completed discovery progress."""
 
-def discover(csv_path, batch_size=30, limit=None):
+    if not path.exists():
+        return {
+            "completed_ids": [],
+            "relationships": [],
+        }
+
+    with path.open(encoding="utf-8") as file:
+        return json.load(file)
+
+
+def save_checkpoint(path, checkpoint):
+    """Atomically save discovery progress."""
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    temporary_path = path.with_suffix(".tmp")
+
+    with temporary_path.open("w", encoding="utf-8") as file:
+        json.dump(
+            checkpoint,
+            file,
+            ensure_ascii=False,
+            indent=2,
+        )
+
+    temporary_path.replace(path)
+
+def discover_relationships_resumable(
+    wikidata_ids,
+    checkpoint_path=DEFAULT_CHECKPOINT,
+    batch_size=25,
+):
+    """Discover relationships while preserving completed batches."""
+
+    if batch_size < 1:
+        raise ValueError("batch_size must be positive")
+
+    checkpoint = load_checkpoint(checkpoint_path)
+    completed = set(checkpoint["completed_ids"])
+
+    identifiers = list(dict.fromkeys(wikidata_ids))
+
+    pending = [
+        qid for qid in identifiers
+        if qid not in completed
+    ]
+
+    print(f"Total genres: {len(identifiers)}")
+    print(f"Already completed: {len(completed.intersection(identifiers))}")
+    print(f"Remaining: {len(pending)}")
+
+    for index in range(0, len(pending), batch_size):
+        batch = pending[index:index + batch_size]
+
+        relationships = find_genre_relationships_by_wikidata_ids(
+            batch,
+            batch_size=batch_size,
+        )
+
+        checkpoint["relationships"].extend(relationships)
+        completed.update(batch)
+        checkpoint["completed_ids"] = sorted(completed)
+
+        save_checkpoint(checkpoint_path, checkpoint)
+
+        print(
+            f"Completed: "
+            f"{len(completed.intersection(identifiers))}/{len(identifiers)}",
+            flush=True,
+        )
+
+        if index + batch_size < len(pending):
+            time.sleep(1)
+
+    requested = set(identifiers)
+
+    return [
+        row for row in checkpoint["relationships"]
+        if row["source_qid"] in requested
+    ]
+
+def read_verified_genre_identities():
+    """Retrieve stored MusicBrainz-to-Wikidata mappings."""
+
+    with get_connection() as conn, conn.cursor() as cur:
+        cur.execute("""
+            SELECT
+                g.musicbrainz_id,
+                e.external_id
+            FROM genres g
+            JOIN genre_external_ids e
+                ON g.genre_id = e.genre_id
+            WHERE e.source = 'wikidata'
+              AND g.musicbrainz_id IS NOT NULL
+            ORDER BY g.name
+        """)
+
+        matches = defaultdict(list)
+
+        for mbid, qid in cur.fetchall():
+            matches[canonical_uuid(mbid)].append({
+                "wikidata_id": qid,
+                "label": None,
+            })
+
+    return dict(matches)
+
+def discover(csv_path, batch_size=30, limit=None, offset=0):
     genres = read_genres()
     ids = [mbid for _, mbid in genres if mbid]
+    ids = ids[offset:]
+
     if limit is not None:
         ids = ids[:limit]
-    print(f"Resolving {len(ids)} MusicBrainz genre identifiers...")
-    matches = find_genres_by_musicbrainz_ids(ids, batch_size=batch_size)
-    qids = sorted({item["wikidata_id"] for found in matches.values() for item in found})
+    stored_matches = read_verified_genre_identities()
+
+    matches = {
+        mbid: stored_matches[mbid]
+        for mbid in ids
+        if mbid in stored_matches
+    }
+
+    qids = sorted({
+        item["wikidata_id"]
+        for found in matches.values()
+        for item in found
+    })
+
+    print(f"Using {len(matches)} stored genre identity mappings")
     print(f"Resolved {len(matches)} MusicBrainz IDs to {len(qids)} Wikidata entities")
-    relationships = find_genre_relationships_by_wikidata_ids(qids, batch_size=batch_size)
+    relationships = discover_relationships_resumable(
+        qids,
+        checkpoint_path=DEFAULT_CHECKPOINT,
+        batch_size=batch_size,
+    )
     candidates = build_candidates(genres, matches, relationships)
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     with csv_path.open("w", newline="", encoding="utf-8") as output:
@@ -183,13 +315,32 @@ def main():
     parser.add_argument("mode", choices=["discover", "apply"])
     parser.add_argument("--file", type=Path, default=DEFAULT_CSV)
     parser.add_argument("--batch-size", type=int, default=30)
-    parser.add_argument("--limit", type=int, default=None,
-                        help="Limit MusicBrainz IDs in discovery (try 25 first)")
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Maximum number of genres to process",
+    )
+    parser.add_argument(
+        "--offset",
+        type=int,
+        default=0,
+        help="Skip the first N genre identifiers",
+    )
     args = parser.parse_args()
-    if args.batch_size < 1 or (args.limit is not None and args.limit < 1):
-        parser.error("--batch-size and --limit must be positive")
+    if (
+            args.batch_size < 1
+            or (args.limit is not None and args.limit < 1)
+            or args.offset < 0
+    ):
+        parser.error("--batch-size and --limit must be positive; --offset cannot be negative")
     if args.mode == "discover":
-        discover(args.file, args.batch_size, args.limit)
+        discover(
+            args.file,
+            args.batch_size,
+            args.limit,
+            args.offset,
+        )
     else:
         apply(args.file)
 

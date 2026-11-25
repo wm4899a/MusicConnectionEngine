@@ -37,3 +37,15 @@ data_pipeline/archive/
 # Wikidata import progress
 /data_pipeline/data/artists/artist_fact_checkpoint.json
 /data_pipeline/data/artists/artist_fact_checkpoint.tmp
+
+# Local data pipeline backups
+/data_pipeline/data/**/*.bak
+
+# Generated ingestion checkpoints
+/data_pipeline/data/albums/album_enrichment_checkpoint.json
+/data_pipeline/data/genres/relationship_discovery_checkpoint.json
+
+# Raw audio evaluation assets
+/data_pipeline/data/audio/evaluation/*
+!/data_pipeline/data/audio/evaluation/.gitignore
+!/data_pipeline/data/audio/evaluation/manifest.csv

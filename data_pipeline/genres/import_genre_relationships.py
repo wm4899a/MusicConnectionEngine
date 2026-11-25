@@ -63,6 +63,33 @@ def insert_genre_relationship(
                     f"Unknown genre: {source if source not in genre_ids else target}"
                 )
 
+            if relationship_type == "subgenre_of":
+                cur.execute(
+                    """
+                    WITH RECURSIVE ancestors(genre_id) AS (SELECT target_genre_id
+                                                           FROM genre_relationships
+                                                           WHERE source_genre_id = %s
+                                                             AND relationship_type = 'subgenre_of'
+
+                                                           UNION
+
+                                                           SELECT gr.target_genre_id
+                                                           FROM genre_relationships gr
+                                                                    JOIN ancestors a
+                                                                         ON gr.source_genre_id = a.genre_id
+                                                           WHERE gr.relationship_type = 'subgenre_of')
+                    SELECT genre_id
+                    FROM ancestors
+                    WHERE genre_id = %s LIMIT 1;
+                    """,
+                    (genre_ids[target], genre_ids[source]),
+                )
+
+                if cur.fetchone() is not None:
+                    raise ValueError(
+                        f"Adding {source} -> {target} would create a hierarchy cycle."
+                    )
+
             cur.execute(
                 """
                 INSERT INTO genre_relationships (
