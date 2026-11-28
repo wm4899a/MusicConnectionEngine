@@ -15,6 +15,7 @@ from app.historical_connections import (
     get_artist_id,
     get_historical_connections,
 )
+from app.genres.routes import genre_bp
 
 
 app = Flask(
@@ -23,6 +24,7 @@ app = Flask(
     static_folder="../static"
 )
 
+app.register_blueprint(genre_bp)
 
 def artist_exists(artist_name):
     """Check whether an artist exists in PostgreSQL."""
