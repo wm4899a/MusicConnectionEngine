@@ -1,0 +1,58 @@
+<section id="album-details" class="info-panel" hidden>
+
+    <h2 id="album-title">Album Details</h2>
+
+    <div class="album-overview">
+
+        <div id="album-artwork" class="album-artwork">
+            <img
+                id="album-cover"
+                alt="Album cover artwork"
+                hidden
+            >
+
+            <div id="album-cover-placeholder"
+                 class="album-cover-placeholder">
+                Artwork unavailable
+            </div>
+
+            <a id="album-artwork-source"
+               target="_blank"
+               rel="noopener noreferrer"
+               hidden>
+                Cover Art Archive
+            </a>
+        </div>
+
+        <div class="album-information">
+
+            <div id="album-metadata"></div>
+
+            <h3>Artists</h3>
+            <ul id="album-artists"></ul>
+
+            <h3>Genres</h3>
+            <ul id="album-genres"></ul>
+
+        </div>
+
+    </div>
+
+    <div id="album-recommendations">
+        <h3>Discover Similar Albums</h3>
+
+        <p class="recommendation-description">
+            Explore albums connected through shared genres,
+            genre ancestry, and musical influences.
+            Similarity scores reflect genre metadata,
+            not direct audio analysis.
+        </p>
+
+        <p id="recommendation-status"
+           role="status"
+           aria-live="polite"></p>
+
+        <div id="recommendation-results"></div>
+    </div>
+
+</section>

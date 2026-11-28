@@ -1,0 +1,64 @@
+/**
+ * Central design tokens.
+ * Shared visual variables across all application components.
+ */
+
+:root {
+    /* Colors */
+    --color-background: #f6f5f0;
+    --color-surface: #ffffff;
+    --color-surface-muted: #efeee8;
+
+    --color-sidebar: #222823;
+    --color-sidebar-text: #f5f5f0;
+    --color-sidebar-muted: #b5bcb4;
+
+    --color-text: #222823;
+    --color-text-muted: #626b63;
+    --color-border: #dddfd6;
+
+    --color-primary: #475a48;
+    --color-primary-hover: #354737;
+    --color-primary-light: #e8eee6;
+
+    --color-error: #a13d3d;
+
+    /* Graph visualization */
+    --color-graph-edge: #a8b5a5;
+    --color-graph-node: #829680;
+    --color-graph-destination: #b08b50;
+
+    /* Typography */
+    --font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", sans-serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.5rem;
+    --font-size-2xl: 2rem;
+
+    /* Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+
+    /* Borders and elevation */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+
+    /* Layout */
+    --sidebar-width: 240px;
+    --content-max-width: 1600px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+}

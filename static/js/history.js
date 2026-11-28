@@ -1,4 +1,8 @@
+/**
+ * Historical artist exploration and relationship comparison.
+ */
 
+import { fetchJSON } from "./api.js";
 const historyForm = document.getElementById("history-search-form");
 const historyInput = document.getElementById("history-artist-search");
 const historyResults = document.getElementById("history-results");
@@ -19,15 +23,9 @@ async function showArtistHistory(artistName) {
     historyResults.textContent = "Loading historical relationships...";
 
     try {
-        const response = await fetch(
+        const data = await fetchJSON(
             `/api/artists/${encodeURIComponent(artistName)}/history`
         );
-
-        const data = await response.json();
-
-        if (!response.ok) {
-            throw new Error(data.error || "Unable to load artist history.");
-        }
 
         historyResults.replaceChildren();
 
@@ -74,16 +72,6 @@ async function showArtistHistory(artistName) {
     }
 }
 
-historyForm.addEventListener("submit", async function(event) {
-    event.preventDefault();
-
-    const artistName = historyInput.value.trim();
-
-    if (artistName) {
-        await showArtistHistory(artistName);
-    }
-});
-
 const comparisonForm = document.getElementById("history-comparison-form");
 const comparisonArtist1 = document.getElementById("history-compare-artist-1");
 const comparisonArtist2 = document.getElementById("history-compare-artist-2");
@@ -101,13 +89,9 @@ async function showHistoricalComparison(artist1, artist2) {
     comparisonResults.textContent = "Loading shared connections...";
 
     try {
-        const url = `/api/connections/history/${encodeURIComponent(artist1)}/${encodeURIComponent(artist2)}`;
-        const response = await fetch(url);
-        const data = await response.json();
-
-        if (!response.ok) {
-            throw new Error(data.error || "Unable to compare artists.");
-        }
+        const url =
+            `/api/connections/history/${encodeURIComponent(artist1)}/${encodeURIComponent(artist2)}`;
+        const data = await fetchJSON(url);
 
         comparisonResults.replaceChildren();
 
@@ -148,13 +132,25 @@ async function showHistoricalComparison(artist1, artist2) {
     }
 }
 
-comparisonForm.addEventListener("submit", async function(event) {
-    event.preventDefault();
+export function initializeHistory() {
+    historyForm.addEventListener("submit", async function(event) {
+        event.preventDefault();
 
-    const artist1 = comparisonArtist1.value.trim();
-    const artist2 = comparisonArtist2.value.trim();
+        const artistName = historyInput.value.trim();
 
-    if (artist1 && artist2) {
-        await showHistoricalComparison(artist1, artist2);
-    }
-});
+        if (artistName) {
+            await showArtistHistory(artistName);
+        }
+    });
+
+    comparisonForm.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        const artist1 = comparisonArtist1.value.trim();
+        const artist2 = comparisonArtist2.value.trim();
+
+        if (artist1 && artist2) {
+            await showHistoricalComparison(artist1, artist2);
+        }
+    });
+}

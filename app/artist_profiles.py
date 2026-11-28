@@ -44,7 +44,8 @@ def get_artist_profile(artist_name):
                     a.title,
                     a.release_date,
                     aa.artist_role,
-                    aa.credited_as
+                    aa.credited_as,
+                    a.musicbrainz_id
                 FROM artist_albums aa
                 JOIN albums a
                     ON a.album_id = aa.album_id
@@ -62,6 +63,13 @@ def get_artist_profile(artist_name):
                     ),
                     "artist_role": artist_role,
                     "credited_as": credited_as,
+                    "musicbrainz_id": (
+                        str(musicbrainz_id) if musicbrainz_id else None
+                    ),
+                    "cover_art_url": (
+                        f"https://coverartarchive.org/release-group/{musicbrainz_id}/front-250"
+                        if musicbrainz_id else None
+                    ),
                 }
                 for (
                     album_id,
@@ -69,6 +77,7 @@ def get_artist_profile(artist_name):
                     release_date,
                     artist_role,
                     credited_as,
+                    musicbrainz_id,
                 ) in cur.fetchall()
             ]
 

@@ -1,31 +1,18 @@
+import { fetchJSON } from "./api.js";
+
 // -----------------------------------------------
 // MUSICAL GEOGRAPHY
 // -----------------------------------------------
 
 async function loadGeographyData() {
-    try {
-        const response = await fetch("/api/geography/countries");
-
-        if (!response.ok) {
-            throw new Error("Failed to load geography data.");
-        }
-
-        const countries = await response.json();
-
-        console.log("Musical Geography data:", countries);
-
-        return countries;
-
-    } catch (error) {
-        console.error("Geography error:", error);
-    }
+    return fetchJSON("/api/geography/countries");
 }
 
 // -----------------------------------------------
 // WORLD MAP VISUALIZATION
 // -----------------------------------------------
 
-async function drawGeographyMap() {
+export async function drawGeographyMap(onArtistSelect) {
     const container = d3.select("#geography-map");
 
     // Clear any previous map.
@@ -128,15 +115,9 @@ async function drawGeographyMap() {
         artistList.replaceChildren();
 
         try {
-            const response = await fetch(
+            const artists = await fetchJSON(
                 `/api/geography/countries/${encodeURIComponent(countryCode)}/artists`
             );
-
-            if (!response.ok) {
-                throw new Error("Unable to retrieve artists.");
-            }
-
-            const artists = await response.json();
 
             artistCount.textContent =
                 `${artists.length} artists in the database`;
@@ -151,11 +132,7 @@ async function drawGeographyMap() {
                 artistButton.classList.add("artist-link");
 
                 artistButton.addEventListener("click", function() {
-                    // Set the selected artist in the network search.
-                    document.getElementById("artist-search").value = artist.name;
-
-                    // Switch to Explore Network and load that artist.
-                    document.getElementById("network-mode").click();
+                    onArtistSelect?.(artist.name);
                 });
 
                 listItem.appendChild(artistButton);

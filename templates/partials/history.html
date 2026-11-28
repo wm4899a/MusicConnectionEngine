@@ -1,0 +1,52 @@
+<section id="history-container" class="graph-container" hidden>
+        <h2>Historical Explorer</h2>
+
+        <p>
+            Explore the geographical, historical, and musical
+            relationships documented for artists in our database.
+        </p>
+
+        <form id="history-search-form" class="search-form">
+            <input
+                type="text"
+                id="history-artist-search"
+                placeholder="Enter artist name"
+                value="Harry Belafonte"
+                required
+            >
+
+            <button type="submit">Explore History</button>
+        </form>
+
+        <div id="history-results" hidden></div>
+        <div id="history-comparison">
+            <h3>Compare Historical Connections</h3>
+
+            <p>
+                Discover shared musical, geographical, historical,
+                and professional relationships between two artists.
+            </p>
+
+            <form id="history-comparison-form" class="search-form">
+                <input
+                    type="text"
+                    id="history-compare-artist-1"
+                    placeholder="First artist"
+                    value="Harry Belafonte"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="history-compare-artist-2"
+                    placeholder="Second artist"
+                    value="Odetta"
+                    required
+                >
+
+                <button type="submit">Compare Artists</button>
+            </form>
+
+            <div id="history-comparison-results" hidden></div>
+        </div>
+    </section>

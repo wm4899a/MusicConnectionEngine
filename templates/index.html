@@ -1,244 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% block content %}
 
-    <title>Music Connection Engine</title>
+<div class="app-shell">
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='styles.css') }}">
+    {% include "partials/navigation.html" %}
 
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <main class="workspace">
 
-</head>
+        <header class="page-header">
+            <h1>Explore Music</h1>
 
-<body>
-
-<main>
-
-    <h1>Music Connection Engine</h1>
-
-    <p class="subtitle">
-        Explore documented musical relationships
-        and discover connections between artists.
-    </p>
-
-    <section class="controls">
-
-        <div class="mode-buttons">
-            <button id="network-mode" class="active" type="button">
-                Explore Network
-            </button>
-
-            <button id="path-mode" type="button">
-                Find Connection
-            </button>
-
-            <button id="geography-mode" type="button">
-                Musical Geography
-            </button>
-
-            <button id="history-mode" type="button">
-                Explore History
-            </button>
-
-        </div>
-
-        <form id="artist-search-form" class="search-form">
-            <input
-                type="text"
-                id="artist-search"
-                placeholder="Enter artist name"
-                value="Brian Eno"
-                required
-            >
-
-            <button type="submit">Search Artist</button>
-        </form>
-
-        <form id="path-search-form" class="search-form" hidden>
-            <input
-                type="text"
-                id="start-artist"
-                placeholder="Starting artist"
-                value="Goldie & the Gingerbreads"
-                required
-            >
-
-            <input
-                type="text"
-                id="target-artist"
-                placeholder="Destination artist"
-                value="Ten Wheel Drive"
-                required
-            >
-
-            <button type="submit">Find Connection</button>
-        </form>
-
-        <p id="status" role="status" aria-live="polite">
-            Ready to explore.
-        </p>
-
-    </section>
-
-    <section class="graph-container">
-        <h2 id="graph-title">Artist Network</h2>
-
-        <div id="graph"></div>
-    </section>
-
-    <section id="geography-container" class="graph-container" hidden>
-        <h2>Musical Geography</h2>
-
-        <p>
-            Explore the geographic distribution of artists
-            in the Music Connection Engine database.
-        </p>
-
-        <div id="geography-map"></div>
-
-        <div id="country-details" hidden>
-            <h3 id="selected-country-name">Selected Country</h3>
-
-            <p id="country-artist-count"></p>
-
-            <ul id="country-artist-list"></ul>
-        </div>
-    </section>
-
-    <section id="history-container" class="graph-container" hidden>
-            <h2>Historical Explorer</h2>
-
-            <p>
-                Explore the geographical, historical, and musical
-                relationships documented for artists in our database.
+            <p class="subtitle">
+                Discover connections between artists, albums,
+                geography, and musical history.
             </p>
+        </header>
 
-            <form id="history-search-form" class="search-form">
-                <input
-                    type="text"
-                    id="history-artist-search"
-                    placeholder="Enter artist name"
-                    value="Harry Belafonte"
-                    required
-                >
+        <div class="content-stack">
 
-                <button type="submit">Explore History</button>
-            </form>
+            {% include "partials/search_controls.html" %}
 
-            <div id="history-results" hidden></div>
-            <div id="history-comparison">
-                <h3>Compare Historical Connections</h3>
+            <div id="network-workspace" class="explorer-layout">
 
-                <p>
-                    Discover shared musical, geographical, historical,
-                    and professional relationships between two artists.
-                </p>
+                {% include "partials/artist_explorer.html" %}
 
-                <form id="history-comparison-form" class="search-form">
-                    <input
-                        type="text"
-                        id="history-compare-artist-1"
-                        placeholder="First artist"
-                        value="Harry Belafonte"
-                        required
-                    >
+                <div class="explorer-sidebar">
 
-                    <input
-                        type="text"
-                        id="history-compare-artist-2"
-                        placeholder="Second artist"
-                        value="Odetta"
-                        required
-                    >
+                    {% include "partials/relationship_details.html" %}
 
-                    <button type="submit">Compare Artists</button>
-                </form>
+                </div>
 
-                <div id="history-comparison-results" hidden></div>
-            </div>
-        </section>
-
-    <section class="info-panel">
-        <h3>Relationship Details</h3>
-
-        <p id="relationship-text">
-            Select an artist or hover over a connection
-            to explore its relationships.
-        </p>
-    </section>
-
-    <section id="artist-profile" class="info-panel" hidden>
-        <h2 id="profile-name">Artist Profile</h2>
-
-        <div id="profile-details"></div>
-
-        <h3>Albums in Our Database</h3>
-        <ul id="profile-albums"></ul>
-    </section>
-
-    <section id="album-details" class="info-panel" hidden>
-        <h2 id="album-title">Album Details</h2>
-
-        <div id="album-artwork" class="album-artwork">
-            <img
-                id="album-cover"
-                alt="Album cover artwork"
-                hidden
-            >
-
-            <div id="album-cover-placeholder"
-                 class="album-cover-placeholder">
-                Artwork unavailable
             </div>
 
-            <a id="album-artwork-source"
-               target="_blank"
-               rel="noopener noreferrer"
-               hidden>
-                Cover Art Archive
-            </a>
+            {% include "partials/artist_profile.html" %}
+
+            {% include "partials/album_details.html" %}
+
+            {% include "partials/geography.html" %}
+
+            {% include "partials/history.html" %}
+
         </div>
 
-        <div id="album-metadata"></div>
+        <footer class="note">
+            Artist networks represent documented relationships.
+            Album recommendations are based on genre metadata.
+        </footer>
 
-        <h3>Artists</h3>
-        <ul id="album-artists"></ul>
+    </main>
 
-        <h3>Genres</h3>
-        <ul id="album-genres"></ul>
-        <div id="album-recommendations">
-            <h3>Discover Similar Albums</h3>
+</div>
 
-            <p class="recommendation-description">
-                Explore albums connected through shared genres,
-                genre ancestry, and musical influences.
-                Similarity scores reflect genre metadata,
-                not direct audio analysis.
-            </p>
+{% endblock %}
 
-            <p id="recommendation-status"
-               role="status"
-               aria-live="polite"></p>
-
-            <div id="recommendation-results"></div>
-        </div>
-    </section>
-
-    <p class="note">
-        Data source: MusicBrainz records stored in PostgreSQL.
-        Connections represent documented relationships,
-        not calculated sonic similarity.
-    </p>
-
-</main>
-
-<script src="{{ url_for('static', filename='graph.js') }}"></script>
-<script src="{{ url_for('static', filename='geography.js') }}"></script>
-<script src="{{ url_for('static', filename='history.js') }}"></script>
-
-</body>
-</html>
+{% block scripts %}
+<script type="module"
+        src="{{ url_for('static', filename='js/main.js') }}">
+</script>
+{% endblock %}

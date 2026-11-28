@@ -1,0 +1,276 @@
+/**
+ * Reusable interface components.
+ */
+
+/* Buttons */
+
+button {
+    padding: var(--space-2) var(--space-4);
+
+    background: var(--color-primary);
+    color: #ffffff;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+
+    transition:
+        background var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+button:hover:not(:disabled) {
+    background: var(--color-primary-hover);
+}
+
+/* Sidebar branding */
+
+.brand-title {
+    color: var(--color-sidebar-text);
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.brand-description {
+    margin-top: var(--space-2);
+
+    color: var(--color-sidebar-muted);
+    font-size: var(--font-size-xs);
+}
+
+/* Navigation buttons */
+
+.sidebar-navigation button {
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+
+    background: transparent;
+    color: var(--color-sidebar-muted);
+
+    border-radius: var(--radius-md);
+    text-align: left;
+}
+
+.sidebar-navigation button:hover {
+    background: rgba(255, 255, 255, 0.07);
+    color: var(--color-sidebar-text);
+}
+
+.sidebar-navigation button.active {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+.sidebar-navigation button:focus-visible {
+    outline-color: var(--color-sidebar-text);
+}
+
+/* Search forms */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.search-form input {
+    flex: 1 1 200px;
+    min-width: 0;
+
+    padding: var(--space-3) var(--space-4);
+
+    background: var(--color-surface);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    font-size: var(--font-size-sm);
+}
+
+.search-form input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.search-form input:focus {
+    border-color: var(--color-primary);
+}
+
+.search-form button {
+    padding: var(--space-3) var(--space-5);
+    white-space: nowrap;
+}
+
+/* Panels */
+
+.panel,
+.info-panel,
+.graph-container {
+    min-width: 0;
+    padding: var(--space-5);
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.panel h2,
+.info-panel h2,
+.graph-container h2 {
+    margin-bottom: var(--space-4);
+}
+
+.panel h3,
+.info-panel h3 {
+    margin-bottom: var(--space-3);
+}
+
+/* Status messages */
+
+#status,
+#recommendation-status {
+    margin: var(--space-3) 0 0;
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+/* Text-based navigation links */
+
+.artist-link,
+.album-link {
+    padding: 0;
+
+    background: transparent;
+    color: var(--color-primary);
+
+    border: 0;
+    border-radius: var(--radius-sm);
+
+    font-size: inherit;
+    font-weight: 500;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.artist-link:hover:not(:disabled),
+.album-link:hover:not(:disabled) {
+    background: transparent;
+    color: var(--color-primary-hover);
+    text-decoration: underline;
+}
+
+/* Reusable artwork */
+
+.artwork {
+    position: relative;
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    aspect-ratio: 1;
+
+    background: var(--color-surface-muted);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+}
+
+.artwork img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    opacity: 0;
+
+    transition: opacity var(--transition-fast);
+}
+
+.artwork.artwork-loaded img {
+    opacity: 1;
+}
+
+.artwork-placeholder {
+    padding: var(--space-3);
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+    text-align: center;
+}
+
+/* Collection cards */
+
+.album-card {
+    min-width: 0;
+
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+
+    transition: border-color var(--transition-fast);
+}
+
+.album-card:hover {
+    border-color: var(--color-primary);
+}
+
+.album-card-content {
+    padding: var(--space-3);
+}
+
+.album-card-title {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.album-card-metadata {
+    margin: var(--space-1) 0 0;
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+/* Supporting information */
+
+.note {
+    margin: var(--space-5) 0 0;
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+.sidebar-footer {
+    color: var(--color-sidebar-muted);
+    font-size: var(--font-size-xs);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+    .sidebar-navigation button {
+        width: auto;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+
+    .panel,
+    .info-panel,
+    .graph-container {
+        padding: var(--space-4);
+    }
+}
