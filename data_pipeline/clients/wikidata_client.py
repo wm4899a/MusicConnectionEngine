@@ -1,5 +1,6 @@
 import requests
 import time
+import re
 
 BASE_URL = "https://www.wikidata.org/w/api.php"
 
@@ -45,6 +46,106 @@ def get_entity_details(entity_id):
     response.raise_for_status()
     return response.json()
 
+def get_entities_batch(entity_ids, max_retries=4):
+    """Retrieve full Wikidata metadata for up to 50 entities."""
+
+    entity_ids = list(dict.fromkeys(entity_ids))
+
+    if not entity_ids:
+        return {"entities": {}}
+
+    if len(entity_ids) > 50:
+        raise ValueError("Maximum batch size is 50 entities.")
+
+    if max_retries < 0:
+        raise ValueError("Retry count cannot be negative.")
+
+    if any(
+        not isinstance(qid, str)
+        or not re.fullmatch(r"Q[1-9][0-9]*", qid)
+        for qid in entity_ids
+    ):
+        raise ValueError("Invalid Wikidata entity identifier.")
+
+    params = {
+        "action": "wbgetentities",
+        "ids": "|".join(entity_ids),
+        "props": "labels|descriptions|claims",
+        "format": "json",
+        "maxlag": 5,
+    }
+
+    retryable_statuses = {
+        429, 500, 502, 503, 504
+    }
+
+    for attempt in range(max_retries + 1):
+
+        delay = min(2 ** attempt, 60)
+
+        try:
+            response = requests.get(
+                BASE_URL,
+                headers=HEADERS,
+                params=params,
+                timeout=60,
+            )
+
+        except (
+            requests.exceptions.Timeout,
+            requests.exceptions.ConnectionError,
+        ):
+            if attempt == max_retries:
+                raise
+
+            time.sleep(delay)
+            continue
+
+        if response.status_code in retryable_statuses:
+
+            if attempt == max_retries:
+                response.raise_for_status()
+
+            retry_after = response.headers.get(
+                "Retry-After", ""
+            )
+
+            if retry_after.isdigit():
+                delay = max(delay, int(retry_after))
+
+            time.sleep(delay)
+            continue
+
+        response.raise_for_status()
+
+        data = response.json()
+
+        error = data.get("error")
+
+        if error:
+
+            if (
+                error.get("code") in {
+                    "maxlag",
+                    "ratelimited",
+                }
+                and attempt < max_retries
+            ):
+                time.sleep(delay)
+                continue
+
+            raise RuntimeError(
+                f"Wikidata API error: {error}"
+            )
+
+        if not isinstance(data.get("entities"), dict):
+            raise ValueError(
+                "Invalid Wikidata entity response."
+            )
+
+        return data
+
+    raise RuntimeError("Wikidata batch retrieval failed.")
 
 def get_entity_labels(entity_ids):
     params = {

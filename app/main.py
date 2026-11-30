@@ -16,6 +16,10 @@ from app.historical_connections import (
     get_historical_connections,
 )
 from app.genres.routes import genre_bp
+from app.historical_recommendations import (
+    load_historical_model,
+    recommend_historical_artists,
+)
 
 
 app = Flask(
@@ -25,7 +29,6 @@ app = Flask(
 )
 
 app.register_blueprint(genre_bp)
-
 def artist_exists(artist_name):
     """Check whether an artist exists in PostgreSQL."""
 
@@ -82,6 +85,47 @@ def artist_history(artist_name):
         }), 404
 
     return jsonify(history)
+
+@app.get("/api/artists/<int:artist_id>/historical-recommendations")
+def historical_recommendations(artist_id):
+    """Return explainable historical artist recommendations."""
+
+    try:
+        k = int(request.args.get("k", "10"))
+        min_score = float(
+            request.args.get("min_score", "0.0")
+        )
+
+    except (TypeError, ValueError):
+        return jsonify({
+            "error": "Invalid recommendation parameters."
+        }), 400
+
+    if not 1 <= k <= 20:
+        return jsonify({
+            "error": "k must be between 1 and 20."
+        }), 400
+
+    if not 0 <= min_score <= 1:
+        return jsonify({
+            "error": "min_score must be between 0 and 1."
+        }), 400
+
+    model = load_historical_model()
+
+    result = recommend_historical_artists(
+        model,
+        artist_id,
+        top_n=k,
+        min_score=min_score,
+    )
+
+    if result is None:
+        return jsonify({
+            "error": f"Artist {artist_id} was not found."
+        }), 404
+
+    return jsonify(result)
 
 @app.get("/api/connections/history/<artist_name_1>/<artist_name_2>")
 def historical_connections(artist_name_1, artist_name_2):

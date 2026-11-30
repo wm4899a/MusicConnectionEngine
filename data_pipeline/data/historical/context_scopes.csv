@@ -1,0 +1,6 @@
+context_wikidata_id,context_type,geographical_wikidata_id,scope_type,start_year,end_year,review_status,rationale,source_name,source_url
+Q829895,cultural_movement,Q189074,cultural_center,1920,1939,approved,Harlem was a central locality of the cultural renaissance during the 1920s and 1930s. Boundaries approximate.,Library of Congress,https://www.loc.gov/classroom-materials/harlem-renaissance/
+Q16957374,cultural_movement,Q1297,cultural_center,1930,1959,approved,Chicago experienced an African American cultural renaissance from the 1930s into the 1950s. Boundaries approximate.,University of Illinois Press,https://academic.oup.com/illinois-scholarship-online/book/30579
+Q17080530,historical_event,Q766,affected_region,1962,1962,approved,Jamaica achieved national independence in 1962.,Jamaica Information Service,https://jis.gov.jm/information/independence/
+Q153081,historical_event,Q217426,event_location,1976,1976,approved,Soweto was the initial locality of the June 1976 uprising.,South African History Online,https://sahistory.org.za/article/june-16-soweto-youth-uprising
+Q371394,historical_event,Q902,affected_region,1971,1971,approved,The liberation war resulted in the independence of Bangladesh in 1971.,Banglapedia,https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The
