@@ -12,7 +12,7 @@ async function loadGeographyData() {
 // WORLD MAP VISUALIZATION
 // -----------------------------------------------
 
-export async function drawGeographyMap(onArtistSelect) {
+export async function drawGeographyMap(onArtistSelect, onCountrySelect) {
     const container = d3.select("#geography-map");
 
     // Clear any previous map.
@@ -87,7 +87,8 @@ export async function drawGeographyMap(onArtistSelect) {
                 return;
             }
 
-            showCountryArtists(code, name);
+            if (onCountrySelect) onCountrySelect(code, name);
+            else showCountryArtists(code, name);
         })
         .append("title")
         .text(country => {
@@ -102,7 +103,9 @@ export async function drawGeographyMap(onArtistSelect) {
     // COUNTRY ARTIST DETAILS
     // -----------------------------------------------
 
+    let countryRequest = 0;
     async function showCountryArtists(countryCode, countryName) {
+        const requestId = ++countryRequest;
         const detailsPanel = document.getElementById("country-details");
         const countryTitle = document.getElementById("selected-country-name");
         const artistCount = document.getElementById("country-artist-count");
@@ -119,11 +122,16 @@ export async function drawGeographyMap(onArtistSelect) {
                 `/api/geography/countries/${encodeURIComponent(countryCode)}/artists`
             );
 
-            artistCount.textContent =
-                `${artists.length} artists in the database`;
+            if (requestId !== countryRequest) return;
+            artistCount.textContent = `${artists.length} artists in the database. `;
+            const browse = document.createElement("a");
+            browse.href = `/explore/artists?country=${encodeURIComponent(countryCode)}`;
+            browse.textContent = "Browse all artists (paginated)";
+            artistCount.append(browse);
+            if (artists.length > 20) artistCount.append(" · Previewing the first 20");
 
             // Create a list entry for each artist.
-            artists.forEach(artist => {
+            artists.slice(0, 20).forEach(artist => {
                 const listItem = document.createElement("li");
 
                 const artistButton = document.createElement("button");
@@ -132,7 +140,7 @@ export async function drawGeographyMap(onArtistSelect) {
                 artistButton.classList.add("artist-link");
 
                 artistButton.addEventListener("click", function() {
-                    onArtistSelect?.(artist.name);
+                    onArtistSelect?.(artist.name, artist.artist_id);
                 });
 
                 listItem.appendChild(artistButton);
@@ -140,6 +148,7 @@ export async function drawGeographyMap(onArtistSelect) {
             });
 
         } catch (error) {
+            if (requestId !== countryRequest) return;
             console.error("Country artist lookup failed:", error);
             artistCount.textContent = "Unable to load artists.";
         }

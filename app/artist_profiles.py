@@ -1,12 +1,15 @@
 from database.connection import get_connection
 
 
-def get_artist_profile(artist_name):
+def get_artist_profile(artist_name, *, artist_id=None):
     """Retrieve an artist's metadata and linked albums."""
+
+    predicate = "artist_id = %s" if artist_id is not None else "LOWER(name) = LOWER(%s)"
+    identity = artist_id if artist_id is not None else artist_name
 
     with get_connection() as conn:
         with conn.cursor() as cur:
-            cur.execute("""
+            cur.execute(f"""
                 SELECT
                     artist_id,
                     name,
@@ -17,10 +20,10 @@ def get_artist_profile(artist_name):
                     end_date,
                     description
                 FROM artists
-                WHERE LOWER(name) = LOWER(%s)
+                WHERE {predicate}
                 ORDER BY artist_id
                 LIMIT 1
-            """, (artist_name,))
+            """, (identity,))
 
             artist = cur.fetchone()
 
@@ -50,7 +53,7 @@ def get_artist_profile(artist_name):
                 JOIN albums a
                     ON a.album_id = aa.album_id
                 WHERE aa.artist_id = %s
-                ORDER BY a.release_date NULLS LAST, a.title
+                ORDER BY a.release_date NULLS LAST, a.title, a.album_id
             """, (artist_id,))
 
             albums = [

@@ -16,6 +16,8 @@ from app.historical_connections import (
     get_historical_connections,
 )
 from app.genres.routes import genre_bp
+from app.explore import explore_bp
+from app.discovery import bp as discovery_bp
 from app.historical_recommendations import (
     load_historical_model,
     recommend_historical_artists,
@@ -29,6 +31,8 @@ app = Flask(
 )
 
 app.register_blueprint(genre_bp)
+app.register_blueprint(explore_bp)
+app.register_blueprint(discovery_bp)
 def artist_exists(artist_name):
     """Check whether an artist exists in PostgreSQL."""
 
@@ -46,7 +50,7 @@ def artist_exists(artist_name):
             return cur.fetchone()[0]
 
 
-@app.route("/")
+@app.route("/connections")
 def index():
     return render_template("index.html")
 

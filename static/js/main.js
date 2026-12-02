@@ -5,7 +5,7 @@
 
 import { setMode, getCurrentMode } from "./navigation.js";
 import { showArtistProfile } from "./artists.js";
-import { showAlbumDetails, closeAlbumDetails } from "./albums.js";
+import { closeAlbumDetails } from "./albums.js";
 import { drawGeographyMap } from "./geography.js";
 import { initializeHistory } from "./history.js";
 
@@ -27,7 +27,7 @@ const artistInput = document.getElementById("artist-search");
 
 function selectArtist(artistName) {
     return showArtistProfile(artistName, {
-        onAlbumSelect: showAlbumDetails,
+        onAlbumSelect: albumId => window.location.assign(`/explore/albums/${encodeURIComponent(albumId)}`),
         onProfileOpen: closeAlbumDetails
     });
 }
@@ -76,7 +76,11 @@ function navigateTo(mode) {
         case "geography":
             statusText.text("Viewing Musical Geography.");
 
-            drawGeographyMap(artistName => {
+            drawGeographyMap((artistName, artistId) => {
+                if (artistId != null) {
+                    window.location.assign(`/explore/artists/${encodeURIComponent(artistId)}`);
+                    return;
+                }
                 artistInput.value = artistName;
                 navigateTo("network");
             }).catch(error => {
@@ -148,7 +152,14 @@ function initializeApplication() {
         });
 
     initializeHistory();
-    navigateTo("network");
+    const query = new URLSearchParams(window.location.search);
+    const name = query.get("artist");
+    if (name) {
+        artistInput.value = name;
+        document.getElementById("history-artist-search").value = name;
+    }
+    const requested = window.location.hash.slice(1);
+    navigateTo(modes.includes(requested) ? requested : "network");
 }
 
 initializeApplication();

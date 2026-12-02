@@ -1,0 +1,12 @@
+<aside class="sidebar">
+  <div class="sidebar-brand"><a class="brand-title catalog-brand" href="{{ url_for('explore.home') }}">Music Connection Engine</a></div>
+  <nav class="sidebar-navigation catalog-nav" aria-label="Music exploration">
+    {% for key, endpoint, label in [('home','explore.home','Home'),('search','explore.search','Search'),('artists','explore.artists','Artists'),('albums','explore.albums','Albums'),('genres','explore.genres','Genres'),('geography','explore.geography','Geography')] %}
+      <a href="{{ url_for(endpoint) }}" {% if page_type == key or (page_type, key) in [('artist','artists'),('album','albums'),('genre','genres'),('area','geography')] %}aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+    <a href="/explore/networks" {% if page_type == 'network' %}aria-current="page"{% endif %}>Artist networks</a>
+    <a href="/explore/connections" {% if page_type == 'compare' %}aria-current="page"{% endif %}>Find connection</a>
+    <a href="{{ url_for('index') }}#history">History</a>
+  </nav>
+  <p class="sidebar-footer">Explore music through sound, culture, and documented relationships.</p>
+</aside>

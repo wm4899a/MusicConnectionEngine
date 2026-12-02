@@ -32,6 +32,10 @@ export async function showArtistProfile(
 
         profileName.textContent = profile.name;
         profileDetails.replaceChildren();
+        const detailLink = document.createElement("a");
+        detailLink.href = `/explore/artists/${encodeURIComponent(profile.artist_id)}`;
+        detailLink.textContent = "Open full artist page →";
+        profileDetails.appendChild(detailLink);
 
         const details = [
             ["Type", profile.artist_type],

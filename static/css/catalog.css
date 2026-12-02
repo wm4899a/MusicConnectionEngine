@@ -1,0 +1,42 @@
+.catalog-brand { text-decoration: none; color: var(--color-sidebar-text); }
+.catalog-nav a { padding: .75rem 1rem; color: var(--color-sidebar-muted); text-decoration: none; border-radius: var(--radius-md); }
+.catalog-nav a:hover, .catalog-nav a[aria-current] { background: var(--color-primary); color: white; }
+.catalog-hero { padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-primary-light); }
+.catalog-hero h1 { font-size: clamp(1.8rem, 4vw, 3rem); margin-bottom: .8rem; overflow-wrap: anywhere; }
+.catalog-hero p { max-width: 65ch; }
+.catalog-eyebrow { text-transform: uppercase; letter-spacing: .13em; font-size: .75rem; font-weight: 700; color: var(--color-text-muted); margin-bottom: .5rem; }
+.catalog-stats, .catalog-tiles { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); gap: 1rem; }
+.catalog-stats > div { padding: 1rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
+.catalog-stats strong { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.catalog-stats span { color: var(--color-text-muted); font-size: .85rem; }
+.catalog-tile { color: var(--color-text); text-decoration: none; }
+.catalog-tile:hover, .catalog-row:hover, .catalog-album:hover { border-color: var(--color-primary); background: var(--color-primary-light); }
+.catalog-tile p { margin: 0; color: var(--color-text-muted); }
+.catalog-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .75rem; }
+.catalog-row { display: flex; flex-direction: column; gap: .35rem; padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); text-decoration: none; overflow-wrap: anywhere; }
+.catalog-row span, .catalog-row small { color: var(--color-text-muted); font-size: .85rem; }
+.catalog-pagination, .catalog-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: .75rem 0; }
+.catalog-pagination span { font-size: .85rem; color: var(--color-text-muted); }
+.catalog-album { color: var(--color-text); text-decoration: none; }
+.catalog-cover { aspect-ratio: 1; background: var(--color-surface-muted); display: grid; place-items: center; position: relative; overflow: hidden; border-radius: var(--radius-sm); }
+.catalog-cover span { font-size: .75rem; color: var(--color-text-muted); }
+.catalog-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.catalog-cover img[hidden] { display: none; }
+.catalog-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.catalog-chips > * { background: var(--color-primary-light); padding: .3rem .7rem; border-radius: var(--radius-md); font-size: .85rem; }
+.catalog-crumb { color: var(--color-text-muted); margin: 0; }
+.catalog-table-wrap { overflow-x: auto; }
+.catalog-table { width: 100%; border-collapse: collapse; text-align: left; }
+.catalog-table th, .catalog-table td { padding: .6rem; border-bottom: 1px solid var(--color-border); }
+.catalog-shell select { padding: .5rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
+#genre-graph svg { width: 100%; height: auto; background: var(--color-surface-muted); border-radius: var(--radius-md); }
+#genre-graph a:focus-visible circle { stroke: var(--color-text); stroke-width: 3px; }
+.catalog-shell .note { margin-top: .75rem; }
+.alphabet { display:flex; flex-wrap:wrap; gap:.35rem; }
+.alphabet a { display:inline-flex; align-items:center; justify-content:center; min-width:2rem; padding:.3rem .5rem; border:1px solid var(--color-border); border-radius:var(--radius-sm); text-decoration:none; background:var(--color-surface); }
+.alphabet a[aria-current], .alphabet a:hover { background:var(--color-primary); color:white; }
+#artist-discovery-graph svg { display:block; width:100%; max-height:520px; background:var(--color-surface-muted); border-radius:var(--radius-md); margin:.75rem 0; }
+
+.catalog-prose { white-space: pre-line; overflow-wrap: anywhere; max-width: 85ch; line-height: 1.7; }
+.catalog-shell details { margin: .8rem 0; }
+.catalog-shell details summary { cursor: pointer; }
