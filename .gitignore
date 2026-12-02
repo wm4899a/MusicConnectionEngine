@@ -49,3 +49,8 @@ data_pipeline/archive/
 /data_pipeline/data/audio/evaluation/*
 !/data_pipeline/data/audio/evaluation/.gitignore
 !/data_pipeline/data/audio/evaluation/manifest.csv
+# Generated enrichment artifacts
+/logs/
+/data_pipeline/data/albums/bulk_metadata_import_report.csv
+/data_pipeline/data/albums/bulk_credits_report.csv
+/data_pipeline/data/albums/metadata_pilot_raw/
