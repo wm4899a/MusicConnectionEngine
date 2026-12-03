@@ -127,6 +127,75 @@ def calculate_audio_similarity(matrix, index, scales):
     return similarities.mean(axis=1)
 
 
+def calculate_audio_evidence(matrix, index, scales):
+    """Calculate symmetric sonic similarity and evidence coverage."""
+
+    matrix = np.asarray(matrix, dtype=float)
+    scales = np.asarray(scales, dtype=float)
+
+    if matrix.ndim != 2 or matrix.shape[1] == 0:
+        raise ValueError("Expected a nonempty feature dimension")
+
+    if scales.shape != (matrix.shape[1],):
+        raise ValueError("Feature scales must match matrix columns")
+
+    if not np.isfinite(scales).all() or (scales <= 0).any():
+        raise ValueError("Feature scales must be finite and positive")
+
+    query = matrix[index]
+
+    shared = (
+        np.isfinite(matrix)
+        & np.isfinite(query)
+    )
+
+    differences = np.zeros_like(matrix)
+
+    np.subtract(
+        matrix,
+        query,
+        out=differences,
+        where=shared,
+    )
+
+    distances = np.abs(differences) / scales
+
+    feature_similarity = np.where(
+        shared,
+        np.exp(-distances),
+        np.nan,
+    )
+
+    shared_count = shared.sum(axis=1)
+
+    totals = np.nansum(
+        feature_similarity,
+        axis=1,
+    )
+
+    similarity = np.divide(
+        totals,
+        shared_count,
+        out=np.full(len(matrix), np.nan),
+        where=shared_count > 0,
+    )
+
+    coverage = shared_count / matrix.shape[1]
+
+    adjusted_score = (
+        np.nan_to_num(similarity, nan=0.0)
+        * coverage
+    )
+
+    return {
+        "similarity": similarity,
+        "coverage": coverage,
+        "adjusted_score": adjusted_score,
+        "shared_count": shared_count,
+        "feature_similarity": feature_similarity,
+    }
+
+
 class SonicAlbumEngine:
 
     def __init__(self, baseline, profiles):
@@ -168,11 +237,13 @@ class SonicAlbumEngine:
             @ base.instrument_matrix[index].T
         ).toarray().ravel()
 
-        audio_scores = calculate_audio_similarity(
+        audio_evidence = calculate_audio_evidence(
             self.audio_matrix,
             index,
             self.scales,
         )
+
+        audio_scores = audio_evidence["adjusted_score"]
 
         available = {
             "genre": bool(base.genres.get(album_id)),
@@ -232,6 +303,45 @@ class SonicAlbumEngine:
                 )
             )
 
+            observed = audio_evidence["similarity"][
+                candidate_index
+            ]
+
+            audio_contributions = []
+
+            for column in np.flatnonzero(shared_audio):
+                left_value = float(
+                    self.audio_matrix[index, column]
+                )
+                right_value = float(
+                    self.audio_matrix[candidate_index, column]
+                )
+
+                scale = float(self.scales[column])
+
+                feature_score = float(
+                    audio_evidence["feature_similarity"][
+                        candidate_index, column
+                    ]
+                )
+
+                audio_contributions.append({
+                    "feature": FEATURES[column],
+                    "reference_value": left_value,
+                    "candidate_value": right_value,
+                    "normalization_scale": scale,
+                    "normalized_distance": (
+                        abs(left_value - right_value) / scale
+                    ),
+                    "similarity": feature_score,
+                    "similarity_contribution": (
+                        feature_score / int(shared_audio.sum())
+                    ),
+                    "adjusted_contribution": (
+                        feature_score / len(FEATURES)
+                    ),
+                })
+
             results.append({
                 "album_id": candidate,
                 "title": base.albums[candidate],
@@ -247,6 +357,19 @@ class SonicAlbumEngine:
                 "audio_similarity": float(
                     audio_scores[candidate_index]
                 ),
+                "audio_observed_similarity": (
+                    float(observed)
+                    if np.isfinite(observed)
+                    else None
+                ),
+                "audio_feature_coverage": float(
+                    audio_evidence["coverage"][candidate_index]
+                ),
+                "audio_adjusted_score": float(
+                    audio_scores[candidate_index]
+                ),
+                "audio_feature_contributions": audio_contributions,
+                **base.explain_genres(album_id, candidate),
                 "shared_genres": sorted(
                     base.genres.get(album_id, set())
                     & base.genres.get(candidate, set())
