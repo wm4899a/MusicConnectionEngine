@@ -32,3 +32,43 @@ def test_optional_enrichment_missing():
     from app.explore import album_story,album_lineage
     with patch('app.explore.query_rows',return_value=[{'present':None}]):
         assert album_story(7) is None and album_lineage(7)==[]
+
+@pytest.mark.parametrize(
+    "raw_date, year, precision",
+    [
+        ("1918", 1918, "year"),
+        ("1925", 1925, "year"),
+        ("1938-11", 1938, "month"),
+    ],
+)
+def test_atlas_partial_date_display(raw_date, year, precision):
+    rows = [{
+        "album_id": 7,
+        "title": "Early record",
+        "release_date": None,
+        "release_date_raw": raw_date,
+        "release_date_precision": precision,
+        "release_year": year,
+        "musicbrainz_id": None,
+    }]
+
+    with patch(
+        "app.explore.catalog_page",
+        return_value=(rows, 1),
+    ), patch(
+        "app.explore.query_rows",
+        side_effect=[
+            [{"year": year, "total": 1}],
+            [{"album_id": 7, "artist_names": "Example artist"}],
+        ],
+    ):
+        response = app.test_client().get(
+            f"/explore/atlas?start={year}&end={year}"
+        )
+
+    assert response.status_code == 200
+    assert b"Early record" in response.data
+    assert str(year).encode() in response.data
+    assert b"Date unknown" not in response.data
+    assert b"1 dated catalog entries" in response.data
+    assert b"1910s" in response.data

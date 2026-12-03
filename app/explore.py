@@ -129,13 +129,63 @@ def atlas():
     if not 1000 <= start <= end <= 2100 or end-start > 100:
         abort(400, 'Choose a year range of at most 101 years between 1000 and 2100.')
     page = page_number()
-    rows, total = catalog_page('''SELECT album_id,title,release_date,musicbrainz_id FROM albums
-        WHERE EXTRACT(YEAR FROM release_date) BETWEEN %s AND %s''', (start,end),
-        'release_date, album_id', page, 20)
-    years = query_rows('''SELECT EXTRACT(YEAR FROM release_date)::integer AS year, COUNT(*) AS total
-        FROM albums WHERE EXTRACT(YEAR FROM release_date) BETWEEN %s AND %s GROUP BY 1 ORDER BY 1''', (start,end))
-    return render_template('shop_tools.html', page_type='atlas', rows=decorate_albums(rows),
-        start=start,end=end,total=total,page=page,years=years)
+
+    release_year = """
+        CASE
+            WHEN release_date IS NOT NULL
+                THEN EXTRACT(YEAR FROM release_date)::integer
+            WHEN release_date_raw ~
+                '^[0-9]{4}(-[0-9]{2}){0,2}$'
+                THEN LEFT(release_date_raw, 4)::integer
+            ELSE NULL
+        END
+    """
+
+    dated_albums = f"""
+        SELECT
+            album_id,
+            title,
+            release_date,
+            release_date_raw,
+            release_date_precision,
+            musicbrainz_id,
+            {release_year} AS release_year
+        FROM albums
+    """
+
+    rows, total = catalog_page(
+        f"""
+        SELECT *
+        FROM ({dated_albums}) AS dated
+        WHERE release_year BETWEEN %s AND %s
+        """,
+        (start, end),
+        'release_year, release_date_raw NULLS LAST, album_id',
+        page,
+        20,
+    )
+
+    years = query_rows(
+        f"""
+        SELECT release_year AS year, COUNT(*) AS total
+        FROM ({dated_albums}) AS dated
+        WHERE release_year BETWEEN %s AND %s
+        GROUP BY release_year
+        ORDER BY release_year
+        """,
+        (start, end),
+    )
+
+    return render_template(
+        'shop_tools.html',
+        page_type='atlas',
+        rows=decorate_albums(rows),
+        start=start,
+        end=end,
+        total=total,
+        page=page,
+        years=years,
+    )
 
 
 @explore_bp.get('/explore/crates')
