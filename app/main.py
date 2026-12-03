@@ -33,6 +33,10 @@ app = Flask(
 app.register_blueprint(genre_bp)
 app.register_blueprint(explore_bp)
 app.register_blueprint(discovery_bp)
+
+from app.unified_connections import unified_connections_bp
+
+app.register_blueprint(unified_connections_bp)
 def artist_exists(artist_name):
     """Check whether an artist exists in PostgreSQL."""
 
