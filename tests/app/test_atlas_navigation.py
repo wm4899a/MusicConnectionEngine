@@ -116,3 +116,23 @@ def test_consistent_website_branding(route):
     assert b"Music<br>Connection<br>Engine" in response.data
     assert b"A record of the world." in response.data
     assert b">MCE<" not in response.data
+
+
+def test_legacy_sidebar_preserves_controls():
+    with app.test_client() as client:
+        response = client.get("/connections")
+
+    assert response.status_code == 200
+
+    html = response.get_data(as_text=True)
+
+    assert 'class="sidebar shop-sidebar"' in html
+    assert 'class="shop-mark"' in html
+
+    for control in [
+        "network-mode",
+        "path-mode",
+        "geography-mode",
+        "history-mode",
+    ]:
+        assert f'id="{control}"' in html
