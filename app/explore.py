@@ -203,6 +203,101 @@ def lab():
     )
 
 
+@explore_bp.get('/explore/history')
+def history():
+    artist = request.args.get('artist', '').strip()
+
+    if len(artist) > 255:
+        abort(400, 'Artist name too long.')
+
+    return render_template(
+        'shop_tools.html',
+        page_type='history',
+        history_artist=artist,
+    )
+
+
+@explore_bp.get('/explore/history/contexts')
+def history_contexts():
+    from app.historical_recommendations import (
+        load_historical_model,
+        browse_historical_contexts,
+    )
+
+    raw_id = request.args.get('context_id')
+    context_id = None
+
+    if raw_id is not None:
+        try:
+            context_id = int(raw_id)
+        except ValueError:
+            abort(400, 'Invalid historical context identifier.')
+
+        if not 1 <= context_id <= 9223372036854775807:
+            abort(400, 'Invalid historical context identifier.')
+
+    contexts = browse_historical_contexts(
+        load_historical_model()
+    )
+
+    selected = None
+
+    if context_id is not None:
+        selected = next(
+            (context for context in contexts
+             if context['context_entity_id'] == context_id),
+            None,
+        )
+
+        if selected is None:
+            abort(404)
+
+    return render_template(
+        'shop_tools.html',
+        page_type='history',
+        contexts=contexts,
+        selected_context=selected,
+        safe_reference=safe_reference,
+    )
+
+
+@explore_bp.get('/explore/history/artists/<int:artist_id>')
+def history_artist(artist_id):
+    from app.historical_recommendations import (
+        load_historical_model,
+        recommend_historical_artists,
+    )
+
+    if not 1 <= artist_id <= 9223372036854775807:
+        abort(404)
+
+    model = load_historical_model()
+
+    result = recommend_historical_artists(
+        model, artist_id, top_n=10
+    )
+
+    if result is None:
+        abort(404)
+
+    evidence = [
+        record
+        for (source_id, context_id), records
+        in model['evidence_index'].items()
+        if source_id == artist_id
+        for record in records
+    ]
+
+    return render_template(
+        'shop_tools.html',
+        page_type='history',
+        historical_result=result,
+        artist_evidence=evidence,
+        history_artist=result['name'],
+        safe_reference=safe_reference,
+    )
+
+
 @explore_bp.get('/explore/about')
 def about():
     return render_template('shop_tools.html', page_type='about')

@@ -725,3 +725,25 @@ body {
 #lab-comparison-result details h4 {
     margin: 1rem 0 .3rem;
 }
+
+/* Historical evidence explanations */
+
+.history-evidence-block {
+    margin: .75rem 0;
+    padding: .75rem 0;
+    border-top: 1px solid #d9d1bf;
+    overflow-wrap: anywhere;
+}
+
+.history-evidence-block h4 {
+    margin-bottom: .5rem;
+}
+
+.history-evidence-block details {
+    margin: .5rem 0;
+    padding-left: .75rem;
+}
+
+.history-evidence-block p {
+    margin: .4rem 0;
+}

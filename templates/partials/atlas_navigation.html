@@ -1,0 +1,27 @@
+<nav class="shop-jump" aria-label="Atlas perspectives">
+
+    {% set perspectives = [
+        ('time', 'Time', url_for('explore.atlas'), ['atlas']),
+        ('geography', 'Geography', url_for('explore.geography'), ['geography', 'area']),
+        ('history', 'History', url_for('explore.history'), ['history']),
+        ('evolution', 'Evolution', url_for('explore.genres'), ['genres', 'genre']),
+        ('people', 'People', '/explore/networks', ['network', 'compare'])
+    ] %}
+
+    {% for key, label, target, active_pages in perspectives %}
+
+        {% if key == 'time' and page_type == 'atlas' %}
+            {% set target = url_for('explore.atlas', start=start, end=end) %}
+        {% endif %}
+
+        <a href="{{ target }}"
+           data-perspective="{{ key }}"
+           {% if page_type in active_pages %}
+               aria-current="true"
+           {% endif %}>
+            {{ label }}
+        </a>
+
+    {% endfor %}
+
+</nav>

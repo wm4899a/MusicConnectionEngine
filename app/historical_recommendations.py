@@ -208,3 +208,57 @@ def clear_historical_model_cache():
     """Invalidate historical features after evidence updates."""
 
     load_historical_model.cache_clear()
+
+def browse_historical_contexts(model):
+    """Group existing historical evidence by context."""
+
+    contexts = {}
+
+    for (artist_id, context_id), records in model["evidence_index"].items():
+
+        if not records:
+            continue
+
+        context = contexts.setdefault(context_id, {
+            "context_entity_id": context_id,
+            "context_label": records[0]["context_label"],
+            "artists": [],
+        })
+
+        direct = any(
+            record.get("direct_evidence")
+            for record in records
+        )
+
+        contextual_levels = sorted({
+            record["strongest_contextual_level"]
+            for record in records
+            if record.get("strongest_contextual_level")
+        })
+
+        context["artists"].append({
+            "artist_id": artist_id,
+            "name": model["artists"][artist_id],
+            "has_direct_evidence": direct,
+            "contextual_levels": contextual_levels,
+            "evidence_records": records,
+        })
+
+    for context in contexts.values():
+
+        context["artists"].sort(
+            key=lambda artist: (
+                artist["name"].casefold(),
+                artist["artist_id"],
+            )
+        )
+
+        context["artist_count"] = len(context["artists"])
+
+    return sorted(
+        contexts.values(),
+        key=lambda context: (
+            context["context_label"].casefold(),
+            context["context_entity_id"],
+        )
+    )

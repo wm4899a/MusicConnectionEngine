@@ -1,0 +1,167 @@
+{% macro source_link(name, url, safe_reference) %}
+    {% set target = safe_reference(url) if url else none %}
+    {% if target %}
+        <a href="{{ target }}" target="_blank"
+           rel="noopener noreferrer">{{ name or 'Source' }}</a>
+    {% elif name %}
+        {{ name }}
+    {% endif %}
+{% endmacro %}
+
+
+{% macro render_evidence(records, safe_reference) %}
+
+{% for record in records %}
+
+    {% for direct in record.get('direct_evidence', []) %}
+
+        {% set statement = direct.get('statement_evidence', {}) %}
+        {% set review = direct.get('independent_review') or {} %}
+
+        <div class="history-evidence-block">
+            <h4>Direct documented association</h4>
+
+            <p>
+                {{ direct.get('relationship_type', 'Association')
+                    |replace('_', ' ')|capitalize }}
+            </p>
+
+            <p>
+                Statement:
+                {{ statement.get('property_name', 'Unavailable')
+                    |replace('_', ' ') }}
+            </p>
+
+            <p>
+                Reference quality:
+                {{ direct.get('reference_quality', 'Unknown')
+                    |replace('_', ' ') }}
+            </p>
+
+            {% if direct.get('independently_verified') %}
+                <p><strong>Independently reviewed and verified</strong></p>
+            {% endif %}
+
+            {% if review.get('rationale') %}
+                <p>{{ review.rationale }}</p>
+            {% endif %}
+
+            {% if statement.get('source_name') %}
+                <p>
+                    Original statement:
+                    {{ source_link(statement.get('source_name'),
+                                   statement.get('source_url'),
+                                   safe_reference) }}
+                </p>
+            {% endif %}
+
+            {% if review.get('source_name') %}
+                <p>
+                    Independent review:
+                    {{ source_link(review.get('source_name'),
+                                   review.get('source_url'),
+                                   safe_reference) }}
+                </p>
+            {% endif %}
+
+            {% if statement.get('wikidata_statement_id') %}
+                <small>
+                    Statement ID:
+                    {{ statement.wikidata_statement_id }}
+                </small>
+            {% endif %}
+        </div>
+
+    {% endfor %}
+
+    {% for contextual in record.get('contextual_evidence', []) %}
+
+        <div class="history-evidence-block">
+            <h4>Historical context match</h4>
+
+            <p>
+                Evidence level:
+                {{ contextual.get('evidence_level', 'Unknown') }}
+            </p>
+
+            {% if contextual.get('matched_years') %}
+                <p>
+                    Matched years:
+                    {{ contextual.matched_years|join(', ') }}
+                </p>
+            {% endif %}
+
+            {% for match in contextual.get('evidence', []) %}
+
+                {% set location = match.get('location_evidence') or {} %}
+                {% set scope = match.get('scope_evidence') or {} %}
+
+                <details>
+                    <summary>
+                        {{ match.get('geographical_label', 'Location unavailable') }}
+                        · {{ match.get('matched_year', 'Year unavailable') }}
+                    </summary>
+
+                    <p>
+                        Location evidence:
+                        {{ match.get('location_property', 'Unknown')
+                            |replace('_', ' ') }}
+                    </p>
+
+                    <p>
+                        Geographical match:
+                        {{ match.get('geographical_match_type', 'Unknown')
+                            |replace('_', ' ') }}
+                    </p>
+
+                    <p>
+                        Temporal evidence:
+                        {{ match.get('temporal_evidence_type', 'Unknown')
+                            |replace('_', ' ') }}
+                    </p>
+
+                    {% if scope.get('start_year') is not none
+                          and scope.get('end_year') is not none %}
+                        <p>
+                            Reviewed historical period:
+                            {{ scope.start_year }}–{{ scope.end_year }}
+                        </p>
+                    {% endif %}
+
+                    {% if scope.get('scope_rationale') %}
+                        <p>{{ scope.scope_rationale }}</p>
+                    {% endif %}
+
+                    {% if location.get('source_name') %}
+                        <p>
+                            Biographical source:
+                            {{ source_link(location.get('source_name'),
+                                           location.get('source_url'),
+                                           safe_reference) }}
+                        </p>
+                    {% endif %}
+
+                    {% if scope.get('scope_source_name') %}
+                        <p>
+                            Historical scope source:
+                            {{ source_link(scope.get('scope_source_name'),
+                                           scope.get('scope_source_url'),
+                                           safe_reference) }}
+                        </p>
+                    {% endif %}
+
+                </details>
+
+            {% endfor %}
+
+            <p class="note">
+                This contextual match does not establish the
+                artist's presence, participation or musical influence.
+            </p>
+        </div>
+
+    {% endfor %}
+
+{% endfor %}
+
+{% endmacro %}

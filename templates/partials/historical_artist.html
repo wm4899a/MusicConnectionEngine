@@ -1,0 +1,99 @@
+{% from "partials/historical_evidence.html" import render_evidence %}
+
+<section class="panel">
+
+    <p class="catalog-eyebrow">A historical thread</p>
+    <h2>{{ historical_result.name }}</h2>
+
+    <a href="{{ url_for('explore.artist', artist_id=historical_result.artist_id) }}">
+        Explore artist profile →
+    </a>
+
+    <h3>Recorded historical associations</h3>
+
+    {% for record in artist_evidence %}
+        <details>
+            <summary>{{ record.context_label }}</summary>
+
+            <p>
+                <a href="{{ url_for('explore.history_contexts', context_id=record.context_entity_id) }}">
+                    Explore historical context →
+                </a>
+            </p>
+
+            {{ render_evidence([record], safe_reference) }}
+        </details>
+    {% else %}
+        <p>No approved historical evidence is available.</p>
+    {% endfor %}
+
+</section>
+
+<section class="panel">
+
+    <p class="catalog-eyebrow">Follow the historical thread</p>
+    <h2>Historically connected artists</h2>
+
+    <p>
+        Recommendations use shared historical contexts,
+        evidence strength and context specificity.
+    </p>
+
+    <div class="catalog-list">
+
+        {% for artist in historical_result.recommendations %}
+
+            <article class="catalog-row">
+
+                <h3>
+                    <a href="{{ url_for('explore.artist', artist_id=artist.artist_id) }}">
+                        {{ artist.name }}
+                    </a>
+                </h3>
+
+                <strong>
+                    Historical score:
+                    {{ '%.4f'|format(artist.historical_similarity) }}
+                </strong>
+
+                {% for context in artist.explanation.shared_contexts %}
+
+                    <details>
+                        <summary>{{ context.context_label }}</summary>
+
+                        <p>
+                            Context contribution:
+                            {{ '%.4f'|format(context.similarity_contribution) }}
+                        </p>
+
+                        <h4>{{ historical_result.name }}</h4>
+                        {{ render_evidence(context.source_evidence, safe_reference) }}
+
+                        <h4>{{ artist.name }}</h4>
+                        {{ render_evidence(context.target_evidence, safe_reference) }}
+
+                    </details>
+
+                {% endfor %}
+
+                <a href="{{ url_for('explore.history_artist', artist_id=artist.artist_id) }}">
+                    Follow this artist →
+                </a>
+
+            </article>
+
+        {% else %}
+
+            <p>No positive historical recommendations are available
+               for this artist.</p>
+
+        {% endfor %}
+
+    </div>
+
+    <p class="note">
+        Historical scores reflect the model's available evidence.
+        They are not probabilities or proof of historical influence.
+    </p>
+
+</section>

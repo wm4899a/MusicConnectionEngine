@@ -23,6 +23,18 @@ def resolve(name, raw_id):
     return (rows[0], []) if len(rows)==1 else (None, rows)
 
 
+def selected_artist_id(key, name):
+    """Preserve a resolved identity unless the search name changes."""
+
+    artist_id = request.args.get(f'{key}_id')
+    selected_name = request.args.get(f'{key}_selected_name')
+
+    if selected_name is not None and name != selected_name.strip():
+        return None
+
+    return artist_id
+
+
 @bp.get('/explore/networks')
 @bp.get('/explore/connections')
 def connections():
@@ -40,8 +52,8 @@ def connections():
     kinds = request.args.getlist('kind') if 'filter' in request.args else list(KINDS)
     if not set(kinds)<=set(KINDS):
         abort(400, 'Invalid relationship filter')
-    left, choices_a = resolve(names[0], request.args.get('a_id'))
-    right, choices_b = resolve(names[1], request.args.get('b_id')) if compare else (None, [])
+    left, choices_a = resolve(names[0], selected_artist_id('a', names[0]))
+    right, choices_b = resolve(names[1], selected_artist_id('b', names[1])) if compare else (None, [])
     result = report = None
     if left and (right or not compare):
         model = load_connections()

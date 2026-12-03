@@ -1,4 +1,6 @@
-<section id="history-container" class="graph-container" hidden>
+<section id="history-container"
+         class="{{ 'panel' if page_type == 'history' else 'graph-container' }}"
+         {% if page_type != 'history' %}hidden{% endif %}>
         <h2>Historical Explorer</h2>
 
         <p>
@@ -11,7 +13,7 @@
                 type="text"
                 id="history-artist-search"
                 placeholder="Enter artist name"
-                value="Harry Belafonte"
+                value="{{ history_artist|default('Harry Belafonte', true) }}"
                 required
             >
 
@@ -32,7 +34,7 @@
                     type="text"
                     id="history-compare-artist-1"
                     placeholder="First artist"
-                    value="Harry Belafonte"
+                    value="{{ history_artist|default('Harry Belafonte', true) }}"
                     required
                 >
 

@@ -1,0 +1,123 @@
+{% from "partials/historical_evidence.html" import render_evidence %}
+
+<section class="panel" id="historical-contexts">
+
+    <p class="catalog-eyebrow">Music and the world around it</p>
+    <h2>Explore a moment in history.</h2>
+
+    <p>
+        Discover musicians through documented historical
+        associations and geographical or temporal context.
+    </p>
+
+    {% if contexts is not defined %}
+
+        <a class="shop-button"
+           href="{{ url_for('explore.history_contexts') }}">
+            Browse historical contexts →
+        </a>
+
+    {% else %}
+
+        <div class="catalog-list">
+
+            {% for context in contexts %}
+
+                <a class="catalog-row"
+                   href="{{ url_for('explore.history_contexts', context_id=context.context_entity_id) }}#historical-artists">
+
+                    <strong>{{ context.context_label }}</strong>
+
+                    <span>
+                        {{ context.artist_count }} associated artists
+                    </span>
+
+                    <small>Explore this context →</small>
+
+                </a>
+
+            {% else %}
+
+                <p>No approved historical associations available.</p>
+
+            {% endfor %}
+
+        </div>
+
+    {% endif %}
+
+    <p class="note">
+        These associations reflect available evidence in our
+        catalog, not a complete account of musical history.
+    </p>
+
+</section>
+
+{% if selected_context %}
+
+<section class="panel" id="historical-artists">
+
+    <p class="catalog-eyebrow">Follow the historical thread</p>
+    <h2>{{ selected_context.context_label }}</h2>
+
+    <p>
+        {{ selected_context.artist_count }}
+        artists with historical evidence in the catalog.
+    </p>
+
+    <div class="catalog-list">
+
+        {% for artist in selected_context.artists %}
+
+            <article class="catalog-row">
+
+                <h3>
+                    <a href="{{ url_for('explore.artist', artist_id=artist.artist_id) }}">
+                        {{ artist.name }}
+                    </a>
+                </h3>
+
+                {% if artist.has_direct_evidence %}
+                    <p>Direct documented association</p>
+                {% endif %}
+
+                {% if artist.contextual_levels %}
+                    <p>
+                        Contextual match:
+                        {{ artist.contextual_levels|join(', ') }}
+                    </p>
+                {% endif %}
+
+                <details>
+                    <summary>Why is this artist connected?</summary>
+                    {{ render_evidence(artist.evidence_records, safe_reference) }}
+                </details>
+
+                <a href="{{ url_for('explore.history_artist', artist_id=artist.artist_id) }}">
+                    Discover historically connected artists →
+                </a>
+
+                <a href="{{ url_for('explore.history', artist=artist.name) }}">
+                    Explore artist history →
+                </a>
+
+                <a href="/explore/networks?a_id={{ artist.artist_id }}">
+                    Explore artist network →
+                </a>
+
+            </article>
+
+        {% endfor %}
+
+    </div>
+
+    <p class="note">
+        Contextual associations do not establish participation,
+        personal contact or causal musical influence.
+        Direct associations must be interpreted according to
+        their supporting source statements.
+    </p>
+
+</section>
+
+{% endif %}
