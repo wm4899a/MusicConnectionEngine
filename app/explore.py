@@ -27,6 +27,18 @@ def page_number(name='page'):
     return value
 
 
+def page_size(default=PAGE_SIZE):
+    try:
+        value = int(request.args.get('size', str(default)))
+    except ValueError:
+        abort(400, 'Invalid page size.')
+
+    if value not in (5, 10, 20):
+        abort(400, 'Page size must be 5, 10 or 20.')
+
+    return value
+
+
 def search_term():
     value = request.args.get('q', '').strip()
     if len(value) > 255:
@@ -65,7 +77,7 @@ def safe_reference(value):
 
 
 def page_url(param, page):
-    arguments = {key: request.args[key] for key in ('q', 'country', 'initial', 'page', 'album_page', 'artist_page', 'descendants', 'view', 'role', 'area_page') if key in request.args}
+    arguments = {key: request.args[key] for key in ('q', 'country', 'initial', 'page', 'album_page', 'artist_page', 'descendants', 'view', 'role', 'area_page', 'size') if key in request.args}
     arguments.update(request.view_args or {})
     arguments[param] = page
     return url_for(request.endpoint, **arguments)
@@ -199,6 +211,7 @@ def about():
 @explore_bp.get('/explore/artists')
 def artists():
     q, page = search_term(), page_number()
+    size = page_size()
     country = request.args.get('country', '').strip().upper()
     initial = request.args.get('initial', '').strip().upper()
     if country and (len(country) != 2 or not country.isascii() or not country.isalpha()):
@@ -209,21 +222,22 @@ def artists():
         {enrichment.SORT_NAME} AS sort_name FROM artists a
         LEFT JOIN artist_catalog_metadata m USING (artist_id)
         WHERE {enrichment.ARTIST_FILTER} AND (%s = '' OR upper(a.country) = %s)''',
-        (*enrichment.artist_filter_params(q, initial),country,country), 'lower(sort_name), artist_id', page)
-    return render('artists', rows=rows, total=total, page=page, size=PAGE_SIZE,
+        (*enrichment.artist_filter_params(q, initial),country,country), 'lower(sort_name), artist_id', page, size)
+    return render('artists', rows=rows, total=total, page=page, size=size,
                   q=q, country=country, initial=initial)
 
 
 @explore_bp.get('/explore/albums')
 def albums():
     q, page = search_term(), page_number()
+    size = page_size()
     rows, total = catalog_page('''SELECT a.album_id, a.title, a.release_date, a.musicbrainz_id
         FROM albums a WHERE (%s = '' OR strpos(lower(a.title), lower(%s)) > 0
         OR EXISTS (SELECT 1 FROM artist_albums aa JOIN artists ar USING (artist_id)
             WHERE aa.album_id = a.album_id AND strpos(lower(ar.name), lower(%s)) > 0))''',
-        (q, q, q), 'lower(title), album_id', page)
+        (q, q, q), 'lower(title), album_id', page, size)
     decorate_albums(rows)
-    return render('albums', rows=rows, total=total, page=page, size=PAGE_SIZE, q=q)
+    return render('albums', rows=rows, total=total, page=page, size=size, q=q)
 
 
 @explore_bp.get('/explore/genres')
@@ -303,11 +317,12 @@ def artist(artist_id):
     if profile is None:
         abort(404)
     page = page_number()
+    size = page_size(default=10)
     rows = profile['albums']
     info = enrichment.artist_information(artist_id)
     info['summary']['article_url'] = safe_reference(info['summary'].get('article_url'))
     return render('artist', profile=profile, info=info, area_labels=enrichment.AREA_LABELS,
-                  rows=rows[(page-1)*10:page*10],total=len(rows), page=page, size=10)
+                  rows=rows[(page-1)*size:page*size],total=len(rows), page=page, size=size)
 
 
 def album_extra(album_id, page):

@@ -64,7 +64,7 @@ def test_country_pagination(client):
     assert b'Page 2 of 3' in response.data
     assert b'country=GB' in response.data and b'q=eno' in response.data
     assert b'&lt;unsafe&gt;' in response.data and b'<unsafe>' not in response.data
-    assert mocked.call_args.args[-1] == 2
+    assert mocked.call_args.args[-2:] == (2, 20)
 
 
 def test_album_catalog(client):

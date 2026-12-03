@@ -1,6 +1,20 @@
 {% extends "base.html" %}
 {% block title %}{{ {'home':'Explore music','artists':'Artists','albums':'Albums','genres':'Genres','geography':'Geography','area':area.name if area is defined else '', 'search':'Search','artist':profile.name if profile is defined else '', 'album':album.title if album is defined else '', 'genre':genre.name if genre is defined else ''}[page_type] }} · Music Connection Engine{% endblock %}
 {% macro link(endpoint, label) %}<a href="{{ url_for(endpoint) }}">{{ label }}</a>{% endmacro %}
+{% macro size_selector(size) %}
+<label>
+    Results per page
+    <select name="size">
+        {% for amount in [5, 10, 20] %}
+            <option value="{{ amount }}"
+                {% if size == amount %}selected{% endif %}>
+                {{ amount }}
+            </option>
+        {% endfor %}
+    </select>
+</label>
+{% endmacro %}
+
 {% macro pages(total, page, size, param='page') %}
 {% set last = [1, ((total + size - 1) // size)]|max %}
 <nav class="catalog-pagination" aria-label="{{ param|replace('_',' ') }} navigation">
@@ -34,8 +48,11 @@
   <header class="page-header"><h1>{{ page_type|capitalize }}</h1><p class="subtitle">{% if page_type == "artists" %}Choose a letter using MusicBrainz sort names (where available), a country or a search term. Alternative artist names are searchable. Select an artist to explore their catalog and connections.{% elif page_type == "albums" %}Search by title or artist to explore tracks, musical features and related records.{% else %}Start with musical families, follow subgenres, or search the full catalog.{% endif %}</p></header>
   <form class="search-form" method="get"><input name="q" value="{{ q }}" aria-label="Search {{ page_type }}" placeholder="{{ 'Album title or artist' if page_type == 'albums' else 'Search by name' }}">
     {% if page_type == 'artists' %}<input name="country" value="{{ country }}" maxlength="2" placeholder="Country code" aria-label="Country code"><input type="hidden" name="initial" value="{{ initial }}">{% endif %}
+    {% if page_type in ['artists', 'albums'] %}
+        {{ size_selector(size) }}
+    {% endif %}
     <button>Search</button><a href="{{ request.path }}">Clear</a></form>
-  {% if page_type == 'artists' %}<nav class="alphabet" aria-label="Artist initial">{% for letter in [''] + ('ABCDEFGHIJKLMNOPQRSTUVWXYZ'|list) + ['#'] %}<a {% if letter==initial %}aria-current="page"{% endif %} href="{{ url_for('explore.artists',q=q,country=country,initial=letter) }}">{{ letter or 'All' }}</a>{% endfor %}</nav>{% endif %}
+  {% if page_type == 'artists' %}<nav class="alphabet" aria-label="Artist initial">{% for letter in [''] + ('ABCDEFGHIJKLMNOPQRSTUVWXYZ'|list) + ['#'] %}<a {% if letter==initial %}aria-current="page"{% endif %} href="{{ url_for('explore.artists',q=q,country=country,initial=letter,size=size) }}">{{ letter or 'All' }}</a>{% endfor %}</nav>{% endif %}
   {% if page_type == 'genres' %}<p><a href="{{ url_for('explore.genres') }}">Musical families</a> · <a href="{{ url_for('explore.genres',view='all') }}">All genres</a></p>{% if families %}<p>Start with genres that have documented subgenres but no recorded parent. This is a source-based hierarchy, not a universal classification.</p>{% endif %}{% endif %}
   {{ pages(total,page,size) }}
   {% if page_type == 'artists' %}{{ artist_list(rows) }}{% elif page_type == 'albums' %}{{ album_cards(rows) }}{% else %}<div class="catalog-list">{% for row in rows %}<a class="catalog-row" href="{{ url_for('explore.genre', genre_id=row.genre_id) }}"><strong>{{ row.name }}</strong><span>{{ row.description|truncate(130) if row.description else 'Explore relationships' }}{% if row.children is defined %} · {{ row.children }} direct subgenres{% endif %}</span></a>{% else %}<p>No genres found.</p>{% endfor %}</div>{% endif %}
@@ -69,7 +86,14 @@
   <h3>Geographic associations</h3><div class="catalog-list">{% for item in info.locations %}<a class="catalog-row" href="{{ url_for('explore.area',area_id=item.area_id) }}"><strong>{{ item.name }}</strong><span>{{ area_labels[item.association_type] }} · {{ item.area_type or 'Area' }}{% if item.ended %} · Historical{% endif %}</span></a>{% else %}<p>No source area associations available.</p>{% endfor %}</div>
   {% if info.aliases %}<details><summary>Alternative names{% if info.aliases_truncated %} (first 50){% endif %}</summary><div class="catalog-chips">{% for item in info.aliases %}<span>{{ item.name }}{% if item.alias_type %} · {{ item.alias_type }}{% endif %}{% if item.locale %} ({{ item.locale }}){% endif %}</span>{% endfor %}</div></details>{% endif %}
   <h3>Genres represented in linked albums</h3><div class="catalog-chips">{% for item in info.genres %}<a href="{{ url_for('explore.genre',genre_id=item.genre_id) }}">{{ item.name }} ({{ item.album_count }})</a>{% else %}<span>No tagged albums available.</span>{% endfor %}</div><p class="note">Up to 20 genres by linked album count, not definitive classifications of the artist.</p></section>
-  <section class="panel" id="artist-discography"><h2>Discography</h2>{{ pages(total,page,size) }}{{ album_cards(rows) }}{{ pages(total,page,size) }}</section>
+  <section class="panel" id="artist-discography"><h2>Discography</h2>
+    <form method="get"
+          action="{{ url_for('explore.artist', artist_id=profile.artist_id) }}#artist-discography"
+          class="catalog-actions">
+        {{ size_selector(size) }}
+        <button>Apply</button>
+    </form>
+    {{ pages(total,page,size) }}{{ album_cards(rows) }}{{ pages(total,page,size) }}</section>
 {% elif page_type == 'album' %}
   <p class="catalog-crumb">{{ link('explore.albums','Albums') }} / {{ album.title }}</p>
   <section class="panel album-overview shop-sleeve"><div class="catalog-cover">{% if album.cover_art_url %}<img src="{{ album.cover_art_url }}" alt="" loading="lazy">{% endif %}<span>Album artwork</span></div><div><p class="catalog-eyebrow">Album</p><h1>{{ album.title }}</h1><p>{% for artist in album.artists %}<a href="{{ url_for('explore.artist', artist_id=artist.artist_id) }}">{{ artist.name }}</a>{% if not loop.last %}, {% endif %}{% else %}Artist unavailable{% endfor %}</p><p>{{ album.release_date or 'Release date unknown' }}{% if album.primary_type %} · {{ album.primary_type }}{% endif %}</p><div class="catalog-chips">{% for genre in album.genres %}<a href="{{ url_for('explore.genre', genre_id=genre.genre_id) }}">{{ genre.name }}</a>{% else %}<span>No genre tags recorded.</span>{% endfor %}</div>{% if album.sonic_description %}<p>{{ album.sonic_description }}</p>{% endif %}{% if album.notes %}<p>{{ album.notes }}</p>{% endif %}<button type="button" class="shop-save" data-crate-kind="album" data-crate-title="{{ album.title }}">+ Add to crate</button></div></section>
