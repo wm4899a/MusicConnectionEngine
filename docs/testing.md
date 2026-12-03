@@ -6,14 +6,21 @@ Date: December 3, 2026
 
 | Metric | Result |
 |---|---:|
-| Automated tests | 2,070 passing |
-| Test files | 107 |
-| Overall combined statement and branch coverage | 63% |
+| Automated tests | 2,144 passing |
+| Test files | 114 |
+| Overall combined statement and branch coverage | 64% |
 | Machine learning coverage | 81% |
-| Application coverage | 84% |
+| Application coverage | 87% |
 | Unified scoring coverage | 100% |
 | Unified album engine coverage | 93% |
 | Unified recommendation API coverage | 97% |
+| Combined core engine coverage | 95% |
+| Genre feature engineering coverage | 100% |
+| Catalog exploration coverage | 95% |
+| Artist discovery route coverage | 71% |
+| Test runtime without coverage | 2.30 seconds |
+| Test runtime with coverage | 2.49 seconds |
+| Live application integration checks | 23/23 successful |
 
 ## Running Tests
 
@@ -81,8 +88,16 @@ through separate live diagnostic experiments.
 Legacy modules and discovery routes have lower
 automated coverage.
 
-Browser-level integration testing remains pending
-until frontend integration.
+Selected browser workflows have been manually verified,
+including album discovery, the Connection Lab, pairwise
+comparisons, historical context browsing and Atlas navigation.
+
+Exhaustive browser acceptance testing and automated
+JavaScript coverage have not been completed.
+
+Live application checks verified successful HTTP responses
+against the prepared local database. They do not independently
+establish correctness of every rendered interaction.
 
 The human relevance evaluation was preliminary,
 non-blinded, and conducted by one developer-reviewer.
