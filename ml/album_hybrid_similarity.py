@@ -8,6 +8,10 @@ from scipy.sparse import csr_matrix
 from sklearn.preprocessing import normalize
 
 from database.connection import get_connection
+from ml.genre_features import (
+    build_sparse_genre_features,
+    expand_genre_evidence,
+)
 
 
 GENRE_WEIGHT = 0.70
@@ -93,6 +97,7 @@ class AlbumSimilarityEngine:
         genre_parents,
         instrument_parents,
         artists=None,
+        genre_influences=None,
     ):
         self.albums = albums
         self.album_ids = sorted(albums)
@@ -104,13 +109,17 @@ class AlbumSimilarityEngine:
         self.genres = genres
         self.instruments = instruments
         self.genre_parents = genre_parents
+        self.genre_influences = genre_influences or {}
         self.instrument_parents = instrument_parents
         self.artists = artists or {}
 
-        self.genre_matrix = build_matrix(
-            self.album_ids,
-            genres,
-            genre_parents,
+        self.genre_matrix, self.genre_vocabulary = (
+            build_sparse_genre_features(
+                self.album_ids,
+                genres,
+                genre_parents,
+                self.genre_influences,
+            )
         )
 
         self.instrument_matrix = build_matrix(
@@ -118,6 +127,96 @@ class AlbumSimilarityEngine:
             instruments,
             instrument_parents,
         )
+
+    def genre_evidence(self, album_id):
+        """Identify the strongest evidence for each genre feature."""
+
+        evidence = {}
+        priority = {
+            "direct": 3,
+            "hierarchical": 2,
+            "influence": 1,
+        }
+
+        for genre in self.genres.get(album_id, ()):
+            expanded = expand_genre_evidence(
+                genre,
+                self.genre_parents,
+                self.genre_influences,
+            )
+
+            for feature, value in expanded.items():
+                previous = evidence.get(feature)
+
+                if previous is None or (
+                    value[0], priority[value[1]]
+                ) > (
+                    previous[0], priority[previous[1]]
+                ):
+                    evidence[feature] = value
+
+        return evidence
+
+    def explain_genres(self, album_id, candidate_id):
+        """Explain shared genre features and cosine contributions."""
+
+        left = self.genre_matrix[self.indices[album_id]]
+        right = self.genre_matrix[self.indices[candidate_id]]
+
+        left_weights = dict(zip(left.indices, left.data))
+        right_weights = dict(zip(right.indices, right.data))
+
+        left_evidence = self.genre_evidence(album_id)
+        right_evidence = self.genre_evidence(candidate_id)
+
+        hierarchical = []
+        influences = []
+        contributions = []
+
+        for column in sorted(
+            left_weights.keys() & right_weights.keys()
+        ):
+            genre = self.genre_vocabulary[column]
+
+            raw_a, kind_a = left_evidence[genre]
+            raw_b, kind_b = right_evidence[genre]
+
+            if kind_a == kind_b == "direct":
+                kind = "direct"
+            elif "influence" in (kind_a, kind_b):
+                kind = "influence"
+                influences.append(genre)
+            else:
+                kind = "hierarchical"
+                hierarchical.append(genre)
+
+            weight_a = float(left_weights[column])
+            weight_b = float(right_weights[column])
+
+            contributions.append({
+                "genre_id": genre,
+                "connection_type": kind,
+                "left_source_type": kind_a,
+                "right_source_type": kind_b,
+                "left_raw_weight": raw_a,
+                "right_raw_weight": raw_b,
+                "left_normalized_weight": weight_a,
+                "right_normalized_weight": weight_b,
+                "cosine_contribution": weight_a * weight_b,
+            })
+
+        contributions.sort(
+            key=lambda item: (
+                -item["cosine_contribution"],
+                item["genre_id"],
+            )
+        )
+
+        return {
+            "hierarchical_genre_overlap": sorted(hierarchical),
+            "influence_genre_overlap": sorted(influences),
+            "genre_contributions": contributions,
+        }
 
     def recommend(
         self,
@@ -196,15 +295,8 @@ class AlbumSimilarityEngine:
                 & self.instruments.get(candidate, set())
             )
 
-            genre_overlap = (
-                set(expand_features(
-                    self.genres.get(album_id, set()),
-                    self.genre_parents,
-                ))
-                & set(expand_features(
-                    self.genres.get(candidate, set()),
-                    self.genre_parents,
-                ))
+            genre_explanation = self.explain_genres(
+                album_id, candidate
             )
 
             instrument_overlap = (
@@ -232,9 +324,7 @@ class AlbumSimilarityEngine:
                 "shared_instruments": sorted(
                     shared_instruments
                 ),
-                "hierarchical_genre_overlap": sorted(
-                    genre_overlap - shared_genres
-                ),
+                **genre_explanation,
                 "hierarchical_instrument_overlap": sorted(
                     instrument_overlap - shared_instruments
                 ),
@@ -277,6 +367,12 @@ def load_engine():
                 SELECT source_genre_id, target_genre_id
                 FROM genre_relationships
                 WHERE relationship_type = 'subgenre_of'
+            """))
+
+            genre_influences = group_pairs(fetch("""
+                SELECT source_genre_id, target_genre_id
+                FROM genre_relationships
+                WHERE relationship_type = 'influenced_by'
             """))
 
             instrument_parents = group_pairs(fetch("""
@@ -333,6 +429,7 @@ def load_engine():
         genre_parents,
         instrument_parents,
         artists,
+        genre_influences=genre_influences,
     )
 
     return engine, genre_names, instrument_names, artist_names
