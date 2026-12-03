@@ -214,9 +214,9 @@ introduced through broader artist diversity.
 - Artist diversity uses exact identities and does not
   consolidate related ensembles.
 - Local performance does not establish production scalability.
-- Evaluation was conducted through interactive diagnostic
-  scripts; a packaged reproducible evaluation runner
-  remains future work.
+- The principal ablation and diversity experiments can
+  be reproduced using scripts/evaluate_connections.py.
+  Other diagnostic experiments remain interactive.
 
 ## Conclusion
 

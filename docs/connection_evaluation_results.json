@@ -1,0 +1,145 @@
+{
+  "catalog_albums": 71237,
+  "seed": 42,
+  "top_k": 10,
+  "samples_per_group": 8,
+  "sampled_album_ids": {
+    "geography_only": [
+      13448,
+      168169,
+      310854,
+      135691,
+      54899,
+      55581,
+      13806,
+      238766
+    ],
+    "other_single_modality": [
+      93722,
+      169433,
+      118137,
+      74374,
+      36536,
+      170461,
+      117934,
+      50620
+    ],
+    "moderate_evidence": [
+      205805,
+      6368,
+      20702,
+      174239,
+      57043,
+      39212,
+      229551,
+      9958
+    ],
+    "strong_evidence": [
+      7727,
+      18920,
+      60211,
+      50864,
+      126729,
+      310494,
+      14816,
+      34824
+    ],
+    "extensive_evidence": [
+      10251,
+      65175,
+      9232,
+      26247,
+      10380,
+      11556,
+      205885,
+      75042
+    ],
+    "no_evidence": [
+      196295,
+      163324,
+      56493,
+      80139,
+      144534,
+      44869,
+      169157,
+      139420
+    ]
+  },
+  "configurations": {
+    "genre_only": {
+      "queries": 48,
+      "query_coverage": 0.6041666666666666,
+      "mean_results": 6.041666666666667,
+      "complete_top_k_lists": 29,
+      "distinct_albums": 260,
+      "mean_unique_artists": 12.758620689655173,
+      "mean_dominant_artist_share": 0.33793103448275863,
+      "mean_evidence_coverage": 1.0,
+      "mean_candidate_modalities": 3.817241379310345,
+      "mean_score_at_k": 0.5499511765937011
+    },
+    "musical_hybrid": {
+      "queries": 48,
+      "query_coverage": 0.6458333333333334,
+      "mean_results": 6.458333333333333,
+      "complete_top_k_lists": 31,
+      "distinct_albums": 309,
+      "mean_unique_artists": 13.290322580645162,
+      "mean_dominant_artist_share": 0.2806451612903226,
+      "mean_evidence_coverage": 0.6896774193548387,
+      "mean_candidate_modalities": 4.348387096774194,
+      "mean_score_at_k": 0.37033874704276853
+    },
+    "without_geography": {
+      "queries": 48,
+      "query_coverage": 0.6666666666666666,
+      "mean_results": 6.583333333333333,
+      "complete_top_k_lists": 31,
+      "distinct_albums": 313,
+      "mean_unique_artists": 13.4375,
+      "mean_dominant_artist_share": 0.27708333333333335,
+      "mean_evidence_coverage": 0.5616776315789473,
+      "mean_candidate_modalities": 4.3875,
+      "mean_score_at_k": 0.2575449030137249
+    },
+    "full_unified": {
+      "queries": 48,
+      "query_coverage": 0.8333333333333334,
+      "mean_results": 8.25,
+      "complete_top_k_lists": 39,
+      "distinct_albums": 389,
+      "mean_unique_artists": 10.7,
+      "mean_dominant_artist_share": 0.39666666666666667,
+      "mean_evidence_coverage": 0.46749999999999997,
+      "mean_candidate_modalities": 4.125,
+      "mean_score_at_k": 0.26466852224177567,
+      "score_retention": 1.0
+    },
+    "balanced_discovery": {
+      "queries": 48,
+      "query_coverage": 0.8333333333333334,
+      "mean_results": 8.25,
+      "complete_top_k_lists": 39,
+      "distinct_albums": 394,
+      "mean_unique_artists": 12.55,
+      "mean_dominant_artist_share": 0.19416666666666668,
+      "mean_evidence_coverage": 0.467875,
+      "mean_candidate_modalities": 4.0,
+      "mean_score_at_k": 0.26410785129923736,
+      "score_retention": 0.9978816107869974
+    },
+    "broad_discovery": {
+      "queries": 48,
+      "query_coverage": 0.8333333333333334,
+      "mean_results": 8.25,
+      "complete_top_k_lists": 39,
+      "distinct_albums": 391,
+      "mean_unique_artists": 14.675,
+      "mean_dominant_artist_share": 0.10166666666666667,
+      "mean_evidence_coverage": 0.467875,
+      "mean_candidate_modalities": 4.0175,
+      "mean_score_at_k": 0.26254167666323136,
+      "score_retention": 0.9919641158664065
+    }
+  }
+}
