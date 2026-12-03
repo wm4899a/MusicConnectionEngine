@@ -336,6 +336,7 @@ class UnifiedAlbumEngine:
         limit=10,
         weights=None,
         different_artist=False,
+        max_per_artist=None,
     ):
         """Return positive-score recommendations and explanations."""
 
@@ -345,6 +346,15 @@ class UnifiedAlbumEngine:
             or limit < 1
         ):
             raise ValueError("Limit must be a positive integer")
+
+        if max_per_artist is not None and (
+            isinstance(max_per_artist, bool)
+            or not isinstance(max_per_artist, int)
+            or max_per_artist < 1
+        ):
+            raise ValueError(
+                "Maximum per artist must be a positive integer"
+            )
 
         result = self.score_catalog(album_id, weights)
         scores = result["ranking_score"]
@@ -356,6 +366,7 @@ class UnifiedAlbumEngine:
         )
 
         recommendations = []
+        artist_counts = {}
 
         for position in ranked:
             if scores[position] <= 0:
@@ -371,6 +382,21 @@ class UnifiedAlbumEngine:
                 & self.baseline.artists.get(candidate_id, set())
             ):
                 continue
+
+            candidate_artists = self.baseline.artists.get(
+                candidate_id, set()
+            )
+
+            if max_per_artist is not None and any(
+                artist_counts.get(artist_id, 0) >= max_per_artist
+                for artist_id in candidate_artists
+            ):
+                continue
+
+            for artist_id in candidate_artists:
+                artist_counts[artist_id] = (
+                    artist_counts.get(artist_id, 0) + 1
+                )
 
             recommendations.append(
                 self.explain_candidate(

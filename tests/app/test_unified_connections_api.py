@@ -15,12 +15,14 @@ class FakeEngine:
         limit,
         weights,
         different_artist,
+        max_per_artist=None,
     ):
         self.calls.append({
             "album_id": album_id,
             "limit": limit,
             "weights": weights,
             "different_artist": different_artist,
+            "max_per_artist": max_per_artist,
         })
 
         return [{
@@ -84,6 +86,7 @@ def test_default_recommendations(setup):
         "limit": 10,
         "weights": None,
         "different_artist": True,
+        "max_per_artist": None,
     }
 
 
@@ -188,6 +191,47 @@ def test_invalid_comparison_parameters(setup):
     response = client.get(
         "/api/connections/albums/1/compare/2"
         "?weight_history=-1"
+    )
+
+    assert response.status_code == 400
+    assert engine.calls == []
+
+
+@pytest.mark.parametrize("maximum", [1, 2])
+def test_artist_diversity_option(setup, maximum):
+    client, engine = setup
+
+    response = client.get(
+        "/api/connections/albums/1/recommendations"
+        f"?max_per_artist={maximum}"
+    )
+
+    assert response.status_code == 200
+    assert response.get_json()["max_per_artist"] == maximum
+    assert engine.calls[0]["max_per_artist"] == maximum
+
+
+def test_default_artist_diversity_unrestricted(setup):
+    client, engine = setup
+
+    response = client.get(
+        "/api/connections/albums/1/recommendations"
+    )
+
+    assert response.status_code == 200
+    assert response.get_json()["max_per_artist"] is None
+    assert engine.calls[0]["max_per_artist"] is None
+
+
+@pytest.mark.parametrize("value", [
+    "0", "-1", "21", "abc", "1.5"
+])
+def test_invalid_artist_diversity_option(setup, value):
+    client, engine = setup
+
+    response = client.get(
+        "/api/connections/albums/1/recommendations"
+        f"?max_per_artist={value}"
     )
 
     assert response.status_code == 400

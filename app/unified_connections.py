@@ -84,7 +84,7 @@ def parse_parameters(extra=()):
 def recommendations(album_id):
     try:
         weights, effective_weights = parse_parameters(
-            extra=("limit", "different_artist")
+            extra=("limit", "different_artist", "max_per_artist")
         )
 
         limit = int(request.args.get("limit", "10"))
@@ -93,6 +93,16 @@ def recommendations(album_id):
             raise ValueError(
                 "Limit must be between 1 and 20"
             )
+
+        max_per_artist = request.args.get("max_per_artist")
+
+        if max_per_artist is not None:
+            max_per_artist = int(max_per_artist)
+
+            if not 1 <= max_per_artist <= 20:
+                raise ValueError(
+                    "Maximum per artist must be between 1 and 20"
+                )
 
         different_artist = request.args.get(
             "different_artist", "1"
@@ -116,12 +126,14 @@ def recommendations(album_id):
         limit=limit,
         weights=weights,
         different_artist=different_artist == "1",
+        max_per_artist=max_per_artist,
     )
 
     return jsonify(
         model="unified-album-connections",
         reference_album_id=album_id,
         weights=effective_weights,
+        max_per_artist=max_per_artist,
         recommendation_count=len(rows),
         recommendations=rows,
     )

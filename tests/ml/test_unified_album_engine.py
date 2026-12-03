@@ -423,3 +423,66 @@ def test_recommendation_json_serialization(engine):
         engine.recommend(1),
         allow_nan=False,
     )
+
+
+def test_artist_diversity_constraint(engine):
+    engine.baseline.artists[4] = {20}
+
+    unrestricted = engine.recommend(1)
+
+    restricted = engine.recommend(
+        1, max_per_artist=1
+    )
+
+    assert [
+        row["album_id"] for row in unrestricted
+    ] == [2, 4]
+
+    assert [
+        row["album_id"] for row in restricted
+    ] == [2]
+
+
+def test_artist_diversity_preserves_scores(engine):
+    unrestricted = engine.recommend(1)
+
+    restricted = engine.recommend(
+        1, max_per_artist=1
+    )
+
+    original = {
+        row["album_id"]: row["ranking_score"]
+        for row in unrestricted
+    }
+
+    for row in restricted:
+        assert row["ranking_score"] == pytest.approx(
+            original[row["album_id"]]
+        )
+
+
+def test_artist_diversity_multiple_credits(engine):
+    engine.baseline.artists[2] = {20, 50}
+    engine.baseline.artists[4] = {40, 50}
+
+    rows = engine.recommend(
+        1, max_per_artist=1
+    )
+
+    assert [row["album_id"] for row in rows] == [2]
+
+
+def test_artist_diversity_default_unchanged(engine):
+    assert engine.recommend(1) == engine.recommend(
+        1, max_per_artist=None
+    )
+
+
+@pytest.mark.parametrize("maximum", [
+    0, -1, 1.5, True
+])
+def test_invalid_artist_diversity_limit(engine, maximum):
+    with pytest.raises(ValueError):
+        engine.recommend(
+            1, max_per_artist=maximum
+        )
