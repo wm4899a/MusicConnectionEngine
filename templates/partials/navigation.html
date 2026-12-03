@@ -11,7 +11,9 @@
     <nav class="sidebar-navigation"
          aria-label="Music exploration">
 
-        <a href="{{ url_for('explore.home') }}" style="color: inherit; padding: 0.75rem 1rem">Browse catalog</a>
+        <a href="{{ url_for('explore.home') }}" class="shop-legacy-link">← Record shop</a>
+        <a href="{{ url_for('explore.atlas') }}" class="shop-legacy-link">Musical Atlas</a>
+        <a href="{{ url_for('explore.crates') }}" class="shop-legacy-link">My Crates</a>
 
         <button id="network-mode"
                 class="active"

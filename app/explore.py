@@ -88,6 +88,114 @@ def home():
     return render('home', counts=counts)
 
 
+def decorate_albums(rows):
+    if rows:
+        credits = query_rows('''SELECT aa.album_id, string_agg(DISTINCT ar.name, ', ' ORDER BY ar.name) AS artist_names
+            FROM artist_albums aa JOIN artists ar USING (artist_id)
+            WHERE aa.album_id = ANY(%s::bigint[]) GROUP BY aa.album_id''',
+            ([row['album_id'] for row in rows],))
+        names = {row['album_id']: row['artist_names'] for row in credits}
+        for row in rows:
+            row['artist_names'] = names.get(row['album_id'])
+            row['cover_art_url'] = artwork(row['musicbrainz_id'])
+    return rows
+
+
+@explore_bp.get('/explore/surprise')
+def surprise():
+    rows = query_rows("SELECT album_id FROM albums WHERE musicbrainz_id IS NOT NULL ORDER BY random() LIMIT 1")
+    return redirect(url_for('explore.album', album_id=rows[0]['album_id']) if rows else url_for('explore.albums'))
+
+
+@explore_bp.get('/explore/atlas')
+def atlas():
+    try:
+        start = int(request.args.get('start', '1970'))
+        end = int(request.args.get('end', '1979'))
+    except ValueError:
+        abort(400, 'Invalid year range.')
+    if not 1000 <= start <= end <= 2100 or end-start > 100:
+        abort(400, 'Choose a year range of at most 101 years between 1000 and 2100.')
+    page = page_number()
+    rows, total = catalog_page('''SELECT album_id,title,release_date,musicbrainz_id FROM albums
+        WHERE EXTRACT(YEAR FROM release_date) BETWEEN %s AND %s''', (start,end),
+        'release_date, album_id', page, 20)
+    years = query_rows('''SELECT EXTRACT(YEAR FROM release_date)::integer AS year, COUNT(*) AS total
+        FROM albums WHERE EXTRACT(YEAR FROM release_date) BETWEEN %s AND %s GROUP BY 1 ORDER BY 1''', (start,end))
+    return render_template('shop_tools.html', page_type='atlas', rows=decorate_albums(rows),
+        start=start,end=end,total=total,page=page,years=years)
+
+
+@explore_bp.get('/explore/crates')
+def crates():
+    return render_template('shop_tools.html', page_type='crates')
+
+
+@explore_bp.get('/explore/lab')
+def lab():
+    q = search_term()
+    reference = None
+    matches = []
+
+    raw_id = request.args.get('album_id')
+
+    if raw_id is not None:
+        try:
+            album_id = int(raw_id)
+        except ValueError:
+            abort(400, 'Invalid album identifier.')
+
+        if not 1 <= album_id <= 9223372036854775807:
+            abort(400, 'Invalid album identifier.')
+
+        rows = query_rows("""
+            SELECT album_id, title, release_date, musicbrainz_id
+            FROM albums
+            WHERE album_id = %s
+        """, (album_id,))
+
+        if not rows:
+            abort(404)
+
+        reference = decorate_albums(rows)[0]
+
+    if q:
+        matches = query_rows("""
+            SELECT a.album_id, a.title,
+                   a.release_date, a.musicbrainz_id
+            FROM albums a
+            WHERE strpos(lower(a.title), lower(%s)) > 0
+               OR EXISTS (
+                   SELECT 1
+                   FROM artist_albums aa
+                   JOIN artists ar USING (artist_id)
+                   WHERE aa.album_id = a.album_id
+                     AND strpos(lower(ar.name), lower(%s)) > 0
+               )
+            ORDER BY
+                CASE WHEN lower(a.title) = lower(%s)
+                     THEN 0 ELSE 1 END,
+                lower(a.title),
+                a.album_id
+            LIMIT 20
+        """, (q, q, q))
+
+        matches = decorate_albums(matches)
+
+    return render_template(
+        'shop_tools.html',
+        page_type='lab',
+        q=q,
+        reference=reference,
+        matches=matches,
+    )
+
+
+@explore_bp.get('/explore/about')
+def about():
+    return render_template('shop_tools.html', page_type='about')
+
+
 @explore_bp.get('/explore/artists')
 def artists():
     q, page = search_term(), page_number()
@@ -114,15 +222,7 @@ def albums():
         OR EXISTS (SELECT 1 FROM artist_albums aa JOIN artists ar USING (artist_id)
             WHERE aa.album_id = a.album_id AND strpos(lower(ar.name), lower(%s)) > 0))''',
         (q, q, q), 'lower(title), album_id', page)
-    if rows:
-        credits = query_rows('''SELECT aa.album_id, string_agg(DISTINCT ar.name, ', ' ORDER BY ar.name) AS artist_names
-            FROM artist_albums aa JOIN artists ar USING (artist_id)
-            WHERE aa.album_id = ANY(%s::bigint[]) GROUP BY aa.album_id''',
-            ([row['album_id'] for row in rows],))
-        names = {row['album_id']: row['artist_names'] for row in credits}
-        for row in rows:
-            row['artist_names'] = names.get(row['album_id'])
-            row['cover_art_url'] = artwork(row['musicbrainz_id'])
+    decorate_albums(rows)
     return render('albums', rows=rows, total=total, page=page, size=PAGE_SIZE, q=q)
 
 
@@ -185,10 +285,10 @@ def search():
             FROM artists a LEFT JOIN artist_catalog_metadata m USING (artist_id)
             WHERE {enrichment.ARTIST_FILTER} ORDER BY (lower(a.name)=lower(%s)) DESC,lower({enrichment.SORT_NAME}),a.artist_id LIMIT 12''',
             (*enrichment.artist_filter_params(q,''),q))
-        results['albums'] = query_rows('''SELECT album_id,title,release_date,musicbrainz_id FROM albums
-            WHERE strpos(lower(title),lower(%s))>0 ORDER BY (lower(title)=lower(%s)) DESC,lower(title),album_id LIMIT 12''',(q,q))
-        for row in results['albums']:
-            row['cover_art_url']=artwork(row['musicbrainz_id'])
+        results['albums'] = decorate_albums(query_rows('''SELECT a.album_id,a.title,a.release_date,a.musicbrainz_id FROM albums a
+            WHERE strpos(lower(a.title),lower(%s))>0 OR EXISTS (SELECT 1 FROM artist_albums aa
+                JOIN artists ar USING (artist_id) WHERE aa.album_id=a.album_id AND strpos(lower(ar.name),lower(%s))>0)
+            ORDER BY (lower(a.title)=lower(%s)) DESC,lower(a.title),a.album_id LIMIT 12''',(q,q,q)))
         results['genres'] = query_rows('''SELECT genre_id,name,description FROM genres
             WHERE strpos(lower(name),lower(%s))>0 ORDER BY (lower(name)=lower(%s)) DESC,lower(name),genre_id LIMIT 12''',(q,q))
         results['areas'] = query_rows('''SELECT area_id,name,area_type,country_code FROM musicbrainz_areas
@@ -231,11 +331,32 @@ def album_extra(album_id, page):
     if releases:
         release_id = releases[0]['release_id']
         tracks, total = catalog_page('''SELECT rr.medium_position, rr.track_position,
-            rr.track_title, rr.recording_id, f.bpm, f.key_key, f.key_scale
-            FROM release_recordings rr LEFT JOIN recording_audio_features f USING (recording_id)
+            rr.track_title, rr.recording_id, r.length_ms, f.bpm, f.key_key, f.key_scale
+            FROM release_recordings rr JOIN recordings r USING (recording_id) LEFT JOIN recording_audio_features f USING (recording_id)
             WHERE rr.release_id = %s''', (release_id,),
             'medium_position, track_position, recording_id', page, 50)
     return profiles[0] if profiles else None, instruments, tracks, total, release_id
+
+
+def album_story(album_id):
+    # Overnight enrichment may not have been run on a fresh installation.
+    if not query_rows("SELECT to_regclass('public.catalog_depth_references') AS present")[0]['present']:
+        return None
+    matches = query_rows('''SELECT r.article_title,r.article_extract,r.article_url,r.article_license
+        FROM catalog_depth_references r JOIN albums a ON r.entity_id=a.album_id AND r.musicbrainz_id=a.musicbrainz_id
+        WHERE r.entity_kind='album' AND r.status='complete' AND a.album_id=%s''', (album_id,))
+    if not matches:
+        return None
+    story = matches[0]
+    story['article_url'] = safe_reference(story['article_url'])
+    return story
+
+
+def album_lineage(album_id):
+    from app.musical_lineage import get_album_lineage
+
+    return get_album_lineage(album_id, query_rows)
+
 
 
 @explore_bp.get('/explore/albums/<int:album_id>')
@@ -247,7 +368,8 @@ def album(album_id):
     audio, instruments, tracks, total, release_id = album_extra(album_id, page)
     return render('album', album=detail, audio=audio, instruments=instruments,
                   rows=tracks, total=total, page=page, size=50, release_id=release_id,
-                  personnel=enrichment.album_personnel(album_id))
+                  personnel=enrichment.album_personnel(album_id), story=album_story(album_id),
+                  lineage=album_lineage(album_id))
 
 
 @lru_cache(maxsize=1)

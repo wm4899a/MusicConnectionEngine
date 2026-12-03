@@ -1,4 +1,5 @@
 import { fetchJSON } from './api.js';
+import { initializeAlbumConnections } from './album_connections.js';
 
 // Use textContent for source metadata, including arbitrary titles and names.
 function element(tag, text, className) {
@@ -25,48 +26,7 @@ for (const node of document.querySelectorAll('[data-country]')) {
     } catch { /* Keep the stored code. */ }
 }
 
-const sonic = document.getElementById('sonic-catalog');
-if (sonic) {
-    const status = document.getElementById('sonic-status');
-    const results = document.getElementById('sonic-results');
-    const other = document.getElementById('other-artists');
-    let generation = 0;
-    let controller;
-    async function recommend() {
-        const current = ++generation;
-        controller?.abort();
-        controller = new AbortController();
-        status.textContent = 'Loading recommendations…';
-        results.replaceChildren();
-        try {
-            const query = new URLSearchParams({limit: '10', different_artist: other.checked ? '1' : '0'});
-            const data = await fetchJSON(`${sonic.dataset.url}?${query}`, {signal: controller.signal});
-            if (current !== generation) return;
-            for (const item of data.recommendations) {
-                const card = element('article', undefined, 'catalog-row');
-                const title = element('a', item.title);
-                title.href = sonic.dataset.albumPrefix + encodeURIComponent(item.album_id);
-                card.append(title, element('span', item.artists.join(', ') || 'Artist unavailable'),
-                    element('strong', `${(item.similarity * 100).toFixed(1)}% similarity`));
-                const scores = `Genre ${(100 * item.genre_similarity).toFixed(1)}% · Instruments ${(100 * item.instrument_similarity).toFixed(1)}% · Audio ${(100 * item.audio_similarity).toFixed(1)}%`;
-                card.append(element('small', scores));
-                if (item.median_bpm != null) card.append(element('small', `${item.median_bpm.toFixed(1)} BPM · ${(100 * item.audio_coverage).toFixed(1)}% BPM coverage`));
-                const details = element('details');
-                details.append(element('summary', 'Why this album?'),
-                    element('p', `Shared genres: ${item.shared_genres.join(', ') || 'None recorded'}`),
-                    element('p', `Shared instruments: ${item.shared_instruments.join(', ') || 'None recorded'}`),
-                    element('p', `Audio features compared: ${item.audio_features_compared.join(', ').replaceAll('_', ' ') || 'None'}`));
-                card.append(details);
-                results.append(card);
-            }
-            status.textContent = data.recommendations.length ? `${data.recommendations.length} related albums` : 'No recommendations with available evidence.';
-        } catch (error) {
-            if (current === generation && error.name !== 'AbortError') status.textContent = 'Recommendations unavailable. Try changing the filter or reloading.';
-        }
-    }
-    other.addEventListener('change', recommend);
-    recommend();
-}
+initializeAlbumConnections(document.getElementById('sonic-catalog'));
 
 const network = document.getElementById('genre-network');
 if (network) {

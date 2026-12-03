@@ -578,3 +578,23 @@ def test_labels_do_not_change_connection_scores(engine):
                 before["dimensions"][name][field]
                 == after["dimensions"][name][field]
             )
+
+
+def test_recommendation_artwork_metadata(engine):
+    mbid = "12345678-1234-1234-1234-123456789abc"
+
+    engine.labels = {
+        "album_mbids": {2: mbid},
+    }
+
+    row = engine.compare(1, 2)
+
+    assert row["cover_art_url"] == (
+        f"https://coverartarchive.org/release-group/{mbid}/front-250"
+    )
+
+    engine.labels = {}
+
+    row = engine.compare(1, 2)
+
+    assert row["cover_art_url"] is None

@@ -1,0 +1,169 @@
+<section class="panel" id="lab-experiment"
+         data-url="{{ url_for('unified_connections.recommendations', album_id=reference.album_id) }}"
+         data-album-prefix="{{ url_for('explore.albums') }}/">
+
+    <p class="catalog-eyebrow">The experiment</p>
+    <h2>What makes music connected?</h2>
+
+    <p>
+        Adjust the importance of each connection dimension.
+        Every experiment searches the entire album catalog.
+    </p>
+
+    <form id="lab-form">
+
+        <h3>Start with a perspective</h3>
+
+        <div class="catalog-actions">
+            {% for key, label in [
+                ('default', 'Default'),
+                ('sound', 'Sound'),
+                ('people', 'People & works'),
+                ('genre', 'Genre'),
+                ('history', 'History & place')
+            ] %}
+                <button type="button" data-lab-preset="{{ key }}">
+                    {{ label }}
+                </button>
+            {% endfor %}
+        </div>
+
+        <div class="lab-weight-grid">
+            {% for key, label, value, description in [
+                ('genre', 'Genre', 30, 'Musical styles, families and influences'),
+                ('instrument', 'Instrumentation', 15, 'Instruments and instrument families'),
+                ('audio', 'Audio', 25, 'Tempo and estimated sonic characteristics'),
+                ('personnel', 'Personnel', 10, 'Shared musical contributors'),
+                ('works', 'Composition', 10, 'Shared musical works'),
+                ('geography', 'Geography', 5, 'Artist country associations'),
+                ('history', 'Historical context', 5, 'Documented artist context')
+            ] %}
+
+                <div class="lab-weight">
+                    <label for="lab-weight-{{ key }}">
+                        <strong>{{ label }}</strong>
+                    </label>
+
+                    <output id="lab-value-{{ key }}"
+                            for="lab-weight-{{ key }}">
+                        {{ value }}%
+                    </output>
+
+                    <input type="range"
+                           id="lab-weight-{{ key }}"
+                           data-dimension="{{ key }}"
+                           min="0" max="100"
+                           value="{{ value }}">
+
+                    <small>{{ description }}</small>
+                </div>
+
+            {% endfor %}
+        </div>
+
+        <h3>Relative importance</h3>
+
+        <div id="lab-weight-bar"
+             class="lab-weight-bar"
+             aria-hidden="true"></div>
+
+        <p id="lab-weight-summary" class="note"></p>
+
+        <div class="catalog-actions">
+            <label>
+                Discovery style
+                <select id="lab-mode">
+                    <option value="">Closest connections</option>
+                    <option value="2" selected>Balanced discovery</option>
+                    <option value="1">Broad discovery</option>
+                </select>
+            </label>
+
+            <label>
+                Show
+                <select id="lab-limit">
+                    <option value="5">5 albums</option>
+                    <option value="10" selected>10 albums</option>
+                    <option value="20">20 albums</option>
+                </select>
+            </label>
+
+            <label>
+                <input type="checkbox" id="lab-other-artists" checked>
+                Exclude shared credited artists
+            </label>
+        </div>
+
+        <div class="catalog-actions">
+            <button type="submit" id="lab-run">
+                Run experiment
+            </button>
+
+            <button type="button" id="lab-reset">
+                Restore defaults
+            </button>
+        </div>
+
+    </form>
+
+    <p class="note">
+        Weights are relative and automatically normalized.
+        A zero weight excludes that dimension from ranking.
+        Presets are exploratory configurations, not learned preferences.
+    </p>
+
+</section>
+
+<section class="panel">
+    <p class="catalog-eyebrow">Experimental results</p>
+    <h2>Connected records</h2>
+
+    <p id="lab-status" role="status" aria-live="polite"></p>
+    <p id="lab-applied-weights" class="note"></p>
+    <div id="lab-results" class="catalog-list"></div>
+
+    <noscript>Enable JavaScript to run experiments.</noscript>
+</section>
+
+<section class="panel" id="lab-comparison"
+         data-url="{{ url_for('unified_connections.compare', album_id=reference.album_id, candidate_id=0) }}">
+
+    <p class="catalog-eyebrow">A closer connection</p>
+    <h2>Compare two records</h2>
+
+    <p>
+        Select a record from your recommendations or search
+        results to compare it against your reference album.
+    </p>
+
+    <div class="catalog-stats">
+        <div>
+            <strong>{{ reference.title }}</strong>
+            <span>Reference record</span>
+        </div>
+        <div>
+            <strong id="lab-candidate-title">Not selected</strong>
+            <span>Comparison record</span>
+        </div>
+    </div>
+
+    <button type="button" id="lab-compare-run" disabled>
+        Compare records
+    </button>
+
+    <p id="lab-compare-status" role="status" aria-live="polite">
+        Choose a second record to begin.
+    </p>
+
+    <div id="lab-comparison-result"></div>
+
+    <details>
+        <summary>Understand the mathematics</summary>
+        <p>Ranking score = observed strength × evidence coverage,
+           when comparable evidence exists.</p>
+        <p>Dimension contribution = normalized weight ×
+           evidence coverage × observed similarity.</p>
+        <p>The sum of all seven dimension contributions
+           reconstructs the final ranking score.</p>
+    </details>
+</section>

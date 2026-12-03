@@ -86,6 +86,7 @@ def test_universal_search(client):
     with patch('app.explore.query_rows',side_effect=[
         [{'artist_id':1,'name':'Artist'}],
         [{'album_id':2,'title':'Album','musicbrainz_id':None}],
+        [{'album_id':2,'artist_names':'Artist'}],
         [{'genre_id':3,'name':'Genre'}],
         [{'area_id':4,'name':'Place'}],
     ]) as query:
@@ -93,7 +94,7 @@ def test_universal_search(client):
     assert response.status_code == 200
     for link in (b'/explore/artists/1',b'/explore/albums/2',b'/explore/genres/3',b'/explore/geography/areas/4'):
         assert link in response.data
-    assert query.call_count == 4
+    assert query.call_count == 5
 
 
 def test_empty_search_no_queries(client):
@@ -107,7 +108,9 @@ def test_album_personnel_rendered(client):
     credits = [{'artist_id': 2, 'name': 'Example Producer', 'role': 'producer', 'credit_count': 3}]
     with patch('app.explore.get_album_details', return_value=album), \
          patch('app.explore.album_extra', return_value=(None, [], [], 0, None)), \
-         patch('app.explore.enrichment.album_personnel', return_value=credits) as lookup:
+         patch('app.explore.enrichment.album_personnel', return_value=credits) as lookup, \
+         patch('app.explore.album_story', return_value=None), \
+         patch('app.explore.album_lineage', return_value=[]):
         response = client.get('/explore/albums/1')
     assert response.status_code == 200
     assert b'Example Producer' in response.data

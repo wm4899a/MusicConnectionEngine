@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 
 {% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/catalog.css') }}">
 
 <div class="app-shell">
 
     {% include "partials/navigation.html" %}
 
-    <main class="workspace">
+    <main id="shop-main" class="workspace">
 
         <header class="page-header">
             <h1>Explore Music</h1>

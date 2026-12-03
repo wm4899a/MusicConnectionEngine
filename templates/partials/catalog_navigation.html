@@ -1,12 +1,14 @@
-<aside class="sidebar">
-  <div class="sidebar-brand"><a class="brand-title catalog-brand" href="{{ url_for('explore.home') }}">Music Connection Engine</a></div>
+<aside class="sidebar shop-sidebar">
+  <div class="sidebar-brand"><a class="brand-title catalog-brand" href="{{ url_for('explore.home') }}"><span class="shop-mark" aria-hidden="true"></span><span>Music<br>Connection<br>Engine</span></a><p class="shop-tagline">A record of the world.</p></div>
   <nav class="sidebar-navigation catalog-nav" aria-label="Music exploration">
-    {% for key, endpoint, label in [('home','explore.home','Home'),('search','explore.search','Search'),('artists','explore.artists','Artists'),('albums','explore.albums','Albums'),('genres','explore.genres','Genres'),('geography','explore.geography','Geography')] %}
-      <a href="{{ url_for(endpoint) }}" {% if page_type == key or (page_type, key) in [('artist','artists'),('album','albums'),('genre','genres'),('area','geography')] %}aria-current="page"{% endif %}>{{ label }}</a>
-    {% endfor %}
-    <a href="/explore/networks" {% if page_type == 'network' %}aria-current="page"{% endif %}>Artist networks</a>
-    <a href="/explore/connections" {% if page_type == 'compare' %}aria-current="page"{% endif %}>Find connection</a>
-    <a href="{{ url_for('index') }}#history">History</a>
+    {% for heading, entries in [('Record shop',[('home','explore.home','Home'),('search','explore.search','Search'),('artists','explore.artists','Artists'),('albums','explore.albums','Albums'),('genres','explore.genres','Genres')]),('Musical atlas',[('atlas','explore.atlas','Across time'),('geography','explore.geography','Across the world'),('history','index','Historical explorer')]),('Connections',[('network','discovery.connections','Artist networks'),('compare','discovery.connections','Find connections'),('lab','explore.lab','Connection Lab')]),('Your collection',[('crates','explore.crates','My Crates')])] %}
+    <div class="shop-nav-group"><p>{{ heading }}</p>
+      {% for key, endpoint, label in entries %}
+      {% set target = '/explore/networks' if key=='network' else '/explore/connections' if key=='compare' else url_for(endpoint) ~ '#history' if key=='history' else url_for(endpoint) %}
+      <a href="{{ target }}" {% if page_type == key or (page_type,key) in [('artist','artists'),('album','albums'),('genre','genres'),('area','geography')] %}aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </div>{% endfor %}
+    <a href="{{ url_for('explore.about') }}" {% if page_type=='about' %}aria-current="page"{% endif %}>Sources &amp; methodology</a>
   </nav>
-  <p class="sidebar-footer">Explore music through sound, culture, and documented relationships.</p>
+  <p class="sidebar-footer">Find a record. Follow a thread.<br>See where it takes you.</p>
 </aside>

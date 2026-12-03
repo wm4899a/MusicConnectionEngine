@@ -19,6 +19,13 @@ def add_connection_labels(row, labels, reference_artist_ids):
             for artist_id in sorted(ids)
         ]
 
+    mbid = labels.get("album_mbids", {}).get(row["album_id"])
+
+    row["cover_art_url"] = (
+        f"https://coverartarchive.org/release-group/{mbid}/front-250"
+        if mbid else None
+    )
+
     row["credited_artists"] = artist_labels(
         row["artist_ids"]
     )
@@ -103,6 +110,14 @@ def load_connection_labels(genres, instruments, artists):
 
         countries = dict(cur.fetchall())
 
+        cur.execute("""
+            SELECT album_id, musicbrainz_id
+            FROM albums
+            WHERE musicbrainz_id IS NOT NULL
+        """)
+
+        album_mbids = dict(cur.fetchall())
+
         conn.rollback()
 
     return {
@@ -111,4 +126,5 @@ def load_connection_labels(genres, instruments, artists):
         "instruments": instruments,
         "works": works,
         "countries": countries,
+        "album_mbids": album_mbids,
     }

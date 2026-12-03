@@ -5,7 +5,7 @@
 {% block content %}
 <link rel="stylesheet" href="{{ url_for('static',filename='css/catalog.css') }}">
 <div class="app-shell catalog-shell">{% include 'partials/catalog_navigation.html' %}
-<main class="workspace content-stack">
+<main id="shop-main" class="workspace content-stack">
 <header class="page-header"><h1>{{ 'Find connections' if compare else 'Artist networks' }}</h1>
 <p class="subtitle">{% if compare %}Compare two musicians through documented collaborations and shared musical characteristics. A missing path does not rule out a connection.{% else %}Discover who is linked through albums, recordings, works and documented artist relationships. Increase the depth to explore connections through other musicians.{% endif %}</p></header>
 <form class="panel" method="get" action="{{ request.path }}">

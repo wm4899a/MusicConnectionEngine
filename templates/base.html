@@ -23,11 +23,14 @@
     <link rel="stylesheet"
           href="{{ url_for('static', filename='css/explorers.css') }}">
 
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/record_shop.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script defer src="{{ url_for('static', filename='js/record_shop.js') }}"></script>
 </head>
 
 <body>
 
+    <a class="shop-skip" href="#shop-main">Skip to content</a>
     {% block content %}{% endblock %}
 
     {% block scripts %}{% endblock %}

@@ -1,0 +1,112 @@
+<header class="catalog-hero">
+    <p class="catalog-eyebrow">The listening laboratory</p>
+    <h1>Connection Lab.</h1>
+    <p>
+        Look beneath the record sleeve.
+        Explore what connects music by deciding
+        which kinds of evidence matter most.
+    </p>
+</header>
+
+<section class="panel" id="lab-search">
+    <h2>Start with a record</h2>
+
+    <p>Search by album title or credited artist.</p>
+
+    <form method="get"
+          action="{{ url_for('explore.lab') }}"
+          class="search-form">
+
+        {% if reference %}
+            <input type="hidden" name="album_id"
+                   value="{{ reference.album_id }}">
+        {% endif %}
+
+        <input name="q" value="{{ q }}"
+               aria-label="Find a reference album"
+               placeholder="Album title or artist"
+               required>
+
+        <button>Find records</button>
+        <a href="{{ url_for('explore.lab') }}">Clear</a>
+    </form>
+
+    {% if q %}
+        <p class="note">
+            Showing {{ matches|length }} matching records,
+            up to 20 results.
+        </p>
+
+        <div class="catalog-list">
+            {% for item in matches %}
+                <article class="catalog-row">
+
+                    <strong>{{ item.title }}</strong>
+                    <span>
+                        {{ item.artist_names or 'Artist unavailable' }}
+                    </span>
+                    <small>
+                        {{ item.release_date or 'Date unknown' }}
+                    </small>
+                    <a href="{{ url_for('explore.lab', album_id=item.album_id) }}">
+                        Use as reference →
+                    </a>
+
+                    {% if reference and item.album_id != reference.album_id %}
+                        <button type="button"
+                                data-compare-album="{{ item.album_id }}"
+                                data-compare-title="{{ item.title }}">
+                            Compare with reference
+                        </button>
+                    {% endif %}
+                </article>
+            {% else %}
+                <p>No matching records. Try another search.</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+</section>
+
+{% if reference %}
+<section class="panel album-overview shop-sleeve"
+         id="lab-reference"
+         data-album-id="{{ reference.album_id }}">
+
+    <div class="catalog-cover">
+        {% if reference.cover_art_url %}
+            <img src="{{ reference.cover_art_url }}"
+                 alt="" loading="lazy">
+        {% endif %}
+        <span>Album artwork</span>
+    </div>
+
+    <div>
+        <p class="catalog-eyebrow">Reference record</p>
+        <h2>{{ reference.title }}</h2>
+        <p>{{ reference.artist_names or 'Artist unavailable' }}</p>
+        <p>{{ reference.release_date or 'Date unknown' }}</p>
+
+        <a href="{{ url_for('explore.album', album_id=reference.album_id) }}">
+            Explore album details →
+        </a>
+    </div>
+</section>
+
+{% include "partials/lab_experiment.html" %}
+{% endif %}
+
+<section class="panel">
+    <h2>Evidence and interpretation</h2>
+
+    <p>
+        Calculated similarity is different from a documented
+        musical relationship. Shared characteristics do not
+        establish direct influence or causation.
+    </p>
+
+    <p>
+        Missing information is not evidence of dissimilarity.
+        Connection scores describe a mathematical comparison,
+        not probabilities or statistical confidence.
+    </p>
+</section>
