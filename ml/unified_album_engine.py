@@ -2,6 +2,11 @@
 
 import numpy as np
 
+from ml.connection_labels import (
+    add_connection_labels,
+    load_connection_labels,
+)
+
 from ml.connection_scoring import (
     DIMENSIONS,
     calculate_connection_scores,
@@ -31,12 +36,14 @@ class UnifiedAlbumEngine:
         musical,
         geography,
         history,
+        labels=None,
     ):
         self.baseline = baseline
         self.sonic = sonic
         self.musical = musical
         self.geography = geography
         self.history = history
+        self.labels = labels or {}
 
         self.album_ids = list(baseline.album_ids)
 
@@ -297,7 +304,7 @@ class UnifiedAlbumEngine:
 
         observed = result["observed_strength"][right]
 
-        return {
+        row = {
             "reference_album_id": album_id,
             "album_id": candidate_id,
             "title": self.baseline.albums[candidate_id],
@@ -317,6 +324,12 @@ class UnifiedAlbumEngine:
             ),
             "dimensions": dimensions,
         }
+
+        return add_connection_labels(
+            row,
+            self.labels,
+            self.baseline.artists.get(album_id, set()),
+        )
 
     def compare(self, album_id, candidate_id, weights=None):
         """Explain a specific pair, including zero-score pairs."""
@@ -443,6 +456,10 @@ def load_unified_engine():
         musical,
         geography,
         history,
+    )
+
+    engine.labels = load_connection_labels(
+        genres, instruments, artists
     )
 
     return engine, genres, instruments, artists

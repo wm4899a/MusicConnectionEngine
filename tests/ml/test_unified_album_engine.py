@@ -486,3 +486,95 @@ def test_invalid_artist_diversity_limit(engine, maximum):
         engine.recommend(
             1, max_per_artist=maximum
         )
+
+
+def test_human_readable_connection_labels(engine):
+    engine.labels = {
+        "artists": {
+            10: "Reference artist",
+            20: "Connected artist",
+            900: "Shared producer",
+        },
+        "genres": {100: "Jazz"},
+        "instruments": {300: "Piano"},
+        "works": {1000: "Shared composition"},
+        "countries": {"NG": "Nigeria"},
+    }
+
+    row = engine.compare(1, 2)
+    dimensions = row["dimensions"]
+
+    assert row["credited_artists"] == [{
+        "artist_id": 20,
+        "artist_name": "Connected artist",
+    }]
+
+    assert row["reference_credited_artists"] == [{
+        "artist_id": 10,
+        "artist_name": "Reference artist",
+    }]
+
+    assert dimensions["genre"]["details"][
+        "genre_contributions"
+    ][0]["genre_name"] == "Jazz"
+
+    assert dimensions["instrument"]["details"][
+        "instrument_contributions"
+    ][0]["instrument_name"] == "Piano"
+
+    assert dimensions["personnel"]["details"][
+        "shared_personnel"
+    ][0]["artist_name"] == "Shared producer"
+
+    assert dimensions["works"]["details"][
+        "shared_work_labels"
+    ][0]["work_title"] == "Shared composition"
+
+    assert dimensions["geography"]["details"][
+        "shared_countries"
+    ][0]["country_name"] == "Nigeria"
+
+
+def test_missing_labels_preserve_identifiers(engine):
+    row = engine.compare(1, 2)
+
+    assert row["credited_artists"] == [{
+        "artist_id": 20,
+        "artist_name": None,
+    }]
+
+    genre = row["dimensions"]["genre"]["details"][
+        "genre_contributions"
+    ][0]
+
+    assert genre["genre_id"] == 100
+    assert genre["genre_name"] is None
+
+
+def test_labels_do_not_change_connection_scores(engine):
+    before = engine.compare(1, 2)
+
+    engine.labels = {
+        "genres": {100: "Jazz"},
+        "instruments": {300: "Piano"},
+    }
+
+    after = engine.compare(1, 2)
+
+    for field in (
+        "observed_strength",
+        "evidence_coverage",
+        "ranking_score",
+    ):
+        assert before[field] == after[field]
+
+    for name in DIMENSIONS:
+        for field in (
+            "similarity",
+            "ranking_contribution",
+            "evidence_coverage",
+        ):
+            assert (
+                before["dimensions"][name][field]
+                == after["dimensions"][name][field]
+            )
