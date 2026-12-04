@@ -18,6 +18,7 @@ def build_album_catalog_features(
     specificity_strength=1.0,
     *,
     contextual_records=(),
+    release_market_records=(),
 ):
     """Construct album-context features without artist inheritance."""
 
@@ -30,6 +31,7 @@ def build_album_catalog_features(
     for record in [
         *catalog_records,
         *contextual_records,
+        *release_market_records,
     ]:
 
         evidence_type = record.get("evidence_type")
@@ -37,6 +39,7 @@ def build_album_catalog_features(
         if evidence_type not in {
             "catalog_country_release_overlap",
             "artist_context_release_overlap",
+            "release_market_overlap",
         }:
             continue
 
@@ -56,7 +59,8 @@ def build_album_catalog_features(
 
         identity = (
             album_id,
-            record["artist_id"],
+            record.get("artist_id"),
+            record.get("release_id"),
             context_id,
             record["context_type"],
             record["scope_id"],
@@ -104,6 +108,11 @@ def build_album_catalog_features(
                 record for record in records
                 if record["evidence_type"]
                     == "catalog_country_release_overlap"
+            ],
+            "release_market_evidence": [
+                record for record in records
+                if record["evidence_type"]
+                    == "release_market_overlap"
             ],
             "strongest_contextual_level": strongest,
         })

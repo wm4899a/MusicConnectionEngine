@@ -133,7 +133,11 @@ def classify_release_year(year, boundaries):
     return "plausible_release"
 
 
-def infer_artist_activity(profile):
+def infer_artist_activity(
+    profile,
+    *,
+    recover_conflicts=False,
+):
     """Separate career evidence from discographical chronology."""
 
     boundaries = get_career_boundaries(profile)
@@ -164,7 +168,7 @@ def infer_artist_activity(profile):
         if album["activity_status"] != "plausible_release"
     })
 
-    return {
+    result = {
         "artist_id": profile["artist_id"],
         "boundaries": boundaries,
         "boundary_conflicts": find_boundary_conflicts(
@@ -173,6 +177,50 @@ def infer_artist_activity(profile):
         "classified_releases": classified,
         "plausible_release_years": plausible_years,
         "excluded_release_years": excluded_years,
+    }
+
+    if not recover_conflicts:
+        return result
+
+    # Local import avoids a circular module dependency.
+    from data_pipeline.historical.temporal_recovery import (
+        recover_uncertain_releases,
+    )
+
+    recovered = recover_uncertain_releases(
+        profile,
+        activity=result,
+    )
+
+    recovered_index = {
+        (row["album_id"], row["release_year"]): row
+        for row in recovered
+    }
+
+    classified = [
+        recovered_index.get(
+            (row["album_id"], row["release_year"]),
+            row,
+        )
+        if row["activity_status"] == "uncertain_boundaries"
+        else row
+        for row in classified
+    ]
+
+    return {
+        **result,
+        "classified_releases": classified,
+        "plausible_release_years": sorted({
+            row["release_year"]
+            for row in classified
+            if row["activity_status"] == "plausible_release"
+        }),
+        "excluded_release_years": sorted({
+            row["release_year"]
+            for row in classified
+            if row["activity_status"] != "plausible_release"
+        }),
+        "recovered_release_count": len(recovered),
     }
 
 def get_documented_career_interval(activity):

@@ -11,10 +11,22 @@ from data_pipeline.historical.evidence import (
 )
 
 
-def match_album_contexts(profile, historical_matches):
+def match_album_contexts(
+    profile,
+    historical_matches,
+    *,
+    recover_temporal_conflicts=False,
+):
     """Require plausible release chronology and same-year evidence."""
 
-    activity = infer_artist_activity(profile)
+    activity = (
+        infer_artist_activity(
+            profile,
+            recover_conflicts=True,
+        )
+        if recover_temporal_conflicts
+        else infer_artist_activity(profile)
+    )
 
     if activity["boundary_conflicts"]:
         return []

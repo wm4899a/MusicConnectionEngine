@@ -289,10 +289,19 @@ def match_artist_contexts_hierarchical(
     geographical_adjacency,
     max_depth=5,
     include_career_intervals=False,
+    *,
+    recover_temporal_conflicts=False,
 ):
     """Match historical contexts through geographical ancestry."""
 
-    activity = infer_artist_activity(profile)
+    activity = (
+        infer_artist_activity(
+            profile,
+            recover_conflicts=True,
+        )
+        if recover_temporal_conflicts
+        else infer_artist_activity(profile)
+    )
 
     if activity["boundary_conflicts"]:
         return []

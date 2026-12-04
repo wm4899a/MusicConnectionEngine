@@ -64,6 +64,8 @@ def match_catalog_album_contexts(
     profile,
     artist_country,
     country_scopes,
+    *,
+    recover_temporal_conflicts=False,
 ):
     """Match plausible album chronology to catalog-country contexts.
 
@@ -78,7 +80,14 @@ def match_catalog_album_contexts(
     if not scopes:
         return []
 
-    activity = infer_artist_activity(profile)
+    activity = (
+        infer_artist_activity(
+            profile,
+            recover_conflicts=True,
+        )
+        if recover_temporal_conflicts
+        else infer_artist_activity(profile)
+    )
 
     if activity["boundary_conflicts"]:
         return []

@@ -165,6 +165,7 @@ DIRECT_REFERENCE_WEIGHTS = {
 
 # Conservative initial heuristic, not a calibrated probability.
 CATALOG_EVIDENCE_WEIGHT = 0.075
+RELEASE_MARKET_EVIDENCE_WEIGHT = 0.10
 
 
 def calculate_historical_evidence_weight(connection):
@@ -210,5 +211,11 @@ def calculate_historical_evidence_weight(connection):
         for evidence in connection.get("catalog_evidence", [])
     ):
         weights.append(CATALOG_EVIDENCE_WEIGHT)
+
+    if any(
+        evidence.get("evidence_type") == "release_market_overlap"
+        for evidence in connection.get("release_market_evidence", [])
+    ):
+        weights.append(RELEASE_MARKET_EVIDENCE_WEIGHT)
 
     return max(weights)
