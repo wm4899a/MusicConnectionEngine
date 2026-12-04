@@ -1,4 +1,8 @@
 import argparse
+
+from data_pipeline.historical.targeted_acquisition import (
+    run_targeted_acquisition,
+)
 import time
 from collections import Counter
 
@@ -175,7 +179,30 @@ def main():
         action="store_true",
     )
 
+    parser.add_argument(
+        "--qids",
+        nargs="+",
+        help="Acquire explicitly selected Wikidata identities",
+    )
+
+    parser.add_argument(
+        "--apply",
+        action="store_true",
+        help="Commit targeted acquisition results",
+    )
+
     args = parser.parse_args()
+
+    if args.qids:
+        run_targeted_acquisition(
+            args.qids,
+            apply=args.apply,
+            retry_failed=args.retry_failed,
+        )
+        return
+
+    if args.apply:
+        parser.error("--apply requires --qids")
 
     run_acquisition(
         batch_size=args.batch_size,
