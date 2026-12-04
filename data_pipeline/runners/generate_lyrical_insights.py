@@ -105,11 +105,9 @@ def generate_insights(profile_id, *, apply=False):
 
                 else:
 
-                    from sentence_transformers import (
-                        SentenceTransformer,
-                    )
+                    from ml.lyrical_model_cache import get_lyrical_model
 
-                    model = SentenceTransformer(
+                    model = get_lyrical_model(
                         MODEL_ID,
                         revision=MODEL_REVISION,
                         device="cpu",
