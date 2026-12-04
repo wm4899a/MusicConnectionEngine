@@ -1,0 +1,35 @@
+{
+  "benchmark_date": "2026-12-04",
+  "catalog_size": 101280,
+  "connection_dimensions": 7,
+  "reference_album_id": 328584,
+  "candidate_album_id": 2309,
+  "cold_request_ms": 8574.724,
+  "warm_requests": {
+    "count": 100,
+    "mean_ms": 0.216,
+    "median_ms": 0.199,
+    "p95_ms": 0.305,
+    "maximum_ms": 0.502
+  },
+  "interactive_weight_adjustment": {
+    "configurations": 100,
+    "mean_ms": 0.212,
+    "median_ms": 0.208,
+    "p95_ms": 0.243
+  },
+  "cache_reuse_verified": true,
+  "repeated_response_equivalence": true,
+  "weight_normalization_verified": true,
+  "cache_and_api_tests_passed": 32,
+  "database_modifications": 0,
+  "external_api_requests": 0,
+  "limitations": [
+    "Flask local test client",
+    "Network and browser rendering excluded",
+    "Single album pair",
+    "Sequential requests",
+    "Single cold-start measurement",
+    "Process-local caching"
+  ]
+}

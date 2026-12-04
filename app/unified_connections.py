@@ -1,6 +1,7 @@
 """API for configurable, evidence-aware album connections."""
 
 from functools import lru_cache
+from threading import Lock
 
 from flask import Blueprint, jsonify, request
 
@@ -17,15 +18,32 @@ unified_connections_bp = Blueprint(
 )
 
 
+_model_lock = Lock()
+
+
 @lru_cache(maxsize=1)
-def unified_model():
-    """Load the unified model once per application process."""
+def _cached_unified_model():
+    """Load and cache the unified connection engine."""
 
     from ml.unified_album_engine import load_unified_engine
 
     engine, _, _, _ = load_unified_engine()
 
     return engine
+
+
+def unified_model():
+    """Prevent duplicate concurrent engine initialization."""
+
+    with _model_lock:
+        return _cached_unified_model()
+
+
+def clear_unified_model_cache():
+    """Clear the unified engine cache safely."""
+
+    with _model_lock:
+        _cached_unified_model.cache_clear()
 
 
 def parse_parameters(extra=()):
