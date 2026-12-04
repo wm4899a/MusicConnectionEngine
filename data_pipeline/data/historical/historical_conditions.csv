@@ -1,0 +1,44 @@
+condition_key,label,definition,ontology_version
+colonial_rule,Colonial rule,Political administration of a territory by an external colonial authority.,1.0
+imperialism,Imperialism,Extension of political or economic domination beyond a state's existing territory.,1.0
+authoritarianism,Authoritarianism,Political rule characterized by concentrated authority and restricted political freedoms.,1.0
+military_dictatorship,Military dictatorship,Authoritarian government dominated by military leadership.,1.0
+political_repression,Political repression,"Suppression of political participation, opposition, or dissent.",1.0
+institutionalized_discrimination,Institutionalized discrimination,"Discriminatory treatment embedded in laws, policies, or institutions.",1.0
+institutionalized_racial_segregation,Institutionalized racial segregation,Institutionally enforced separation of populations according to racial classifications.,1.0
+racial_discrimination,Racial discrimination,Unequal treatment based on socially constructed racial classifications.,1.0
+gender_discrimination,Gender discrimination,Unequal treatment based on gender.,1.0
+class_inequality,Class inequality,"Structural differences in resources, opportunities, or power between social classes.",1.0
+armed_conflict,Armed conflict,Organized conflict involving armed force.,1.0
+civil_war,Civil war,Organized armed conflict within a political community or state.,1.0
+interstate_war,Interstate war,Organized armed conflict between states.,1.0
+military_occupation,Military occupation,Military control over a territory by an external armed authority.,1.0
+genocide,Genocide,"Acts committed with intent to destroy a protected national, ethnic, racial, or religious group in whole or in part.",1.0
+migration,Migration,Movement of populations between geographical locations involving relocation.,1.0
+forced_displacement,Forced displacement,"Relocation compelled by conflict, persecution, coercion, or other threats.",1.0
+exile,Exile,Compelled departure from a homeland or habitual place of residence.,1.0
+refugee_displacement,Refugee displacement,Forced cross-border displacement associated with seeking protection.,1.0
+diaspora,Diaspora,Communities dispersed from a homeland while maintaining historical or cultural connections.,1.0
+decolonization,Decolonization,Processes through which colonial domination is dismantled or challenged.,1.0
+national_independence,National independence,Establishment of political sovereignty independent of external governing authority.,1.0
+revolution,Revolution,Substantial transformation of an established political or social order.,1.0
+democratization,Democratization,Processes expanding democratic institutions or political participation.,1.0
+economic_crisis,Economic crisis,Significant disruption of economic stability or activity.,1.0
+economic_depression,Economic depression,Severe and prolonged contraction of economic activity.,1.0
+industrialization,Industrialization,Expansion of industrial production and associated economic structures.,1.0
+labor_exploitation,Labor exploitation,Extractive or coercive treatment of workers under unequal power arrangements.,1.0
+economic_inequality,Economic inequality,"Unequal distribution of economic resources, income, or wealth.",1.0
+cultural_revival,Cultural revival,Renewed development or public recognition of cultural traditions and practices.,1.0
+cultural_resistance,Cultural resistance,Use of cultural expression to challenge domination or prevailing authority.,1.0
+censorship,Censorship,"Restriction or suppression of expression, information, or artistic production.",1.0
+cultural_assimilation,Cultural assimilation,Adoption of another culture's practices through voluntary or coercive processes.,1.0
+counterculture,Counterculture,Cultural practices and communities that challenge prevailing social norms.,1.0
+civil_rights_mobilization,Civil rights mobilization,Collective action seeking equal civil rights and legal protections.,1.0
+anti_colonial_resistance,Anti-colonial resistance,Collective opposition to colonial domination.,1.0
+labor_mobilization,Labor mobilization,Collective action advancing workers' rights or working conditions.,1.0
+feminist_mobilization,Feminist mobilization,Collective action challenging gender-based inequality.,1.0
+anti_war_mobilization,Anti-war mobilization,Collective opposition to war or military intervention.,1.0
+industrial_technology,Industrial technology,Technological developments associated with industrial production.,1.0
+recording_technology,Recording technology,Technological developments enabling the recording and reproduction of sound.,1.0
+mass_broadcasting,Mass broadcasting,Distribution of media through broadcasting systems to large audiences.,1.0
+digital_transformation,Digital transformation,"Changes in cultural, economic, or social practices associated with digital technologies.",1.0
