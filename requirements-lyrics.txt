@@ -1,0 +1,7 @@
+# Optional lyrical acquisition and semantic analysis.
+-r requirements.txt
+
+duckdb==2.0.1
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.26.0

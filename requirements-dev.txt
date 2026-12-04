@@ -1,3 +1,5 @@
 -r requirements.txt
 pytest>=9.1,<10
 coverage>=7.18,<8
+
+duckdb==2.0.1
