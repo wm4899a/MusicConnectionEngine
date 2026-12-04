@@ -598,3 +598,194 @@ def test_recommendation_artwork_metadata(engine):
     row = engine.compare(1, 2)
 
     assert row["cover_art_url"] is None
+
+
+PAIRWISE_WEIGHT_CONFIGURATIONS = [
+    None,
+    {name: 1 for name in DIMENSIONS},
+    {
+        name: index + 1
+        for index, name in enumerate(DIMENSIONS)
+    },
+    *[{name: 1} for name in DIMENSIONS],
+]
+
+
+@pytest.mark.parametrize(
+    "weights", PAIRWISE_WEIGHT_CONFIGURATIONS
+)
+def test_pairwise_catalog_equivalence(engine, weights):
+
+    for left in engine.album_ids:
+
+        catalog = engine.score_catalog(left, weights)
+
+        for right in engine.album_ids:
+
+            index = engine.indices[right]
+
+            pair = engine.score_pair(
+                left, right, weights
+            )
+
+            for field in (
+                "similarities",
+                "evidence",
+                "observed_strength",
+                "evidence_coverage",
+                "ranking_score",
+                "dimension_contributions",
+                "weighted_evidence",
+            ):
+                np.testing.assert_allclose(
+                    pair[field][0],
+                    catalog[field][index],
+                    atol=1e-7,
+                    rtol=1e-6,
+                    equal_nan=True,
+                    err_msg=f"{left} -> {right}: {field}",
+                )
+
+            np.testing.assert_allclose(
+                pair["normalized_weights"],
+                catalog["normalized_weights"],
+            )
+
+            for field in (
+                "similarity",
+                "coverage",
+                "adjusted_score",
+                "shared_count",
+                "feature_similarity",
+            ):
+                np.testing.assert_allclose(
+                    pair["audio_evidence"][field][0],
+                    catalog["audio_evidence"][field][index],
+                    atol=1e-7,
+                    equal_nan=True,
+                )
+
+
+def assert_equivalent_explanation(actual, expected):
+
+    if isinstance(expected, dict):
+
+        assert actual.keys() == expected.keys()
+
+        for key in expected:
+            assert_equivalent_explanation(
+                actual[key], expected[key]
+            )
+
+    elif isinstance(expected, list):
+
+        assert len(actual) == len(expected)
+
+        for left, right in zip(actual, expected):
+            assert_equivalent_explanation(left, right)
+
+    elif isinstance(expected, (float, np.floating)):
+
+        assert actual == pytest.approx(
+            expected, abs=1e-7, rel=1e-6
+        )
+
+    else:
+        assert actual == expected
+
+
+@pytest.mark.parametrize(
+    "weights", PAIRWISE_WEIGHT_CONFIGURATIONS
+)
+def test_pairwise_explanation_equivalence(engine, weights):
+
+    for left in engine.album_ids:
+
+        catalog = engine.score_catalog(left, weights)
+
+        for right in engine.album_ids:
+
+            original = engine.explain_candidate(
+                left, right, catalog
+            )
+
+            optimized = engine.compare(
+                left, right, weights
+            )
+
+            assert_equivalent_explanation(
+                optimized, original
+            )
+
+
+def test_compare_never_scores_catalog(engine, monkeypatch):
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Pairwise comparison scored entire catalog")
+
+    monkeypatch.setattr(
+        engine, "score_catalog", forbidden
+    )
+
+    monkeypatch.setattr(
+        engine.musical.personnel, "scores", forbidden
+    )
+
+    monkeypatch.setattr(
+        engine.musical.works, "scores", forbidden
+    )
+
+    monkeypatch.setattr(
+        engine.geography, "scores", forbidden
+    )
+
+    monkeypatch.setattr(
+        engine.history, "scores", forbidden
+    )
+
+    result = engine.compare(1, 2)
+
+    assert result["ranking_score"] > 0
+
+
+def test_pairwise_audio_only_uses_two_rows(
+    engine, monkeypatch
+):
+    import ml.unified_album_engine as unified
+
+    original = unified.calculate_audio_evidence
+    shapes = []
+
+    def inspect(matrix, index, scales):
+
+        shapes.append(matrix.shape)
+
+        return original(matrix, index, scales)
+
+    monkeypatch.setattr(
+        unified, "calculate_audio_evidence", inspect
+    )
+
+    engine.compare(1, 2)
+
+    assert len(shapes) == 1
+    assert shapes[0][0] == 2
+
+
+def test_pairwise_unknown_reference(engine):
+
+    with pytest.raises(ValueError, match="Unknown album"):
+        engine.compare(999, 1)
+
+
+def test_pairwise_json_serialization(engine):
+
+    import json
+
+    for left in engine.album_ids:
+        for right in engine.album_ids:
+
+            json.dumps(
+                engine.compare(left, right),
+                allow_nan=False,
+            )

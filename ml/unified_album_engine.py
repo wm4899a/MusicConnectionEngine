@@ -146,6 +146,120 @@ class UnifiedAlbumEngine:
 
 
 
+    @staticmethod
+    def cosine_pair(matrix, available, left, right):
+        """Calculate cosine similarity for one album pair."""
+
+        if not (available[left] and available[right]):
+            return np.nan
+
+        score = (
+            matrix[right] @ matrix[left].T
+        ).toarray()[0, 0]
+
+        return float(np.clip(score, 0.0, 1.0))
+
+    def score_pair(self, album_id, candidate_id, weights=None):
+        """Score one pair without evaluating the entire catalog."""
+
+        if album_id not in self.indices:
+            raise ValueError("Unknown album")
+
+        if candidate_id not in self.indices:
+            raise ValueError("Unknown candidate album")
+
+        left = self.indices[album_id]
+        right = self.indices[candidate_id]
+
+        genre = self.cosine_pair(
+            self.baseline.genre_matrix,
+            self.has_genres,
+            left,
+            right,
+        )
+
+        instrument = self.cosine_pair(
+            self.baseline.instrument_matrix,
+            self.has_instruments,
+            left,
+            right,
+        )
+
+        # Preserve the catalog-derived normalization scales.
+        audio = calculate_audio_evidence(
+            self.sonic.audio_matrix[[left, right]],
+            0,
+            self.sonic.scales,
+        )
+
+        # Retain only the candidate row.
+        audio = {
+            name: values[1:2]
+            for name, values in audio.items()
+        }
+
+        musical = self.musical.compare(
+            album_id, candidate_id
+        )
+
+        geography = self.geography.compare(
+            album_id, candidate_id
+        )
+
+        history = self.history.compare(
+            album_id, candidate_id
+        )
+
+        def similarity(details):
+            value = details["similarity"]
+
+            if value is None:
+                return np.nan
+
+            value = float(value)
+
+            # Correct insignificant rounding at score boundaries.
+            if -1e-12 <= value <= 1 + 1e-12:
+                value = np.clip(value, 0.0, 1.0)
+
+            return value
+
+        similarities = np.array([[
+            genre,
+            instrument,
+            audio["similarity"][0],
+            similarity(musical["personnel"]),
+            similarity(musical["works"]),
+            similarity(geography),
+            similarity(history),
+        ]], dtype=np.float64)
+
+        evidence = np.isfinite(
+            similarities
+        ).astype(np.float64)
+
+        evidence[:, DIMENSIONS.index("audio")] = (
+            audio["coverage"]
+        )
+
+        result = calculate_connection_scores(
+            similarities,
+            evidence,
+            weights=weights,
+        )
+
+        return {
+            **result,
+            "similarities": similarities,
+            "evidence": evidence,
+            "audio_evidence": audio,
+            "pair_details": {
+                "musical": musical,
+                "geography": geography,
+                "history": history,
+            },
+        }
+
     def explain_instruments(self, left_id, right_id):
         """Explain the existing hierarchical instrument cosine."""
 
@@ -198,7 +312,14 @@ class UnifiedAlbumEngine:
 
         return contributions
 
-    def explain_candidate(self, album_id, candidate_id, result):
+    def explain_candidate(
+        self,
+        album_id,
+        candidate_id,
+        result,
+        *,
+        result_index=None,
+    ):
         """Reconstruct a comparison from its calculated evidence."""
 
         from ml.album_sonic_similarity import FEATURES
@@ -206,11 +327,13 @@ class UnifiedAlbumEngine:
         left = self.indices[album_id]
         right = self.indices[candidate_id]
 
+        position = right if result_index is None else result_index
+
         dimensions = {}
 
         for column, name in enumerate(DIMENSIONS):
-            similarity = result["similarities"][right, column]
-            coverage = result["evidence"][right, column]
+            similarity = result["similarities"][position, column]
+            coverage = result["evidence"][position, column]
 
             dimensions[name] = {
                 "similarity": (
@@ -224,17 +347,17 @@ class UnifiedAlbumEngine:
                     result["normalized_weights"][column]
                 ),
                 "ranking_contribution": float(
-                    result["dimension_contributions"][right, column]
+                    result["dimension_contributions"][position, column]
                 ),
             }
 
         audio = result["audio_evidence"]
         audio_contributions = []
 
-        shared_count = int(audio["shared_count"][right])
+        shared_count = int(audio["shared_count"][position])
 
         for column, feature in enumerate(FEATURES):
-            score = audio["feature_similarity"][right, column]
+            score = audio["feature_similarity"][position, column]
 
             if not np.isfinite(score):
                 continue
@@ -267,9 +390,24 @@ class UnifiedAlbumEngine:
                 ),
             })
 
-        musical = self.musical.compare(
-            album_id, candidate_id
-        )
+        pair_details = result.get("pair_details")
+
+        if pair_details is None:
+            musical = self.musical.compare(
+                album_id, candidate_id
+            )
+
+            geography = self.geography.compare(
+                album_id, candidate_id
+            )
+
+            history = self.history.compare(
+                album_id, candidate_id
+            )
+        else:
+            musical = pair_details["musical"]
+            geography = pair_details["geography"]
+            history = pair_details["history"]
 
         dimensions["genre"]["details"] = (
             self.baseline.explain_genres(
@@ -294,15 +432,11 @@ class UnifiedAlbumEngine:
         dimensions["personnel"]["details"] = musical["personnel"]
         dimensions["works"]["details"] = musical["works"]
 
-        dimensions["geography"]["details"] = (
-            self.geography.compare(album_id, candidate_id)
-        )
+        dimensions["geography"]["details"] = geography
 
-        dimensions["history"]["details"] = (
-            self.history.compare(album_id, candidate_id)
-        )
+        dimensions["history"]["details"] = history
 
-        observed = result["observed_strength"][right]
+        observed = result["observed_strength"][position]
 
         row = {
             "reference_album_id": album_id,
@@ -317,10 +451,10 @@ class UnifiedAlbumEngine:
                 else None
             ),
             "evidence_coverage": float(
-                result["evidence_coverage"][right]
+                result["evidence_coverage"][position]
             ),
             "ranking_score": float(
-                result["ranking_score"][right]
+                result["ranking_score"][position]
             ),
             "dimensions": dimensions,
         }
@@ -337,10 +471,15 @@ class UnifiedAlbumEngine:
         if candidate_id not in self.indices:
             raise ValueError("Unknown candidate album")
 
-        result = self.score_catalog(album_id, weights)
+        result = self.score_pair(
+            album_id, candidate_id, weights
+        )
 
         return self.explain_candidate(
-            album_id, candidate_id, result
+            album_id,
+            candidate_id,
+            result,
+            result_index=0,
         )
 
     def recommend(

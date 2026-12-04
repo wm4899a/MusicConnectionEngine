@@ -1,0 +1,42 @@
+{
+  "benchmark_date": "2026-12-04",
+  "catalog_size": 101280,
+  "connection_dimensions": 7,
+  "random_seed": 42,
+  "reference_albums": 12,
+  "comparisons": 24,
+  "candidate_selection": [
+    "highest_scoring_nonself",
+    "random_nonself"
+  ],
+  "engine_load_seconds": 8.518,
+  "original_latency_ms": {
+    "mean": 12.036,
+    "median": 11.694,
+    "p95": 14.713,
+    "maximum": 14.948
+  },
+  "optimized_latency_ms": {
+    "mean": 0.136,
+    "median": 0.124,
+    "p95": 0.214,
+    "maximum": 0.264
+  },
+  "median_pairwise_speedup": 90.40,
+  "mean_latency_reduction_percent": 98.87,
+  "maximum_observed_ranking_error": 0.0,
+  "synthetic_comparison_scenarios": 250,
+  "targeted_tests_passed": 89,
+  "explanation_equivalence_passed": true,
+  "json_serialization_passed": true,
+  "database_modifications": 0,
+  "external_api_requests": 0,
+  "limitations": [
+    "Warm-engine benchmark",
+    "Engine initialization excluded from comparison latency",
+    "Single machine and catalog snapshot",
+    "Limited live comparison sample",
+    "Concurrent lyrical acquisition",
+    "Not an end-to-end HTTP latency benchmark"
+  ]
+}
