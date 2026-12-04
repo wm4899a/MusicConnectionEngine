@@ -8,6 +8,7 @@ from data_pipeline.historical.context_aggregation import (
 def merge_historical_evidence(
     contextual_connections,
     direct_matches,
+    catalog_matches=(),
 ):
     """Consolidate historical evidence by artist and context."""
 
@@ -90,6 +91,37 @@ def merge_historical_evidence(
         if statement_id:
             connection["statement_ids"].add(statement_id)
 
+    # Preserve catalog evidence separately from documented
+    # historical statements and geographical associations.
+    catalog_seen = set()
+
+    for record in catalog_matches:
+
+        if record.get("evidence_type") != "catalog_country_release_overlap":
+            continue
+
+        identity = (
+            record["artist_id"],
+            record["album_id"],
+            record["context_entity_id"],
+            record["context_type"],
+            record["scope_id"],
+            record["release_year"],
+        )
+
+        if identity in catalog_seen:
+            continue
+
+        catalog_seen.add(identity)
+
+        connection = get_connection(record)
+
+        connection.setdefault(
+            "catalog_evidence", []
+        ).append(dict(record))
+
+        connection["has_catalog_evidence"] = True
+
     for connection in connections.values():
 
         connection["has_direct_evidence"] = bool(
@@ -131,6 +163,10 @@ DIRECT_REFERENCE_WEIGHTS = {
 }
 
 
+# Conservative initial heuristic, not a calibrated probability.
+CATALOG_EVIDENCE_WEIGHT = 0.075
+
+
 def calculate_historical_evidence_weight(connection):
     """Return the strongest eligible historical evidence weight."""
 
@@ -167,5 +203,12 @@ def calculate_historical_evidence_weight(connection):
                     0.0,
                 )
             )
+
+    if any(
+        evidence.get("evidence_type")
+        == "catalog_country_release_overlap"
+        for evidence in connection.get("catalog_evidence", [])
+    ):
+        weights.append(CATALOG_EVIDENCE_WEIGHT)
 
     return max(weights)

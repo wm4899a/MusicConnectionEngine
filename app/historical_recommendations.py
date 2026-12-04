@@ -27,6 +27,10 @@ from data_pipeline.historical.direct_evidence import (
 from data_pipeline.historical.evidence import (
     merge_historical_evidence,
 )
+from data_pipeline.historical.catalog_context import (
+    index_country_scopes,
+    match_catalog_album_contexts,
+)
 from ml.historical_features import (
     build_historical_feature_matrix,
     apply_historical_specificity_weights,
@@ -38,7 +42,11 @@ from ml.historical_similarity import (
 from functools import lru_cache
 
 
-def build_historical_model(specificity_strength=1.0):
+def build_historical_model(
+    specificity_strength=1.0,
+    *,
+    include_catalog_evidence=False,
+):
     """Build historical features and preserve supporting evidence."""
 
     with get_connection() as conn:
@@ -51,6 +59,17 @@ def build_historical_model(specificity_strength=1.0):
             """)
 
             artists = dict(cur.fetchall())
+
+            artist_countries = {}
+
+            if include_catalog_evidence:
+                cur.execute("""
+                    SELECT artist_id, country
+                    FROM artists
+                    ORDER BY artist_id
+                """)
+
+                artist_countries = dict(cur.fetchall())
 
             profiles = load_artist_profiles(
                 cur, list(artists)
@@ -85,10 +104,32 @@ def build_historical_model(specificity_strength=1.0):
         for match in matches
     ]
 
-    connections = merge_historical_evidence(
-        contextual,
-        direct,
-    )
+    if include_catalog_evidence:
+
+        country_scopes = index_country_scopes(scopes)
+
+        catalog_matches = [
+            match
+            for artist_id, profile in profiles.items()
+            for match in match_catalog_album_contexts(
+                profile,
+                artist_countries.get(artist_id),
+                country_scopes,
+            )
+        ]
+
+        connections = merge_historical_evidence(
+            contextual,
+            direct,
+            catalog_matches,
+        )
+
+    else:
+
+        connections = merge_historical_evidence(
+            contextual,
+            direct,
+        )
 
     features = build_historical_feature_matrix(
         artists.keys(),
