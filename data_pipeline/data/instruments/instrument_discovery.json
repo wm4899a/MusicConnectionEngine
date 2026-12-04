@@ -1,0 +1,1019 @@
+{
+  "instruments": [
+    {
+      "musicbrainz_id": "9c977091-b27a-4a0e-b54e-b5ab89420e22",
+      "name": "alto saxophone",
+      "instrument_type": "Wind instrument",
+      "description": "The most common member of the saxophone family, it is the alto member."
+    },
+    {
+      "musicbrainz_id": "6505f98c-f698-4406-8bf4-8ca43d05c36f",
+      "name": "bass",
+      "instrument_type": "Other instrument",
+      "description": "Bass is a common but generic credit which refers to more than one instrument, the most common being the bass guitar and the double bass (a.k.a. contrabass, acoustic upright bass, wood bass). Please use the correct instrument if you know which one is intended."
+    },
+    {
+      "musicbrainz_id": "17f9f065-2312-4a24-8309-6f6dd63e2e33",
+      "name": "bass guitar",
+      "instrument_type": "String instrument",
+      "description": "Bass member of the guitar family. For the electric variant use <a href=\"/instrument/0b9d87fa-93fa-4956-8b6a-a419566cc915\">electric bass guitar</a> for the acoustic one, use <a href=\"/instrument/15861569-249d-4b24-8ce4-d0b001b1f978\">acoustic bass guitar</a>."
+    },
+    {
+      "musicbrainz_id": "e659d40f-50b4-4726-b8d5-a3e254e8008b",
+      "name": "bass trombone",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "0db03a60-1142-4b25-ab1b-72027d0dc357",
+      "name": "cello",
+      "instrument_type": "String instrument",
+      "description": "Also know as violoncello (the \"small large viol\"), it is the medium bass member of the modern violin family and a principal member of the symphony orchestra."
+    },
+    {
+      "musicbrainz_id": "43f378cf-b099-46da-8ec3-a39b6f5e5258",
+      "name": "classical guitar",
+      "instrument_type": "String instrument",
+      "description": "Also known as Spanish guitar, it is used in classical, folk and other styles, the strings are nylon or gut."
+    },
+    {
+      "musicbrainz_id": "7bd32b95-416f-4244-a98b-1311ec69c7db",
+      "name": "double bass",
+      "instrument_type": "String instrument",
+      "description": "Known also as contrabass or upright bass, it is the largest and lowest-pitched member of the modern violin family and a principal member of the symphony orchestra."
+    },
+    {
+      "musicbrainz_id": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f",
+      "name": "drum machine",
+      "instrument_type": "Electronic instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "12092505-6ee1-46af-a15a-b5b468b6b155",
+      "name": "drums (drum set)",
+      "instrument_type": "Percussion instrument",
+      "description": "Set of drums developed from the 1930's onward, it is used in Jazz, Swing, Rock and Pop music. It consists of snare drum, tom-toms, hi-hats, cymbals and bass drum."
+    },
+    {
+      "musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "name": "flute",
+      "instrument_type": "Wind instrument",
+      "description": "Reedless aerophone, usually a tube."
+    },
+    {
+      "musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "name": "guitar",
+      "instrument_type": "String instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "95b0c3d2-9606-4ef5-a019-9b7437f3adda",
+      "name": "keyboard",
+      "instrument_type": "Electronic instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32",
+      "name": "mandolin",
+      "instrument_type": "String instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "name": "membranophone",
+      "instrument_type": "Percussion instrument",
+      "description": "Any kind of instrument with membranes, usually variously sized drums."
+    },
+    {
+      "musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "name": "ngɔni",
+      "instrument_type": "String instrument",
+      "description": "A lute from West Africa, made of wood or gourd."
+    },
+    {
+      "musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "name": "oboe",
+      "instrument_type": "Wind instrument",
+      "description": "Oboe (soprano)"
+    },
+    {
+      "musicbrainz_id": "8e9abdf1-0afc-4544-b201-c6fa768d01f4",
+      "name": "percussion",
+      "instrument_type": "Percussion instrument",
+      "description": "Very wide grouping, played by hitting directly aka <a href=\"/instrument/06266b6a-2fb8-4c71-9894-186edbac5dff\">idiophone</a>s and <a href=\"/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221\">membranophone</a>s (from drums to xylophones). Use the closest approximate instrument possible for credits, use percussion with a credit if no better can be found and <a href=\"/doc/How_to_Add_Instruments\">create an instrument ticket</a> if necessary."
+    },
+    {
+      "musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "name": "piano",
+      "instrument_type": "String instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "name": "saxophone",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "name": "snare drum",
+      "instrument_type": "Percussion instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "name": "synthesizer",
+      "instrument_type": "Electronic instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "3b6d0bdc-2e39-424f-81d9-098be2efa707",
+      "name": "talking drum",
+      "instrument_type": "Percussion instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "ef7382cf-d5b4-4923-8b9e-3c482ed84b5e",
+      "name": "tenor saxophone",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "7d86c75c-bccd-4c9d-a73d-4bb443e5110b",
+      "name": "timpani",
+      "instrument_type": "Percussion instrument",
+      "description": "Timpani (Kettle drum)"
+    },
+    {
+      "musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "name": "trombone",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "1c8f9780-2f16-4891-b66d-bb7aa0820dbd",
+      "name": "trumpet",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "e297fcf6-29a7-4673-a15d-a6f54819b2d1",
+      "name": "tuba",
+      "instrument_type": "Wind instrument",
+      "description": null
+    },
+    {
+      "musicbrainz_id": "377e007a-33fe-4825-9bef-136cf5cf581a",
+      "name": "viola",
+      "instrument_type": "String instrument",
+      "description": "It is known by many names, based on the full \"alto de viola da braccio\": \"alto\", \"bratsch (braccio)\", \"viola\", etc. <br /> It is the alto member of the modern violin family and a principal member of the symphony orchestra."
+    },
+    {
+      "musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "name": "violin",
+      "instrument_type": "String instrument",
+      "description": "The most famous member of the violin family, it is actually the \"small viol\". Its register is soprano and it's a principal member of the symphony orchestra."
+    }
+  ],
+  "resolved_relationships": [
+    {
+      "source_musicbrainz_id": "9c977091-b27a-4a0e-b54e-b5ab89420e22",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "e659d40f-50b4-4726-b8d5-a3e254e8008b",
+      "target_musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/f6100277-c7b8-4c8d-aa26-d8cd014b6761"
+    },
+    {
+      "source_musicbrainz_id": "12092505-6ee1-46af-a15a-b5b468b6b155",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "target_musicbrainz_id": "8e9abdf1-0afc-4544-b201-c6fa768d01f4",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    {
+      "source_musicbrainz_id": "ef7382cf-d5b4-4923-8b9e-3c482ed84b5e",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/ef7382cf-d5b4-4923-8b9e-3c482ed84b5e"
+    }
+  ],
+  "external_relationships": [
+    {
+      "source_musicbrainz_id": "15861569-249d-4b24-8ce4-d0b001b1f978",
+      "target_musicbrainz_id": "17f9f065-2312-4a24-8309-6f6dd63e2e33",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    {
+      "source_musicbrainz_id": "0b9d87fa-93fa-4956-8b6a-a419566cc915",
+      "target_musicbrainz_id": "17f9f065-2312-4a24-8309-6f6dd63e2e33",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    {
+      "source_musicbrainz_id": "0db03a60-1142-4b25-ab1b-72027d0dc357",
+      "target_musicbrainz_id": "e1abddc8-4942-4674-a567-6aeb2f2329ea",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/0db03a60-1142-4b25-ab1b-72027d0dc357"
+    },
+    {
+      "source_musicbrainz_id": "5e36c381-11c0-47ec-ac74-df63e9e24af7",
+      "target_musicbrainz_id": "0db03a60-1142-4b25-ab1b-72027d0dc357",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/0db03a60-1142-4b25-ab1b-72027d0dc357"
+    },
+    {
+      "source_musicbrainz_id": "43f378cf-b099-46da-8ec3-a39b6f5e5258",
+      "target_musicbrainz_id": "08450be5-f6d2-46d6-8be0-67087c02162c",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/43f378cf-b099-46da-8ec3-a39b6f5e5258"
+    },
+    {
+      "source_musicbrainz_id": "9483eb06-fd5a-4792-844f-72bc4cb1c0a1",
+      "target_musicbrainz_id": "43f378cf-b099-46da-8ec3-a39b6f5e5258",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/43f378cf-b099-46da-8ec3-a39b6f5e5258"
+    },
+    {
+      "source_musicbrainz_id": "43f378cf-b099-46da-8ec3-a39b6f5e5258",
+      "target_musicbrainz_id": "00beaf8e-a781-431c-8130-7c2871696b7d",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/43f378cf-b099-46da-8ec3-a39b6f5e5258"
+    },
+    {
+      "source_musicbrainz_id": "6ba5268f-766e-48b4-9d23-f378a7559f99",
+      "target_musicbrainz_id": "7bd32b95-416f-4244-a98b-1311ec69c7db",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/7bd32b95-416f-4244-a98b-1311ec69c7db"
+    },
+    {
+      "source_musicbrainz_id": "7bd32b95-416f-4244-a98b-1311ec69c7db",
+      "target_musicbrainz_id": "cb2793f8-cbab-4eec-b54c-b5ee77956caf",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/7bd32b95-416f-4244-a98b-1311ec69c7db"
+    },
+    {
+      "source_musicbrainz_id": "6dbf2716-9556-4324-9c06-a0a985cd8e78",
+      "target_musicbrainz_id": "7bd32b95-416f-4244-a98b-1311ec69c7db",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/7bd32b95-416f-4244-a98b-1311ec69c7db"
+    },
+    {
+      "source_musicbrainz_id": "53174999-953d-482b-9240-23acf2452fc9",
+      "target_musicbrainz_id": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/ce0eed13-58d8-4744-8ad0-b7d6182a2d0f"
+    },
+    {
+      "source_musicbrainz_id": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f",
+      "target_musicbrainz_id": "a51219e5-fc36-4427-93a9-743e616c6f0c",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/ce0eed13-58d8-4744-8ad0-b7d6182a2d0f"
+    },
+    {
+      "source_musicbrainz_id": "174d408c-2e3c-4dd6-aeee-3583ea9b206e",
+      "target_musicbrainz_id": "12092505-6ee1-46af-a15a-b5b468b6b155",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    {
+      "source_musicbrainz_id": "3a4d70ed-7c34-4d50-b6a3-b8ce63a8c234",
+      "target_musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/540280f1-d6cf-46bf-968b-695e99e216d7"
+    },
+    {
+      "source_musicbrainz_id": "218218d4-50fe-431d-bbca-55f4158beae0",
+      "target_musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/540280f1-d6cf-46bf-968b-695e99e216d7"
+    },
+    {
+      "source_musicbrainz_id": "ebc071ab-24b6-4b2f-8981-340f1f76f2bd",
+      "target_musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/540280f1-d6cf-46bf-968b-695e99e216d7"
+    },
+    {
+      "source_musicbrainz_id": "cecb2656-7032-4dc3-8e95-6bb641aba0f4",
+      "target_musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/540280f1-d6cf-46bf-968b-695e99e216d7"
+    },
+    {
+      "source_musicbrainz_id": "540280f1-d6cf-46bf-968b-695e99e216d7",
+      "target_musicbrainz_id": "35df3318-7a89-4601-bccc-4cd27ba062f7",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/540280f1-d6cf-46bf-968b-695e99e216d7"
+    },
+    {
+      "source_musicbrainz_id": "41d2c709-81e2-415c-9456-a0a3d14f48bd",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "921330d6-eb1b-4e59-b4b6-824ebcdb89c2",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "4a5a2a59-f5a8-4dc1-95b8-f3b3fb3cf2b6",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "c0ea0405-ae3f-4851-bf85-277fadff80e2",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "d5cc3c69-218e-449a-b80d-8bd7a61311a1",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "7a3a18d5-2e8b-4826-ae2f-502ab094dde3",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "00beaf8e-a781-431c-8130-7c2871696b7d",
+      "target_musicbrainz_id": "63021302-86cd-4aee-80df-2270d54f4978",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    {
+      "source_musicbrainz_id": "95b0c3d2-9606-4ef5-a019-9b7437f3adda",
+      "target_musicbrainz_id": "75b8297f-d9fe-455d-85cf-d62843f14da5",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    {
+      "source_musicbrainz_id": "3ac17d91-feb7-4c2e-9b74-5aa7c73c8e16",
+      "target_musicbrainz_id": "95b0c3d2-9606-4ef5-a019-9b7437f3adda",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    {
+      "source_musicbrainz_id": "37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32",
+      "target_musicbrainz_id": "e8577662-ebda-404b-8bd8-be8448a5f429",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32"
+    },
+    {
+      "source_musicbrainz_id": "37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32",
+      "target_musicbrainz_id": "6bfa53af-7c17-47d2-9778-f31a4ab5fb91",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32"
+    },
+    {
+      "source_musicbrainz_id": "0dadbeee-4790-4730-9492-965f500c06fb",
+      "target_musicbrainz_id": "37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/37fa9bb5-d5d7-4b0f-aa4d-531339ba9c32"
+    },
+    {
+      "source_musicbrainz_id": "909f7bde-b162-450f-9252-6fb81cc85b9b",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "f7d3dd06-721b-4258-8c5e-cf3b5085b45c",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "1fc7aaea-f808-4f37-9429-a85dd89d1764",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "76c83821-5b2e-41d9-b9c2-cef0dc1ddb77",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "9cb81ffe-8ae9-47c5-8b13-65d54e10be58",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "fdb869b9-cb9e-40d4-a7bf-f44c8d3bbac7",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "af48ce3d-80de-40cb-8cc9-e8acc138d19d",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "b7227963-9456-4b09-98ad-766634ceb51a",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "23a2775f-4bf3-4432-beb2-97be32b9ef50",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "310cb712-c512-419f-9b61-ab77325b6636",
+      "target_musicbrainz_id": "3bccb7eb-cbca-42cd-b0ac-a5e959df7221",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3bccb7eb-cbca-42cd-b0ac-a5e959df7221"
+    },
+    {
+      "source_musicbrainz_id": "6bf88fc7-a235-4d95-a910-a4ce4a4853c6",
+      "target_musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e5951e63-3d8b-4945-8026-cadb726d4ac8"
+    },
+    {
+      "source_musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "target_musicbrainz_id": "1a28f232-38ee-4293-9f4c-e0daed92b926",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e5951e63-3d8b-4945-8026-cadb726d4ac8"
+    },
+    {
+      "source_musicbrainz_id": "463262da-3f12-4175-a78b-f0183946ac12",
+      "target_musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e5951e63-3d8b-4945-8026-cadb726d4ac8"
+    },
+    {
+      "source_musicbrainz_id": "68a64027-1bc3-4057-bd51-165697322aca",
+      "target_musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e5951e63-3d8b-4945-8026-cadb726d4ac8"
+    },
+    {
+      "source_musicbrainz_id": "a11e9091-1182-4d79-90a1-dcaa282e4a98",
+      "target_musicbrainz_id": "e5951e63-3d8b-4945-8026-cadb726d4ac8",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e5951e63-3d8b-4945-8026-cadb726d4ac8"
+    },
+    {
+      "source_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "target_musicbrainz_id": "b4f112c3-d666-47f2-bb85-bae28572ca13",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "target_musicbrainz_id": "ee570715-6ded-4cff-ad7e-feef6a5bca44",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "3590521b-8c97-4f4b-b1bb-5f68d3663d8a",
+      "target_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "ede795b9-6bf8-4cc7-95c9-2bc9c5d5b858",
+      "target_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "d43cf2e2-cc1f-4448-97f6-7d291c8ebc87",
+      "target_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "de947c13-0406-4e70-badb-689d26e7d11d",
+      "target_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "bd57c6a6-616b-4c00-bcde-f0f34e8d6eb0",
+      "target_musicbrainz_id": "1b97909a-6db7-4829-91fd-414338ce28cf",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1b97909a-6db7-4829-91fd-414338ce28cf"
+    },
+    {
+      "source_musicbrainz_id": "6a0a53ab-1e66-45c4-af0d-2ec1e145b84e",
+      "target_musicbrainz_id": "8e9abdf1-0afc-4544-b201-c6fa768d01f4",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    {
+      "source_musicbrainz_id": "06266b6a-2fb8-4c71-9894-186edbac5dff",
+      "target_musicbrainz_id": "8e9abdf1-0afc-4544-b201-c6fa768d01f4",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    {
+      "source_musicbrainz_id": "2fb619eb-c5b3-495a-967a-b747b976a7d9",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "e8694e08-43c7-4658-b39d-bfe8f85d573e",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "b236d895-ffc1-4be0-bdcb-8979ce50c2a5",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "bbd63209-8a4e-46b7-9527-1dd80629a8e0",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "75b8297f-d9fe-455d-85cf-d62843f14da5",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "814b1c15-1f5c-470d-ab8f-5e7615ff8586",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "34be09ba-f2e4-47c7-82b3-c9c43108d510",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "1487a644-3720-4ea9-8e37-3de180b5be85",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "f67af2c0-3952-45e2-826a-63d140ef5c56",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "729287b9-cc0c-4e7f-b40b-60672f6f435b",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "23af87b9-81a5-45ed-9d2e-cf4c64bfd932",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "999dbad8-5d0a-423c-bef2-6e50e7bcb7c7",
+      "target_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "b3eac5f9-7859-4416-ac39-7154e2e8d348",
+      "target_musicbrainz_id": "8f59848c-c7f4-458f-8fc6-d3b7fc252c3f",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    {
+      "source_musicbrainz_id": "6e33958d-741f-4669-955a-5a29a99f72e1",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "4a32d2f2-2ac7-423d-9820-2c0b7ff37f60",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "d3a04358-70f8-4c43-b722-c3cf6cc218ae",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "9447c0af-5569-48f2-b4c5-241105d58c91",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "d069369c-cc96-43c9-bfa7-e2074f8949a6",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "be8d7e28-4f6b-4c0f-b2d0-9694eb4779cc",
+      "target_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "a9ed16cd-b8cb-4256-9c41-93f5f0458c49",
+      "target_musicbrainz_id": "6d46f715-b23f-4a1d-a716-fbce01916329",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/a9ed16cd-b8cb-4256-9c41-93f5f0458c49"
+    },
+    {
+      "source_musicbrainz_id": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "target_musicbrainz_id": "b7227963-9456-4b09-98ad-766634ceb51a",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/947cca7d-74c6-4044-b6cc-71a1180d0b28"
+    },
+    {
+      "source_musicbrainz_id": "2a2dec1a-e7a7-41d6-8b99-316c244a52fd",
+      "target_musicbrainz_id": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/947cca7d-74c6-4044-b6cc-71a1180d0b28"
+    },
+    {
+      "source_musicbrainz_id": "88dad742-e0b7-4ad4-811d-e32b6d2b847d",
+      "target_musicbrainz_id": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/947cca7d-74c6-4044-b6cc-71a1180d0b28"
+    },
+    {
+      "source_musicbrainz_id": "c9af11ea-cb3a-492c-90bb-f4b57637824a",
+      "target_musicbrainz_id": "947cca7d-74c6-4044-b6cc-71a1180d0b28",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/947cca7d-74c6-4044-b6cc-71a1180d0b28"
+    },
+    {
+      "source_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "target_musicbrainz_id": "b975e1d8-8508-436b-a5ac-9c4116fd195d",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "b11361d3-643f-4ccb-bc3b-0ba26f7e01d4",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "target_musicbrainz_id": "fb6f5426-b6ec-4ffa-9bb1-d9fdf9b453ad",
+      "relationship_type": "related_to",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "target_musicbrainz_id": "a51219e5-fc36-4427-93a9-743e616c6f0c",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "6b18e468-2ae1-4b4c-ad1f-5296894e956f",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "4809de55-92ba-4bac-b1b0-a609d2d41d18",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "295ac276-dd44-4d96-96ff-e2ba104ba00c",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "e6571d23-5d79-4216-99d6-06e14e737da1",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "0282b785-f94a-4f7e-b51d-062152ac6700",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "c3cd152f-e04d-4592-8d0b-9f7de44b3551",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "b0f83029-6d38-4f6f-bd30-db44e427f497",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "53174999-953d-482b-9240-23acf2452fc9",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "cd61c818-2937-442d-a12e-a02baefa7848",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "54fc9c17-b16f-4d10-a372-c3f1bb6da70f",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "c10707b4-a612-4002-9fc5-9100daf07d9e",
+      "target_musicbrainz_id": "4a29230c-5ab5-4eff-ac59-4a253f3561a0",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    {
+      "source_musicbrainz_id": "3b6d0bdc-2e39-424f-81d9-098be2efa707",
+      "target_musicbrainz_id": "76c83821-5b2e-41d9-b9c2-cef0dc1ddb77",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/3b6d0bdc-2e39-424f-81d9-098be2efa707"
+    },
+    {
+      "source_musicbrainz_id": "7d86c75c-bccd-4c9d-a73d-4bb443e5110b",
+      "target_musicbrainz_id": "1fc7aaea-f808-4f37-9429-a85dd89d1764",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/7d86c75c-bccd-4c9d-a73d-4bb443e5110b"
+    },
+    {
+      "source_musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "target_musicbrainz_id": "0d012882-abbf-4c93-8fa8-494a192dcca0",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/f6100277-c7b8-4c8d-aa26-d8cd014b6761"
+    },
+    {
+      "source_musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "target_musicbrainz_id": "4a5da835-0f0d-4010-b013-76d0a48f8578",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/f6100277-c7b8-4c8d-aa26-d8cd014b6761"
+    },
+    {
+      "source_musicbrainz_id": "fe2e16fc-81b7-44e7-a96a-c3afac308a04",
+      "target_musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/f6100277-c7b8-4c8d-aa26-d8cd014b6761"
+    },
+    {
+      "source_musicbrainz_id": "35e94803-4462-407a-8a01-3e474a45aaaf",
+      "target_musicbrainz_id": "f6100277-c7b8-4c8d-aa26-d8cd014b6761",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/f6100277-c7b8-4c8d-aa26-d8cd014b6761"
+    },
+    {
+      "source_musicbrainz_id": "53c2545b-6430-4185-a106-42c0fa6a3a64",
+      "target_musicbrainz_id": "1c8f9780-2f16-4891-b66d-bb7aa0820dbd",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1c8f9780-2f16-4891-b66d-bb7aa0820dbd"
+    },
+    {
+      "source_musicbrainz_id": "1c8f9780-2f16-4891-b66d-bb7aa0820dbd",
+      "target_musicbrainz_id": "d2f041b9-b6a6-4973-badd-1b07a37192c9",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/1c8f9780-2f16-4891-b66d-bb7aa0820dbd"
+    },
+    {
+      "source_musicbrainz_id": "53e090c3-4376-470f-be04-09483324b668",
+      "target_musicbrainz_id": "e297fcf6-29a7-4673-a15d-a6f54819b2d1",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e297fcf6-29a7-4673-a15d-a6f54819b2d1"
+    },
+    {
+      "source_musicbrainz_id": "0d19007b-a5b9-4121-8717-291ba0ecd9b2",
+      "target_musicbrainz_id": "e297fcf6-29a7-4673-a15d-a6f54819b2d1",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e297fcf6-29a7-4673-a15d-a6f54819b2d1"
+    },
+    {
+      "source_musicbrainz_id": "e297fcf6-29a7-4673-a15d-a6f54819b2d1",
+      "target_musicbrainz_id": "d2f041b9-b6a6-4973-badd-1b07a37192c9",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/e297fcf6-29a7-4673-a15d-a6f54819b2d1"
+    },
+    {
+      "source_musicbrainz_id": "2fe389f3-e357-4df8-9fe7-604aa6f50c01",
+      "target_musicbrainz_id": "377e007a-33fe-4825-9bef-136cf5cf581a",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/377e007a-33fe-4825-9bef-136cf5cf581a"
+    },
+    {
+      "source_musicbrainz_id": "67cf878f-d93d-42e8-bf31-e6e51f154bf6",
+      "target_musicbrainz_id": "377e007a-33fe-4825-9bef-136cf5cf581a",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/377e007a-33fe-4825-9bef-136cf5cf581a"
+    },
+    {
+      "source_musicbrainz_id": "8be32b8c-7845-4b6f-94dd-ff4d83169c26",
+      "target_musicbrainz_id": "377e007a-33fe-4825-9bef-136cf5cf581a",
+      "relationship_type": "subtype_of",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/377e007a-33fe-4825-9bef-136cf5cf581a"
+    },
+    {
+      "source_musicbrainz_id": "72ef1be2-d348-4d95-ad39-ff00a4636bd6",
+      "target_musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    {
+      "source_musicbrainz_id": "837c7244-ece8-47ff-b215-78f4aa4f227d",
+      "target_musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    {
+      "source_musicbrainz_id": "ba6af31f-8b2f-4c5e-903e-882f88f6d3a6",
+      "target_musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    {
+      "source_musicbrainz_id": "5f4d4cf9-40fb-494d-8266-747b0289a84d",
+      "target_musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    {
+      "source_musicbrainz_id": "c7a69b51-7105-4d4c-ab4a-ec118e24d1f0",
+      "target_musicbrainz_id": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+      "relationship_type": "derived_from",
+      "source_name": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/instrument/089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    }
+  ],
+  "excluded_qualifiers": [
+    {
+      "musicbrainz_id": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f",
+      "name": "additional"
+    },
+    {
+      "musicbrainz_id": "63daa0d3-9b63-4434-acff-4977c07808ca",
+      "name": "solo"
+    }
+  ],
+  "unresolved_candidates": []
+}

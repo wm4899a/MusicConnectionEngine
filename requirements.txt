@@ -1,2 +1,7 @@
 requests
 psycopg[binary]
+numpy
+scikit-learn
+scipy
+pandas
+Flask

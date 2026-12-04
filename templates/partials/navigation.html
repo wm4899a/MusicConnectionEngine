@@ -1,0 +1,53 @@
+<aside class="sidebar shop-sidebar">
+
+    <div class="sidebar-brand">
+        <a class="brand-title catalog-brand"
+           href="{{ url_for('explore.home') }}">
+            <span class="shop-mark" aria-hidden="true"></span>
+            <span>Music<br>Connection<br>Engine</span>
+        </a>
+        <p class="shop-tagline">A record of the world.</p>
+    </div>
+
+    <nav class="sidebar-navigation"
+         aria-label="Music exploration">
+
+        <a href="{{ url_for('explore.home') }}" class="shop-legacy-link">← Record shop</a>
+        <a href="{{ url_for('explore.atlas') }}" class="shop-legacy-link">Musical Atlas</a>
+        <a href="{{ url_for('explore.crates') }}" class="shop-legacy-link">My Crates</a>
+
+        <button id="network-mode"
+                class="active"
+                type="button"
+                aria-pressed="true">
+            Artist Network
+        </button>
+
+        <button id="path-mode"
+                type="button"
+                aria-pressed="false">
+            Find Connection
+        </button>
+
+        <button id="geography-mode"
+                type="button"
+                aria-pressed="false">
+            Musical Geography
+        </button>
+
+        <button id="history-mode"
+                type="button"
+                aria-pressed="false">
+            Historical Explorer
+        </button>
+
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>
+            Exploring music through documented relationships,
+            cultural history, and computational analysis.
+        </p>
+    </div>
+
+</aside>

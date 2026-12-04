@@ -1,0 +1,80 @@
+<section class="panel" id="record-lineage">
+    <p class="catalog-eyebrow">Musical archaeology</p>
+    <h2>Follow the musical lineage</h2>
+
+    <p>
+        Explore documented connections between recordings
+        and compositions associated with this album.
+    </p>
+
+    {% for kind, heading, description in [
+        (
+            'recording',
+            'Recording connections',
+            'Samples, remixes and other documented recording relationships.'
+        ),
+        (
+            'work',
+            'Composition connections',
+            'Arrangements, alternate versions and related musical works.'
+        )
+    ] %}
+
+        <h3>{{ heading }}</h3>
+        <p class="note">{{ description }}</p>
+
+        {% for edge in lineage|default([])
+            if edge.entity_type == kind %}
+
+            <div class="shop-lineage-row">
+
+                <div>
+                    <a href="https://musicbrainz.org/{{ kind }}/{{ edge.entity0_mbid }}"
+                       rel="noopener noreferrer">
+                        {{ edge.title0 }}
+                    </a>
+
+                    {% if edge.entity0_on_album %}
+                        <small>Associated with this album</small>
+                    {% endif %}
+                </div>
+
+                <span>{{ edge.relationship_type }} →</span>
+
+                <div>
+                    <a href="https://musicbrainz.org/{{ kind }}/{{ edge.entity1_mbid }}"
+                       rel="noopener noreferrer">
+                        {{ edge.title1 }}
+                    </a>
+
+                    {% if edge.entity1_on_album %}
+                        <small>Associated with this album</small>
+                    {% endif %}
+                </div>
+
+                <small>
+                    Source: MusicBrainz ·
+                    Relationship {{ edge.source_relationship_id }}
+                </small>
+
+            </div>
+
+        {% else %}
+            <p class="note">
+                No documented {{ kind }} relationships
+                available in the current archive.
+            </p>
+        {% endfor %}
+
+    {% endfor %}
+
+    <p class="note">
+        Arrows follow MusicBrainz source endpoint order,
+        not chronological order. Up to 30 relationships
+        per entity type are displayed.
+        External recordings and compositions may not
+        belong to our local catalog.
+        These are documented relationships, not
+        inferred similarity scores.
+    </p>
+</section>

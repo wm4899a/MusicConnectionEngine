@@ -1,0 +1,68 @@
+<section class="panel" id="sonic-catalog"
+         data-url="{{ url_for('unified_connections.recommendations', album_id=album.album_id) }}"
+         data-album-prefix="{{ url_for('explore.albums') }}/">
+
+    <p class="catalog-eyebrow">Keep digging</p>
+    <h2>Where to go from here</h2>
+
+    <p>Follow the sounds, musicians, compositions, places
+       and stories that connect this record to others.</p>
+
+    <div class="catalog-actions">
+        <label>
+            Discovery style
+            <select id="connection-mode">
+                <option value="">Closest connections</option>
+                <option value="2" selected>Balanced discovery</option>
+                <option value="1">Broad discovery</option>
+            </select>
+        </label>
+
+        <label>
+            Show
+            <select id="connection-limit">
+                <option value="5">5 albums</option>
+                <option value="10" selected>10 albums</option>
+            </select>
+        </label>
+
+        <label>
+            <input type="checkbox" id="other-artists" checked>
+            Exclude shared credited artists
+        </label>
+    </div>
+
+    <p class="note" id="connection-mode-description">
+        Discover more artists, with up to two records per credited artist.
+    </p>
+
+    <p id="sonic-status" role="status" aria-live="polite">
+        Finding connected records…
+    </p>
+
+    <div id="sonic-results" class="catalog-list"></div>
+
+    <details>
+        <summary>How are these connections calculated?</summary>
+        <p>
+            Seven dimensions contribute to the connection score:
+            genre, instrumentation, audio, personnel, composition,
+            geography and historical context.
+        </p>
+        <p>
+            Evidence coverage describes how much of the requested
+            comparison is supported by available metadata.
+            Missing evidence is not proof of dissimilarity.
+            Connection scores are not probabilities.
+        </p>
+    </details>
+
+    <div class="catalog-actions">
+        <a class="shop-button shop-button-outline"
+           href="{{ url_for('explore.lab', album_id=album.album_id) }}">
+            Experiment in the Connection Lab →
+        </a>
+    </div>
+
+    <noscript>Enable JavaScript to explore related albums.</noscript>
+</section>

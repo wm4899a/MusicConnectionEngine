@@ -1,0 +1,37 @@
+<section class="controls">
+<form id="artist-search-form" class="search-form">
+        <input
+            type="text"
+            id="artist-search"
+            placeholder="Enter artist name"
+            value="Brian Eno"
+            required
+        >
+
+        <button type="submit">Search Artist</button>
+    </form>
+
+    <form id="path-search-form" class="search-form" hidden>
+        <input
+            type="text"
+            id="start-artist"
+            placeholder="Starting artist"
+            value="Goldie & the Gingerbreads"
+            required
+        >
+
+        <input
+            type="text"
+            id="target-artist"
+            placeholder="Destination artist"
+            value="Ten Wheel Drive"
+            required
+        >
+
+        <button type="submit">Find Connection</button>
+    </form>
+
+    <p id="status" role="status" aria-live="polite">
+        Ready to explore.
+    </p>
+</section>

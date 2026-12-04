@@ -1,0 +1,264 @@
+/**
+ * Explorer-specific styles.
+ * Network, artist profiles, albums, geography, and history.
+ */
+
+/* Artist network */
+
+#graph {
+    width: 100%;
+    overflow: hidden;
+}
+
+#graph svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#relationship-text {
+    margin-bottom: 0;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+/* Artist profiles */
+
+#profile-details {
+    margin-bottom: var(--space-5);
+}
+
+#profile-details p {
+    margin-bottom: var(--space-2);
+    font-size: var(--font-size-sm);
+    overflow-wrap: anywhere;
+}
+
+#profile-albums {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-4);
+}
+
+/* Album details */
+.album-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-6);
+}
+
+.album-information {
+    min-width: 0;
+}
+
+.album-information #album-metadata {
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .album-overview {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+}
+
+#album-details {
+    scroll-margin-top: var(--space-5);
+}
+
+#album-metadata {
+    margin: var(--space-4) 0;
+}
+
+#album-metadata p {
+    margin-bottom: var(--space-2);
+    font-size: var(--font-size-sm);
+}
+
+#album-artists,
+#album-genres {
+    margin-bottom: var(--space-5);
+}
+
+.album-artwork {
+    max-width: 260px;
+    margin-bottom: var(--space-4);
+}
+
+#album-cover,
+.album-cover-placeholder {
+    width: 100%;
+    aspect-ratio: 1;
+
+    background: var(--color-surface-muted);
+    border-radius: var(--radius-md);
+}
+
+#album-cover {
+    object-fit: cover;
+}
+
+.album-cover-placeholder {
+    display: grid;
+    place-items: center;
+
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+#album-artwork-source {
+    display: inline-block;
+    margin-top: var(--space-2);
+    font-size: var(--font-size-xs);
+}
+
+/* Album recommendations */
+
+#album-recommendations {
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+}
+
+.recommendation-description {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+#recommendation-results {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 340px), 1fr)
+    );
+
+    align-items: start;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+}
+
+.recommendation-card {
+    padding: var(--space-4);
+
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.recommendation-header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+}
+
+.recommendation-artwork {
+    flex: 0 0 84px;
+    width: 84px;
+    border-radius: var(--radius-sm);
+}
+
+.recommendation-artwork .artwork-placeholder {
+    padding: var(--space-1);
+}
+
+.recommendation-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.recommendation-score {
+    flex-shrink: 0;
+
+    padding: var(--space-1) var(--space-2);
+
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+
+    border-radius: var(--radius-sm);
+
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.recommendation-explanation {
+    margin-top: var(--space-3);
+    font-size: var(--font-size-sm);
+}
+
+.recommendation-explanation summary {
+    color: var(--color-text-muted);
+    cursor: pointer;
+}
+
+.recommendation-explanation ul {
+    margin-top: var(--space-3);
+}
+
+.explanation-sources {
+    margin: var(--space-2) 0 var(--space-3);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+.explanation-sources p {
+    margin-bottom: var(--space-1);
+}
+
+/* Musical geography */
+
+#geography-map {
+    width: 100%;
+    margin: var(--space-4) 0;
+}
+
+#geography-map svg {
+    display: block;
+    height: auto;
+}
+
+#country-details {
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+}
+
+#country-artist-list {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(min(100%, 200px), 1fr)
+    );
+
+    gap: var(--space-2) var(--space-4);
+
+    list-style: none;
+    padding: 0;
+}
+
+/* Historical explorer */
+
+#history-results,
+#history-comparison-results {
+    margin-top: var(--space-5);
+}
+
+#history-results section,
+#history-comparison-results section {
+    margin-top: var(--space-3);
+    padding: var(--space-4);
+
+    background: var(--color-surface-muted);
+    border-radius: var(--radius-md);
+}
+
+#history-results h4,
+#history-comparison-results h4 {
+    margin-bottom: var(--space-2);
+}
+
+#history-comparison {
+    margin-top: var(--space-6);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+}

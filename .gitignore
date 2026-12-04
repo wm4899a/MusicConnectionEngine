@@ -27,3 +27,30 @@ htmlcov/
 
 # Archived verification reports
 data_pipeline/archive/
+
+# Generated application and import logs
+*.log
+
+# Local database backups
+/backups/
+
+# Wikidata import progress
+/data_pipeline/data/artists/artist_fact_checkpoint.json
+/data_pipeline/data/artists/artist_fact_checkpoint.tmp
+
+# Local data pipeline backups
+/data_pipeline/data/**/*.bak
+
+# Generated ingestion checkpoints
+/data_pipeline/data/albums/album_enrichment_checkpoint.json
+/data_pipeline/data/genres/relationship_discovery_checkpoint.json
+
+# Raw audio evaluation assets
+/data_pipeline/data/audio/evaluation/*
+!/data_pipeline/data/audio/evaluation/.gitignore
+!/data_pipeline/data/audio/evaluation/manifest.csv
+# Generated enrichment artifacts
+/logs/
+/data_pipeline/data/albums/bulk_metadata_import_report.csv
+/data_pipeline/data/albums/bulk_credits_report.csv
+/data_pipeline/data/albums/metadata_pilot_raw/

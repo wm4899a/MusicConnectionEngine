@@ -1,0 +1,21 @@
+{% macro album_cards(items) %}
+<div class="album-grid">
+{% for item in items %}
+<a class="album-card catalog-album" href="{{ url_for('explore.album', album_id=item.album_id) }}">
+  <div class="catalog-cover">{% if item.cover_art_url %}<img src="{{ item.cover_art_url }}" alt="" loading="lazy" decoding="async">{% endif %}<span>Album artwork</span></div>
+  <div class="album-card-content"><div class="album-card-title">{{ item.title }}</div>
+    {% set display_year = item.release_year|default(none) %}
+  {% if not display_year and item.release_date %}
+      {% set display_year = (item.release_date|string)[:4] %}
+  {% endif %}
+
+  <p class="album-card-metadata">
+      {{ item.artist_names or '' }}
+      {% if item.artist_names %} · {% endif %}
+      {{ display_year or 'Date unknown' }}
+  </p>
+  </div>
+</a>
+{% else %}<p class="note">No albums found.</p>{% endfor %}
+</div>
+{% endmacro %}
