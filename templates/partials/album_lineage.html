@@ -7,6 +7,37 @@
         and compositions associated with this album.
     </p>
 
+    {% if lineage %}
+    <fieldset class="lineage-filters" hidden>
+        <legend>Filter musical relationships</legend>
+
+        <div class="lineage-filter-options">
+            {% for group in lineage|groupby('relationship_type') %}
+            <label>
+                <input type="checkbox"
+                       data-lineage-filter
+                       value="{{ group.grouper }}"
+                       checked>
+                {{ group.grouper|capitalize }}
+                ({{ group.list|length }})
+            </label>
+            {% endfor %}
+        </div>
+
+        <div class="catalog-actions">
+            <button type="button" data-lineage-select-all>
+                Select all
+            </button>
+            <button type="button" data-lineage-clear>
+                Clear
+            </button>
+        </div>
+
+        <p class="note" data-lineage-status
+           role="status"></p>
+    </fieldset>
+    {% endif %}
+
     {% for kind, heading, description in [
         (
             'recording',
@@ -26,7 +57,8 @@
         {% for edge in lineage|default([])
             if edge.entity_type == kind %}
 
-            <div class="shop-lineage-row">
+            <div class="shop-lineage-row"
+                 data-lineage-type="{{ edge.relationship_type }}">
 
                 <div>
                     <a href="https://musicbrainz.org/{{ kind }}/{{ edge.entity0_mbid }}"
@@ -71,10 +103,14 @@
     <p class="note">
         Arrows follow MusicBrainz source endpoint order,
         not chronological order. Up to 30 relationships
-        per entity type are displayed.
+        per relationship and entity type are displayed.
         External recordings and compositions may not
         belong to our local catalog.
         These are documented relationships, not
         inferred similarity scores.
     </p>
 </section>
+
+<script defer src="{{ url_for(
+    'static', filename='js/album_lineage.js'
+) }}"></script>

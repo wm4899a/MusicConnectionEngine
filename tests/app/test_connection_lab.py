@@ -40,7 +40,7 @@ def test_lab_initial_page(client):
 
     assert response.status_code == 200
     assert b"Connection Lab" in response.data
-    assert b"Start with a record" in response.data
+    assert b"Choose your first record" in response.data
     assert b'id="lab-reference"' not in response.data
 
 

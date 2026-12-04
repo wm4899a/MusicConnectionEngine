@@ -1,0 +1,30 @@
+{% set deceased_artists = album.artists
+    |selectattr('release_timing', 'defined')
+    |selectattr('release_timing', 'equalto', 'after_death')
+    |list %}
+
+{% if deceased_artists %}
+<div class="release-context">
+
+    <strong>Release context</strong>
+
+    <ul>
+        {% for artist in deceased_artists %}
+        <li>
+            Released after the death of
+            <a href="{{ url_for('explore.artist', artist_id=artist.artist_id) }}">
+                {{ artist.name }}
+            </a>
+            ({{ artist.death_date_raw }}).
+        </li>
+        {% endfor %}
+    </ul>
+
+    <p class="note">
+        Source: MusicBrainz.
+        This describes release timing, not necessarily when
+        the music was recorded or first performed.
+    </p>
+
+</div>
+{% endif %}

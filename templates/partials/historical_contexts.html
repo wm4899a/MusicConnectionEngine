@@ -19,14 +19,55 @@
 
     {% else %}
 
+        <form method="get"
+              action="{{ url_for('explore.history_contexts') }}">
+
+            <fieldset class="lineage-filters">
+                <legend>Filter historical contexts</legend>
+
+                <div class="lineage-filter-options">
+                    {% for option in context_type_options %}
+                    <label>
+                        <input type="checkbox"
+                               name="context_type"
+                               value="{{ option.key }}"
+                               {% if option.key in selected_types %}checked{% endif %}>
+                        {{ option.label }} ({{ option.count }})
+                    </label>
+                    {% endfor %}
+                </div>
+
+                <div class="catalog-actions">
+                    <button type="submit">Apply filters</button>
+
+                    <a href="{{ url_for('explore.history_contexts') }}">
+                        Clear filters
+                    </a>
+                </div>
+            </fieldset>
+
+        </form>
+
+        <p class="note">
+            Showing {{ contexts|length }} historical contexts.
+        </p>
+
         <div class="catalog-list">
 
             {% for context in contexts %}
 
                 <a class="catalog-row"
-                   href="{{ url_for('explore.history_contexts', context_id=context.context_entity_id) }}#historical-artists">
+                   href="{{ url_for('explore.history_contexts', context_id=context.context_entity_id, context_type=selected_types|default([])) }}#historical-artists">
 
                     <strong>{{ context.context_label }}</strong>
+
+                    <div class="catalog-chips">
+                        {% for kind in context.context_types|default([]) %}
+                        <span>{{ context_type_labels[kind] }}</span>
+                        {% else %}
+                        <span>Unclassified context</span>
+                        {% endfor %}
+                    </div>
 
                     <span>
                         {{ context.artist_count }} associated artists
@@ -38,7 +79,7 @@
 
             {% else %}
 
-                <p>No approved historical associations available.</p>
+                <p>No approved historical associations match this selection.</p>
 
             {% endfor %}
 

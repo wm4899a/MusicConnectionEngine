@@ -128,3 +128,25 @@ def test_invalid_recording_page_id():
         assert client.get(
             "/explore/recordings/9223372036854775808"
         ).status_code == 404
+
+
+def test_recording_has_catalog_navigation(monkeypatch, recording):
+
+    monkeypatch.setattr(
+        "app.main.get_recording_details",
+        lambda rid: recording,
+    )
+
+    with app.test_client() as client:
+
+        response = client.get("/explore/recordings/85137")
+        html = response.get_data(as_text=True)
+
+        assert response.status_code == 200
+        assert 'class="app-shell catalog-shell"' in html
+        assert 'class="sidebar shop-sidebar"' in html
+        assert 'aria-label="Music exploration"' in html
+        assert "Connection Lab" in html
+        assert "My Crates" in html
+        assert "css/catalog.css" in html
+        assert html.count('id="shop-main"') == 1

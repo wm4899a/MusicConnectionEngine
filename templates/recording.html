@@ -6,7 +6,15 @@
 
 {% block content %}
 
-<main id="shop-main" class="recording-page">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/catalog.css') }}">
+
+{% set page_type = 'recording' %}
+
+<div class="app-shell catalog-shell">
+
+{% include "partials/catalog_navigation.html" %}
+
+<main id="shop-main" class="workspace content-stack recording-page">
 
     <nav class="recording-navigation" aria-label="Recording navigation">
         <a href="/explore">Explore the catalog</a>
@@ -127,5 +135,6 @@
     </section>
 
 </main>
+</div>
 
 {% endblock %}

@@ -51,3 +51,36 @@ def test_empty_lineage():
     assert "No documented recording relationships" in html
     assert "No documented work relationships" in html
     assert "https://musicbrainz.org/" not in html
+
+
+def test_lineage_relationship_filters():
+    edges = [
+        {
+            "entity_type": "recording",
+            "relationship_type": relationship,
+            "entity0_mbid": "source-id",
+            "entity1_mbid": "target-id",
+            "title0": "Source recording",
+            "title1": "Target recording",
+            "source_relationship_id": index,
+            "entity0_on_album": True,
+            "entity1_on_album": False,
+        }
+        for index, relationship in enumerate(
+            ["samples material", "remix", "remix"], 1
+        )
+    ]
+
+    with app.test_request_context():
+        html = render_template(
+            "partials/album_lineage.html",
+            lineage=edges,
+        )
+
+    assert html.count("data-lineage-filter") == 2
+    assert 'value="samples material"' in html
+    assert 'value="remix"' in html
+    assert html.count('data-lineage-type="remix"') == 2
+    assert "data-lineage-select-all" in html
+    assert "data-lineage-clear" in html
+    assert "js/album_lineage.js" in html

@@ -9,7 +9,17 @@ from app.historical_recommendations import browse_historical_contexts
 
 
 @pytest.fixture
-def model():
+def model(monkeypatch):
+    monkeypatch.setattr(
+        "app.explore.query_rows",
+        lambda query, params=(): [
+            {
+                "entity_id": 10,
+                "context_type": "social_movement",
+            }
+        ],
+    )
+
     return {
         "artists": {
             1: "Artist A",
@@ -104,3 +114,56 @@ def test_empty_context_catalog():
         "artists": {},
         "evidence_index": {},
     }) == []
+
+
+def test_historical_context_type_match(model):
+    with patch(
+        "app.historical_recommendations.load_historical_model",
+        return_value=model,
+    ), app.test_client() as client:
+        response = client.get(
+            "/explore/history/contexts?context_type=social_movement"
+        )
+
+    assert response.status_code == 200
+    assert b"Example Movement" in response.data
+
+
+def test_historical_context_type_exclusion(model):
+    with patch(
+        "app.historical_recommendations.load_historical_model",
+        return_value=model,
+    ), app.test_client() as client:
+        response = client.get(
+            "/explore/history/contexts?context_type=musical_event"
+        )
+
+    assert response.status_code == 200
+    assert b"Example Movement" not in response.data
+
+
+def test_multiple_context_types(model):
+    with patch(
+        "app.historical_recommendations.load_historical_model",
+        return_value=model,
+    ), app.test_client() as client:
+        response = client.get(
+            "/explore/history/contexts"
+            "?context_type=musical_event"
+            "&context_type=social_movement"
+        )
+
+    assert response.status_code == 200
+    assert b"Example Movement" in response.data
+
+
+def test_invalid_context_type():
+    with patch(
+        "app.historical_recommendations.load_historical_model"
+    ) as loader, app.test_client() as client:
+        response = client.get(
+            "/explore/history/contexts?context_type=invalid"
+        )
+
+    assert response.status_code == 400
+    loader.assert_not_called()

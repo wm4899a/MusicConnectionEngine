@@ -9,9 +9,26 @@
 </header>
 
 <section class="panel" id="lab-search">
-    <h2>Start with a record</h2>
+    <h2>
+        {% if reference %}
+            Find a second record to compare
+        {% else %}
+            Choose your first record
+        {% endif %}
+    </h2>
 
-    <p>Search by album title or credited artist.</p>
+    {% if reference %}
+        <p>
+            Your reference is <strong>{{ reference.title }}</strong>.
+            Search for another album to compare them directly.
+        </p>
+    {% else %}
+        <p>
+            Search by album title or credited artist.
+            Choose a reference record to discover connections
+            or compare it with another album.
+        </p>
+    {% endif %}
 
     <form method="get"
           action="{{ url_for('explore.lab') }}"
@@ -23,12 +40,21 @@
         {% endif %}
 
         <input name="q" value="{{ q }}"
-               aria-label="Find a reference album"
+               aria-label="Find an album"
                placeholder="Album title or artist"
                required>
 
         <button>Find records</button>
+        {% if reference %}
+        <a href="{{ url_for('explore.lab', album_id=reference.album_id) }}">
+            Clear search
+        </a>
+        <a href="{{ url_for('explore.lab') }}">
+            Start over
+        </a>
+    {% else %}
         <a href="{{ url_for('explore.lab') }}">Clear</a>
+    {% endif %}
     </form>
 
     {% if q %}

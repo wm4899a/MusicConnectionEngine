@@ -1,0 +1,88 @@
+{% macro render_branch(node, root=false) %}
+    <li class="genre-tree-node">
+
+        {% if node.children %}
+            <details {% if root %}open{% endif %}>
+                <summary>
+                    <strong>{{ node.name }}</strong>
+                    <small>({{ node.children|length }} shown)</small>
+                </summary>
+
+                <a href="{{ url_for('explore.genre', genre_id=node.genre_id) }}">
+                    Explore {{ node.name }} →
+                </a>
+
+                <ul>
+                    {% for child in node.children %}
+                        {{ render_branch(child) }}
+                    {% endfor %}
+                </ul>
+            </details>
+        {% else %}
+            <a href="{{ url_for('explore.genre', genre_id=node.genre_id) }}">
+                {{ node.name }}
+            </a>
+        {% endif %}
+
+        {% if node.cycle %}
+            <small class="note">Circular relationship — branch stopped.</small>
+        {% elif node.truncated %}
+            <small class="note">Explore this genre to see further branches.</small>
+        {% endif %}
+
+    </li>
+{% endmacro %}
+
+{% if parent_tree is defined and subgenre_tree is defined %}
+<section class="panel" id="genre-family-tree">
+
+    <p class="catalog-eyebrow">Musical families</p>
+    <h2>Explore the genre family tree</h2>
+
+    <p>
+        Trace broader musical families and discover more
+        specialized styles through documented genre relationships.
+    </p>
+
+    <div class="genre-family-grid">
+
+        <div>
+            <h3>Parent genres</h3>
+
+            {% if parent_tree.children %}
+                <ul class="genre-tree">
+                    {{ render_branch(parent_tree, true) }}
+                </ul>
+            {% else %}
+                <p class="note">No documented parent genres.</p>
+            {% endif %}
+        </div>
+
+        <div>
+            <h3>Subgenres</h3>
+
+            {% if subgenre_tree.children %}
+                <ul class="genre-tree">
+                    {{ render_branch(subgenre_tree, true) }}
+                </ul>
+            {% else %}
+                <p class="note">No documented subgenres.</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+    <p class="note">
+        Genres may belong to multiple musical families.
+        This hierarchy shows documented classifications,
+        not a chronological history of musical invention.
+        Up to three generations and 150 branch entries
+        are included in each direction.
+    </p>
+
+    <a href="#genre-network">
+        Explore influences and fusions in the genre network →
+    </a>
+
+</section>
+{% endif %}

@@ -844,3 +844,90 @@ body {
         width: calc(100% - 24px);
     }
 }
+
+/* Musical lineage filters */
+
+.lineage-filters {
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+}
+
+.lineage-filters legend {
+    padding: 0 .5rem;
+    font-weight: 600;
+}
+
+.lineage-filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.lineage-filter-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    cursor: pointer;
+}
+
+#record-lineage [hidden] {
+    display: none !important;
+}
+
+/* Genre family trees */
+
+.genre-family-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 1.25rem 0;
+}
+
+.genre-tree,
+.genre-tree ul {
+    list-style: none;
+    margin: .5rem 0;
+    padding-left: 1rem;
+    border-left: 1px solid #899b79;
+}
+
+.genre-tree-node {
+    margin: .65rem 0;
+    overflow-wrap: anywhere;
+}
+
+.genre-tree-node summary {
+    cursor: pointer;
+    padding: .35rem 0;
+}
+
+.genre-tree-node small {
+    display: inline-block;
+    font-size: .8rem;
+}
+
+@media (max-width: 760px) {
+    .genre-family-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Historical release context */
+
+.release-context {
+    border-left: 3px solid #899b79;
+    padding: .75rem 1rem;
+    margin: 1rem 0;
+}
+
+.release-context ul {
+    padding-left: 1.25rem;
+    margin: .5rem 0;
+}
+
+.release-context .note {
+    margin-bottom: 0;
+}

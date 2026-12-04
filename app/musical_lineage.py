@@ -60,7 +60,7 @@ def get_album_lineage(album_id, fetch_rows, limit_per_type=30):
             SELECT
                 e.*,
                 ROW_NUMBER() OVER (
-                    PARTITION BY e.entity_type
+                    PARTITION BY e.entity_type, e.relationship_type
                     ORDER BY
                         CASE
                             WHEN e.relationship_type =
@@ -106,5 +106,5 @@ def get_album_lineage(album_id, fetch_rows, limit_per_type=30):
             ON b.entity_type = e.entity_type
            AND b.musicbrainz_id = e.entity1_mbid
         WHERE e.position <= %s
-        ORDER BY e.entity_type, e.position
+        ORDER BY e.entity_type, e.relationship_type, e.position
     """, (album_id, limit_per_type))

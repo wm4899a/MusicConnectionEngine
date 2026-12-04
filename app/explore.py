@@ -274,6 +274,25 @@ def history_contexts():
         browse_historical_contexts,
     )
 
+    type_labels = {
+        'historical_event': 'Historical events',
+        'historical_period': 'Historical periods',
+        'social_movement': 'Social movements',
+        'political_movement': 'Political movements',
+        'cultural_movement': 'Cultural movements',
+        'migration': 'Migration',
+        'musical_event': 'Concerts and musical events',
+        'musical_movement': 'Musical movements',
+        'historical_process': 'Historical processes',
+    }
+
+    selected_types = list(dict.fromkeys(
+        request.args.getlist('context_type')
+    ))
+
+    if any(kind not in type_labels for kind in selected_types):
+        abort(400, 'Invalid historical context type.')
+
     raw_id = request.args.get('context_id')
     context_id = None
 
@@ -289,6 +308,48 @@ def history_contexts():
     contexts = browse_historical_contexts(
         load_historical_model()
     )
+
+    types_by_context = {}
+
+    if contexts:
+        classifications = query_rows("""
+            SELECT entity_id, context_type
+            FROM historical_context_registry
+            WHERE review_status = 'approved'
+              AND entity_id = ANY(%s::bigint[])
+        """, ([c['context_entity_id'] for c in contexts],))
+
+        for row in classifications:
+            types_by_context.setdefault(
+                row['entity_id'], set()
+            ).add(row['context_type'])
+
+    for context in contexts:
+        context['context_types'] = sorted(
+            types_by_context.get(
+                context['context_entity_id'], set()
+            )
+        )
+
+    context_type_options = [
+        {
+            'key': kind,
+            'label': label,
+            'count': sum(
+                kind in context['context_types']
+                for context in contexts
+            ),
+        }
+        for kind, label in type_labels.items()
+    ]
+
+    if selected_types:
+        contexts = [
+            context for context in contexts
+            if set(selected_types).intersection(
+                context['context_types']
+            )
+        ]
 
     selected = None
 
@@ -306,6 +367,9 @@ def history_contexts():
         'shop_tools.html',
         page_type='history',
         contexts=contexts,
+        context_type_options=context_type_options,
+        selected_types=selected_types,
+        context_type_labels=type_labels,
         selected_context=selected,
         safe_reference=safe_reference,
     )
@@ -562,6 +626,8 @@ def sonic_recommendations(album_id):
 
 @explore_bp.get('/explore/genres/<int:genre_id>')
 def genre(genre_id):
+    from app.genres.family_tree import build_family_tree
+
     graph = load_genre_graph()
     detail = graph.get_genre(genre_id)
     if detail is None:
@@ -592,4 +658,6 @@ def genre(genre_id):
     source = source[0] if source else {}
     source['description_source_url'] = safe_reference(source.get('description_source_url'))
     return render('genre', genre=detail, description_source=source, groups=groups, album_data=album_data,
-                  artist_data=artist_data, ap=ap, rp=rp, descendants=descendants)
+                  artist_data=artist_data, ap=ap, rp=rp, descendants=descendants,
+                  parent_tree=build_family_tree(graph, genre_id, direction='parents'),
+                  subgenre_tree=build_family_tree(graph, genre_id, direction='children'))
