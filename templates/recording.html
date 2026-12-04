@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+
+{% block title %}
+{{ recording.title }} | Music Connection Engine
+{% endblock %}
+
+{% block content %}
+
+<main id="shop-main" class="recording-page">
+
+    <nav class="recording-navigation" aria-label="Recording navigation">
+        <a href="/explore">Explore the catalog</a>
+
+        {% if recording.albums %}
+        <span aria-hidden="true"> / </span>
+        <a href="{{ url_for(album_endpoint, album_id=recording.albums[0].album_id) }}">
+            {{ recording.albums[0].title }}
+        </a>
+        {% endif %}
+    </nav>
+
+    <header class="recording-header">
+
+        <p class="recording-eyebrow">Inside the recording</p>
+
+        <h1>{{ recording.title }}</h1>
+
+        <div class="recording-metadata">
+
+            {% if recording.length_ms is not none %}
+            <span>
+                {{ recording.length_ms // 60000 }}:{{ '%02d'|format((recording.length_ms // 1000) % 60) }}
+            </span>
+            {% endif %}
+
+            {% if recording.lyrics and recording.lyrics.language %}
+            <span>
+                {{ {'sco': 'Scots', 'en': 'English'}.get(
+                    recording.lyrics.language,
+                    recording.lyrics.language
+                ) }}
+            </span>
+            {% endif %}
+
+        </div>
+
+    </header>
+
+    <div class="recording-content-grid">
+
+        <section class="panel recording-lyrics"
+                 aria-labelledby="lyrics-heading">
+
+            <h2 id="lyrics-heading">Lyrics</h2>
+
+            {% if recording.lyrics %}
+
+                <div class="recording-lyrics-text">{{ recording.lyrics.text }}</div>
+
+                <p class="recording-source">
+                    Source:
+                    {{ recording.lyrics.source|replace('_', ' ') }}
+                </p>
+
+            {% else %}
+
+                <p>Lyrics are not currently available for this recording.</p>
+
+                <p class="note">
+                    We are continuing to expand our lyrical catalog.
+                </p>
+
+            {% endif %}
+
+        </section>
+
+        <aside class="panel recording-insights"
+               aria-labelledby="insight-heading">
+
+            <p class="recording-eyebrow">A closer listen</p>
+
+            <h2 id="insight-heading">Behind the lyrics</h2>
+
+            {% if recording.lyrics and recording.lyrics.reviewed_summary %}
+
+                <p class="recording-interpretation">
+                    {{ recording.lyrics.reviewed_summary }}
+                </p>
+
+                <p class="recording-source">
+                    Reviewed interpretation, not a definitive
+                    statement of artistic intent.
+                </p>
+
+            {% else %}
+
+                <p>No reviewed interpretation is available yet.</p>
+
+            {% endif %}
+
+        </aside>
+
+    </div>
+
+    <section class="panel recording-albums">
+
+        <h2>Appears on</h2>
+
+        {% if recording.albums %}
+
+            <ul>
+                {% for album in recording.albums %}
+                <li>
+                    <a href="{{ url_for(album_endpoint, album_id=album.album_id) }}">
+                        {{ album.title }}
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+
+        {% else %}
+
+            <p>No associated albums are currently available.</p>
+
+        {% endif %}
+
+    </section>
+
+</main>
+
+{% endblock %}

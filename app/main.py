@@ -1,6 +1,7 @@
 from flask import Flask, jsonify, render_template, request
 
 from app.album_details import get_album_details
+from app.recording_details import get_recording_details
 from app.album_recommendations import get_album_recommendations
 from app.graph_builder import build_artist_graph
 from app.graph_traversal import find_connection_details
@@ -275,3 +276,48 @@ def album_details(album_id):
         }), 404
 
     return jsonify(album)
+
+
+@app.get("/api/recordings/<int:recording_id>")
+def recording_details(recording_id):
+    """Return recording metadata and authorized lyrical content."""
+
+    if not 1 <= recording_id <= 9223372036854775807:
+        return jsonify({"error": "Invalid recording ID."}), 404
+
+    recording = get_recording_details(recording_id)
+
+    if recording is None:
+        return jsonify({
+            "error": f"Recording {recording_id} was not found."
+        }), 404
+
+    response = jsonify(recording)
+    response.headers["Cache-Control"] = "no-store"
+
+    return response
+
+
+@app.get("/explore/recordings/<int:recording_id>")
+def recording_page(recording_id):
+    """Render an individual song and its available insights."""
+
+    from flask import abort, make_response
+
+    if not 1 <= recording_id <= 9223372036854775807:
+        abort(404)
+
+    recording = get_recording_details(recording_id)
+
+    if recording is None:
+        abort(404)
+
+    response = make_response(render_template(
+        "recording.html",
+        recording=recording,
+        album_endpoint=f"{explore_bp.name}.album",
+    ))
+
+    response.headers["Cache-Control"] = "no-store"
+
+    return response

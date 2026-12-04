@@ -747,3 +747,100 @@ body {
 .history-evidence-block p {
     margin: .4rem 0;
 }
+
+/* Individual recording and lyrical discovery */
+
+.recording-page {
+    width: min(1100px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 32px 0 64px;
+}
+
+.recording-navigation {
+    margin-bottom: 32px;
+    font-size: 0.9rem;
+}
+
+.recording-header {
+    margin-bottom: 32px;
+}
+
+.recording-header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.recording-eyebrow {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    opacity: 0.75;
+}
+
+.recording-metadata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 0.9rem;
+}
+
+.recording-content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.recording-lyrics,
+.recording-insights,
+.recording-albums {
+    padding: clamp(20px, 4vw, 36px);
+}
+
+.recording-lyrics-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.9;
+    margin: 24px 0;
+}
+
+.recording-interpretation {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.recording-source {
+    font-size: 0.78rem;
+    opacity: 0.8;
+    margin-top: 24px;
+}
+
+.recording-albums {
+    margin-top: 28px;
+}
+
+.recording-albums li {
+    margin: 10px 0;
+}
+
+.recording-track-link {
+    text-decoration: none;
+}
+
+.recording-track-link:hover,
+.recording-track-link:focus-visible {
+    text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+    .recording-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recording-page {
+        width: calc(100% - 24px);
+    }
+}
