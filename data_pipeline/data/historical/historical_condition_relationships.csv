@@ -1,0 +1,10 @@
+child_condition_key,parent_condition_key,relationship_type,rationale
+military_dictatorship,authoritarianism,is_a,Military dictatorship is a form of authoritarian government.
+institutionalized_racial_segregation,institutionalized_discrimination,is_a,Enforced racial separation constitutes institutional discrimination.
+institutionalized_racial_segregation,racial_discrimination,is_a,Enforced racial separation constitutes racial discrimination.
+civil_war,armed_conflict,is_a,Civil war is a form of organized armed conflict.
+interstate_war,armed_conflict,is_a,Interstate war is a form of organized armed conflict.
+forced_displacement,migration,is_a,Forced displacement involves compelled population relocation.
+exile,forced_displacement,is_a,Exile is defined here as compelled departure.
+refugee_displacement,forced_displacement,is_a,Refugee displacement involves compelled relocation across borders.
+economic_depression,economic_crisis,is_a,Economic depression is a severe and prolonged economic crisis.

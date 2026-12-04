@@ -1,0 +1,8 @@
+context_wikidata_id,context_type,condition_key,review_status,rationale,source_name,source_url
+Q11409,historical_period,institutionalized_racial_segregation,approved,Apartheid legally enforced racial separation and unequal treatment.,South African History Online,https://sahistory.org.za/article/history-apartheid-south-africa
+Q865365,historical_process,institutionalized_racial_segregation,approved,Jim Crow laws institutionalized racial separation in public life.,Library of Congress,https://www.loc.gov/exhibits/civil-rights-act/segregation-era.html
+Q371394,historical_event,armed_conflict,approved,The liberation struggle involved organized armed conflict.,The National Archives,https://www.nationalarchives.gov.uk/education/teaching-resources/independence-of-bangladesh/
+Q371394,historical_event,national_independence,approved,The liberation war established an independent Bangladesh.,The National Archives,https://www.nationalarchives.gov.uk/education/teaching-resources/independence-of-bangladesh/
+Q17080530,historical_event,national_independence,approved,Jamaica attained national independence in 1962.,National Library of Jamaica,https://nlj.gov.jm/jamaicaindependence1962/
+Q17080530,historical_event,decolonization,approved,Jamaican independence ended British colonial government.,National Library of Jamaica,https://nlj.gov.jm/jamaicaindependence1962/
+Q829895,cultural_movement,cultural_resistance,approved,African American cultural expression challenged prevailing racist stereotypes.,Smithsonian NMAAHC,https://nmaahc.si.edu/explore/stories/new-african-american-identity-harlem-renaissance
