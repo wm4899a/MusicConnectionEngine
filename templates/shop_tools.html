@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% from 'partials/record_cards.html' import album_cards with context %}
-{% block title %}{{ {'atlas':'Musical Atlas','crates':'My Crates','lab':'Connection Lab','history':'Historical Explorer','about':'Sources & methodology'}[page_type] }} · Music Connection Engine{% endblock %}
+{% block title %}{{ {'atlas':'Musical Atlas','crates':'My Crates','lab':'Connection Lab','history':'Historical Explorer','about':'Sources & methodology','themes':'Explore by theme'}[page_type] }} · Music Connection Engine{% endblock %}
 {% block content %}
 <link rel="stylesheet" href="{{ url_for('static',filename='css/catalog.css') }}">
 <div class="app-shell catalog-shell">{% include 'partials/catalog_navigation.html' %}
@@ -11,6 +11,8 @@
 <section class="panel"><h2>Choose an era</h2><form method="get" class="search-form"><label>From <input type="number" name="start" min="1000" max="2100" required value="{{ start }}"></label><label>To <input type="number" name="end" min="1000" max="2100" required value="{{ end }}"></label><button>Explore years</button></form><div class="catalog-actions">{% for y in range(1910,2030,10) %}<a class="shop-page-number" href="{{ url_for('explore.atlas',start=y,end=y+9) }}">{{ y }}s</a>{% endfor %}</div><p class="note">Release dates as stored in the catalog. Undated records are excluded; counts reflect catalog coverage rather than historical production totals. The historical explorer is a separate perspective for now.</p>
 {% if years %}{% set peak=years|map(attribute='total')|max %}<div class="shop-year-chart">{% for y in years %}<a href="{{ url_for('explore.atlas',start=y.year,end=y.year) }}" class="shop-year-row"><span>{{ y.year }}</span><span class="shop-year-track"><span style="width:{{ 100*y.total/peak }}%"></span></span><span>{{ '{:,}'.format(y.total) }}</span></a>{% endfor %}</div>{% endif %}</section>
 <section class="panel"><h2>Records from {{ start }}{% if start!=end %}–{{ end }}{% endif %}</h2><p>{{ '{:,}'.format(total) }} dated catalog entries · page {{ page }}</p>{{ album_cards(rows) }}<nav class="catalog-pagination" aria-label="Timeline pages">{% if page>1 %}<a href="{{ url_for('explore.atlas',start=start,end=end,page=page-1) }}">← Previous</a>{% endif %}{% if page*20<total %}<a href="{{ url_for('explore.atlas',start=start,end=end,page=page+1) }}">Next →</a>{% endif %}</nav></section>
+{% elif page_type=='themes' %}
+{% include "partials/thematic_discovery.html" %}
 {% elif page_type=='crates' %}
 <header class="catalog-hero"><p class="catalog-eyebrow">Your collection</p><h1>My Crates.</h1><p>Keep the records and threads you discover. Build a collection around a sound, a place, an era, or a question.</p></header>
 <section class="panel" id="shop-crates"><h2>Make a crate</h2><form id="shop-create-crate" class="search-form"><input id="shop-crate-name" maxlength="80" required placeholder="Name your crate" aria-label="Crate name"><button>Create crate</button></form><p id="shop-crate-status" role="status" aria-live="polite"></p><p class="note">Crates and notes are stored only in this browser, not synced to accounts. Clearing site data removes them.</p><div id="shop-crate-list" class="shop-crate-list"></div><noscript>Enable JavaScript to use local collections.</noscript></section><a class="shop-button" href="{{ url_for('explore.albums') }}">Back to the record bins →</a>
@@ -38,6 +40,9 @@
 {% endblock %}
 {% block scripts %}
 <script type="module" src="{{ url_for('static',filename='js/catalog.js') }}"></script>
+{% if page_type == 'themes' %}
+<script type="module" src="{{ url_for('static', filename='js/thematic_discovery.js') }}"></script>
+{% endif %}
 {% if page_type == 'lab' %}
 <script type="module" src="{{ url_for('static',filename='js/connection_lab.js') }}"></script>
 {% endif %}

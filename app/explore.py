@@ -188,6 +188,11 @@ def atlas():
     )
 
 
+@explore_bp.get('/explore/themes')
+def themes():
+    return render_template('shop_tools.html', page_type='themes')
+
+
 @explore_bp.get('/explore/crates')
 def crates():
     return render_template('shop_tools.html', page_type='crates')

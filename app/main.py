@@ -38,6 +38,11 @@ app.register_blueprint(discovery_bp)
 from app.unified_connections import unified_connections_bp
 
 app.register_blueprint(unified_connections_bp)
+
+from app.thematic_discovery import thematic_discovery_bp
+
+app.register_blueprint(thematic_discovery_bp)
+
 def artist_exists(artist_name):
     """Check whether an artist exists in PostgreSQL."""
 

@@ -1,0 +1,51 @@
+<header class="catalog-hero">
+    <p class="catalog-eyebrow">Follow a feeling or an idea</p>
+    <h1>What speaks to you?</h1>
+    <p>Discover music through the experiences, stories and ideas
+       expressed in its lyrics.</p>
+</header>
+
+<section class="panel">
+    <h2>Explore by theme</h2>
+
+    <form id="theme-search-form" class="search-form">
+        <input id="theme-query"
+               aria-label="Describe a lyrical theme"
+               placeholder="Songs about leaving home..."
+               maxlength="500"
+               required>
+        <button type="submit">Discover music</button>
+    </form>
+
+    <p>Not sure where to begin?</p>
+
+    <div class="catalog-actions" id="theme-suggestions">
+        {% for theme in [
+            'Love and longing',
+            'Political resistance',
+            'Leaving your homeland',
+            'Grief and remembrance',
+            'Work and economic hardship',
+            'Community and belonging'
+        ] %}
+        <button type="button"
+                class="shop-page-number"
+                data-theme="{{ theme }}">{{ theme }}</button>
+        {% endfor %}
+    </div>
+
+    <p class="note">
+        Experimental semantic discovery. Results reflect lyrical
+        similarities, not verified interpretations. Only recordings
+        with eligible lyrical profiles are searchable.
+    </p>
+</section>
+
+<section class="panel">
+    <h2>Discoveries</h2>
+    <p id="theme-status" role="status" aria-live="polite">
+        Start with a thought, a feeling or a question.
+    </p>
+    <ol id="theme-results" class="content-stack"></ol>
+    <noscript>Enable JavaScript to search by theme.</noscript>
+</section>
