@@ -8,6 +8,15 @@ from data_pipeline.historical.activity import infer_artist_activity
 # Explicitly reviewed country identities.
 # Never infer national identity from a subnational scope.
 COUNTRY_IDENTITIES = {
+    "Q148": "CN",
+    "Q822": "LB",
+    "Q241": "CU",
+    "Q884": "KR",
+    "Q928": "PH",
+    "Q29": "ES",
+    "Q43": "TR",
+    "Q115": "ET",
+    "Q881": "VN",
     "Q155": "BR",
     "Q298": "CL",
     "Q414": "AR",
