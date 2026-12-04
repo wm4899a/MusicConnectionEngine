@@ -1,3 +1,7 @@
+from data_pipeline.historical.geographical_recovery import (
+    recover_administrative_entities,
+)
+
 from data_pipeline.historical.geography import (
     build_geographical_adjacency,
     filter_geographical_relationships,
@@ -21,9 +25,35 @@ def load_geographical_matching_index(cur):
 
     eligible_ids = load_geographical_entity_ids(cur)
 
-    filtered = filter_geographical_relationships(
+    cur.execute("""
+        SELECT DISTINCT entity_id
+        FROM historical_entity_categories
+        WHERE category IN (
+            'person',
+            'musical_group',
+            'organization',
+            'educational_institution',
+            'music_industry',
+            'musical_work',
+            'musical_release',
+            'event',
+            'structural'
+        )
+    """)
+
+    excluded_ids = {
+        row[0] for row in cur.fetchall()
+    }
+
+    expanded_ids = recover_administrative_entities(
         relationships,
         eligible_ids,
+        excluded_ids=excluded_ids,
+    )
+
+    filtered = filter_geographical_relationships(
+        relationships,
+        expanded_ids,
     )
 
     return build_geographical_adjacency(filtered)
