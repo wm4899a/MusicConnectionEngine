@@ -1,0 +1,92 @@
+.mce-dialog {
+    box-sizing: border-box;
+    width: min(640px, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
+    padding: 0;
+    margin: auto;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 18px 60px rgba(0, 0, 0, .2);
+    overflow: hidden;
+}
+
+.mce-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.mce-dialog::backdrop {
+    background: rgba(34, 40, 35, .55);
+}
+
+.mce-dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background: var(--color-surface-muted);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.mce-dialog-header h2 {
+    margin: 0;
+    font-size: var(--font-size-xl);
+    overflow-wrap: anywhere;
+}
+
+.mce-dialog-close {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 1.5rem;
+    background: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+}
+
+.mce-dialog-content {
+    min-height: 0;
+    padding: var(--space-5);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    overflow-wrap: anywhere;
+}
+
+.mce-dialog-content select,
+.mce-dialog-content input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: var(--space-3);
+}
+
+.mce-dialog.mce-dialog-drawer {
+    width: min(560px, 100%);
+    max-width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0 0 0 auto;
+    border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+}
+
+@media (max-width: 600px) {
+    .mce-dialog-header,
+    .mce-dialog-content {
+        padding: var(--space-4);
+    }
+
+    .mce-dialog.mce-dialog-drawer {
+        border-radius: 0;
+    }
+}
+
+/* Prevent background scrolling while a dialog is open. */
+html:has(#shared-dialog[open]),
+body:has(#shared-dialog[open]) {
+    overflow: hidden;
+    overscroll-behavior: none;
+}

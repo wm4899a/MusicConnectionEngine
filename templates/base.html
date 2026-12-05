@@ -25,6 +25,8 @@
 
     <link rel="stylesheet" href="{{ url_for('static', filename='css/record_shop.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dialogs.css') }}">
+    <script defer src="{{ url_for('static', filename='js/dialogs.js') }}"></script>
     <script defer src="{{ url_for('static', filename='js/record_shop.js') }}"></script>
 </head>
 
@@ -32,6 +34,8 @@
 
     <a class="shop-skip" href="#shop-main">Skip to content</a>
     {% block content %}{% endblock %}
+
+    {% include "partials/shared_dialog.html" %}
 
     {% block scripts %}{% endblock %}
 
