@@ -26,6 +26,8 @@ function renderResult(row) {
     );
 
     const details = document.createElement("details");
+    details.setAttribute("data-mce-evidence", "");
+
 
     details.append(
         element("summary", "Why this recording?"),

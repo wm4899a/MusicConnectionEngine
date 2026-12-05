@@ -1083,3 +1083,46 @@ body {
     resize: vertical;
     font: inherit;
 }
+
+/* Compact thematic discoveries */
+
+#theme-results {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill, minmax(min(100%, 280px), 1fr)
+    );
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+#theme-results > li {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+}
+
+#theme-results h3 {
+    margin: 0 0 .4rem;
+    font-size: 1.1rem;
+}
+
+#theme-results p {
+    margin: .5rem 0;
+    color: var(--color-text-muted);
+}
+
+#theme-results summary {
+    margin-top: .75rem;
+    font-size: .85rem;
+}
+
+#theme-suggestions {
+    flex-wrap: wrap;
+}
+
+#lab-methodology-dialog {
+    padding: 1rem;
+}

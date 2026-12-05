@@ -90,3 +90,91 @@ body:has(#shared-dialog[open]) {
     overflow: hidden;
     overscroll-behavior: none;
 }
+
+/* Catalog quick previews */
+
+.mce-preview,
+.mce-preview-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.mce-preview p,
+.mce-preview h3 {
+    margin: 0;
+}
+
+.mce-preview-album {
+    display: grid;
+    grid-template-columns: minmax(100px, 160px) minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+}
+
+.mce-preview-album .artwork {
+    width: 100%;
+    aspect-ratio: 1;
+}
+
+.mce-preview .shop-button {
+    align-self: flex-start;
+}
+
+.mce-preview-evidence {
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+}
+
+.mce-preview-evidence li,
+.mce-evidence-content li {
+    margin-bottom: .5rem;
+}
+
+.mce-evidence-content {
+    line-height: 1.65;
+}
+
+.mce-evidence-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.mce-formula {
+    padding: 1rem;
+    background: var(--color-surface-muted);
+    border-radius: var(--radius-md);
+    font-family: ui-monospace, monospace;
+    font-size: 1.1rem;
+}
+
+details[data-mce-evidence] > summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+a[data-mce-preview] .album-card-content::after {
+    content: "Quick preview ↗";
+    display: block;
+    margin-top: .5rem;
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+a[data-mce-preview].catalog-row::after {
+    content: "Quick preview ↗";
+    color: var(--color-text-muted);
+    font-size: var(--font-size-xs);
+}
+
+html:has(#shared-dialog[open]) .sidebar {
+    overflow-y: hidden;
+}
+
+@media (max-width: 480px) {
+    .mce-preview-album {
+        grid-template-columns: 100px minmax(0, 1fr);
+    }
+}

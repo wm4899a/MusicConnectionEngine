@@ -136,3 +136,42 @@
         not probabilities or statistical confidence.
     </p>
 </section>
+
+
+<details class="panel"
+         id="lab-methodology-dialog"
+         data-mce-evidence>
+    <summary>How are musical connections calculated?</summary>
+
+    <h3>Seven dimensions of musical evidence</h3>
+
+    <p>Connections combine genre, instruments, audio features,
+       personnel, musical works, geography and historical context.</p>
+
+    <h3>Weighted scoring</h3>
+
+    <p class="mce-formula">R = Σ wᵢ eᵢ sᵢ</p>
+
+    <p>Each dimension contributes its normalized weight,
+       available evidence coverage and measured similarity.</p>
+
+    <ul>
+        <li>wᵢ: relative importance of the dimension.</li>
+        <li>eᵢ: available evidence coverage.</li>
+        <li>sᵢ: similarity supported by that evidence.</li>
+    </ul>
+
+    <h3>Evidence coverage</h3>
+
+    <p class="mce-formula">C = Σ wᵢ eᵢ</p>
+
+    <p>Observed similarity is R / C when evidence is available.
+       Ranking incorporates coverage so that sparsely documented
+       connections are not automatically treated as strong matches.</p>
+
+    <h3>Interpretation</h3>
+
+    <p>Missing information is not evidence of dissimilarity.
+       Similarity is not probability, proof of influence or
+       historical causation.</p>
+</details>
