@@ -40,3 +40,34 @@
 .catalog-prose { white-space: pre-line; overflow-wrap: anywhere; max-width: 85ch; line-height: 1.7; }
 .catalog-shell details { margin: .8rem 0; }
 .catalog-shell details summary { cursor: pointer; }
+
+/* Genre network readability */
+.genre-graph-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.genre-node-label {
+    font-weight: 500;
+    paint-order: stroke;
+    stroke: var(--color-surface-muted);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+}
+
+.genre-root-label {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.genre-labels-dense .genre-node-label {
+    opacity: 0;
+}
+
+.genre-labels-dense .genre-root-label,
+.genre-labels-dense a:hover .genre-node-label,
+.genre-labels-dense a:focus .genre-node-label {
+    opacity: 1;
+}

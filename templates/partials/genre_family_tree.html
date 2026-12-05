@@ -2,7 +2,7 @@
     <li class="genre-tree-node">
 
         {% if node.children %}
-            <details {% if root %}open{% endif %}>
+            <details {% if root and node.children|length <= 8 %}open{% endif %}>
                 <summary>
                     <strong>{{ node.name }}</strong>
                     <small>({{ node.children|length }} shown)</small>

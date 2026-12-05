@@ -931,3 +931,45 @@ body {
 .release-context .note {
     margin-bottom: 0;
 }
+
+/* Compact genre exploration */
+
+.genre-relationship-group {
+    min-width: 0;
+    align-self: start;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+.genre-relationship-group summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.genre-relationship-group ul {
+    max-height: 320px;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    padding-left: 20px;
+    margin-top: 12px;
+}
+
+.genre-relationship-group li {
+    margin-bottom: 6px;
+}
+
+.genre-family-grid > div {
+    min-width: 0;
+}
+
+.genre-tree {
+    max-height: 420px;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+}
+
+.genre-tree-node summary {
+    cursor: pointer;
+    padding: 4px 0;
+}
