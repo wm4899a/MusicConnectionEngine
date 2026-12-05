@@ -11,6 +11,19 @@ ROLE_COUNTS_SQL = """
 """
 
 CREDIT_DETAILS_SQL = """
+    WITH credit_page AS MATERIALIZED (
+        SELECT
+            credit_id,
+            role,
+            credited_as,
+            source_name,
+            recording_id,
+            release_id
+        FROM music_credits
+        WHERE artist_id = %s
+        ORDER BY role, credit_id
+        LIMIT %s OFFSET %s
+    )
     SELECT
         c.credit_id,
         c.role,
@@ -21,14 +34,12 @@ CREDIT_DETAILS_SQL = """
         r.title AS recording_title,
         ar.title AS release_title,
         ar.album_id
-    FROM music_credits c
+    FROM credit_page c
     LEFT JOIN recordings r
         ON r.recording_id = c.recording_id
     LEFT JOIN album_releases ar
         ON ar.release_id = c.release_id
-    WHERE c.artist_id = %s
     ORDER BY c.role, c.credit_id
-    LIMIT %s OFFSET %s
 """
 
 
