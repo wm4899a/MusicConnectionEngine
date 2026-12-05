@@ -135,7 +135,9 @@ if (network) {
 }
 
 if (document.getElementById("geography-map")) {
+    const population = document.getElementById("geography-map").dataset.population || "album";
+
     import("./geography.js").then(({drawGeographyMap}) => drawGeographyMap(null, code => {
-        location.href = `/explore/geography?${new URLSearchParams({country:code})}`;
-    })).catch(() => { document.getElementById("map-status").textContent = "Map unavailable. Use the country directory below."; });
+        location.href = `/explore/geography?${new URLSearchParams({country:code, population})}`;
+    }, population)).catch(() => { document.getElementById("map-status").textContent = "Map unavailable. Use the country directory below."; });
 }

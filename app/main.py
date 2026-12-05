@@ -254,7 +254,12 @@ def geography_countries():
     """
     Return artist and album statistics grouped by country.
     """
-    countries = get_country_statistics()
+    population = request.args.get("population", "all")
+
+    try:
+        countries = get_country_statistics(population)
+    except ValueError:
+        return jsonify({"error": "Invalid artist population."}), 400
     return jsonify(countries)
 
 @app.get("/api/geography/countries/<country_code>/artists")
@@ -265,7 +270,14 @@ def geography_country_artists(country_code):
     if len(country_code) != 2 or not country_code.isalpha():
         return jsonify({"error": "Invalid country code."}), 400
 
-    artists = get_artists_by_country(country_code.upper())
+    population = request.args.get("population", "all")
+
+    try:
+        artists = get_artists_by_country(
+            country_code.upper(), population
+        )
+    except ValueError:
+        return jsonify({"error": "Invalid artist population."}), 400
 
     return jsonify(artists)
 

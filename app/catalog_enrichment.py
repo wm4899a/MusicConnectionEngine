@@ -2,6 +2,12 @@
 
 from database.connection import get_connection
 
+from app.artist_population import (
+    POPULATION_CLASSIFICATION,
+    population_predicate,
+)
+
+
 AREA_ROLES = {
     'all': ('associated_area', 'begin_area', 'end_area'),
     'associated_area': ('associated_area',),
@@ -96,26 +102,79 @@ SCOPE = f'''WITH RECURSIVE scope(area_id) AS (
     SELECT p.child_area_id FROM scope s JOIN musicbrainz_area_parents p ON p.parent_area_id=s.area_id
     JOIN musicbrainz_areas child ON child.area_id=p.child_area_id WHERE {ACTIVE_EDGE}
 )'''
-REGIONAL_ARTISTS = SCOPE + f''' SELECT a.artist_id,a.name,a.artist_type,a.country,{SORT_NAME} AS sort_name,
-    array_agg(DISTINCT aa.association_type ORDER BY aa.association_type) AS area_roles
-    FROM scope s JOIN artist_area_associations aa USING (area_id) JOIN artists a USING (artist_id)
-    LEFT JOIN artist_catalog_metadata m USING (artist_id)
-    WHERE aa.association_type=ANY(%s) AND {ARTIST_FILTER}
-    GROUP BY a.artist_id,a.name,a.artist_type,a.country,m.sort_name'''
-REGIONAL_BRANCHES = f'''WITH RECURSIVE branches(branch_id,area_id) AS (
-    SELECT p.child_area_id,p.child_area_id FROM musicbrainz_area_parents p
-    JOIN musicbrainz_areas child ON child.area_id=p.child_area_id
-    WHERE p.parent_area_id=%s AND {ACTIVE_EDGE}
-    UNION
-    SELECT b.branch_id,p.child_area_id FROM branches b
-    JOIN musicbrainz_area_parents p ON p.parent_area_id=b.area_id
-    JOIN musicbrainz_areas child ON child.area_id=p.child_area_id
-    WHERE p.child_area_id<>%s AND {ACTIVE_EDGE}
-) SELECT a.area_id,a.name,a.area_type,COUNT(DISTINCT aa.artist_id) AS artist_count
-    FROM branches b JOIN artist_area_associations aa ON aa.area_id=b.area_id
-    JOIN musicbrainz_areas a ON a.area_id=b.branch_id
-    WHERE aa.association_type=ANY(%s)
-    GROUP BY a.area_id,a.name,a.area_type'''
+def regional_artists_sql(population):
+    predicate = population_predicate(population)
+
+    return SCOPE + f'''
+        SELECT
+            a.artist_id,
+            a.name,
+            a.artist_type,
+            a.country,
+            {SORT_NAME} AS sort_name,
+            {POPULATION_CLASSIFICATION} AS population_label,
+            array_agg(
+                DISTINCT aa.association_type
+                ORDER BY aa.association_type
+            ) AS area_roles
+        FROM scope s
+        JOIN artist_area_associations aa USING (area_id)
+        JOIN artists a USING (artist_id)
+        LEFT JOIN artist_catalog_metadata m USING (artist_id)
+        WHERE aa.association_type = ANY(%s)
+          AND ({predicate})
+          AND {ARTIST_FILTER}
+        GROUP BY
+            a.artist_id, a.name, a.artist_type,
+            a.country, m.sort_name
+    '''
+
+
+def regional_branches_sql(population):
+    predicate = population_predicate(population)
+
+    return f'''
+        WITH RECURSIVE branches(branch_id, area_id) AS (
+            SELECT p.child_area_id, p.child_area_id
+            FROM musicbrainz_area_parents p
+            JOIN musicbrainz_areas child
+                ON child.area_id = p.child_area_id
+            WHERE p.parent_area_id = %s
+              AND {ACTIVE_EDGE}
+
+            UNION
+
+            SELECT b.branch_id, p.child_area_id
+            FROM branches b
+            JOIN musicbrainz_area_parents p
+                ON p.parent_area_id = b.area_id
+            JOIN musicbrainz_areas child
+                ON child.area_id = p.child_area_id
+            WHERE p.child_area_id <> %s
+              AND {ACTIVE_EDGE}
+        )
+        SELECT
+            place.area_id,
+            place.name,
+            place.area_type,
+            COUNT(DISTINCT aa.artist_id) AS artist_count
+        FROM branches b
+        JOIN artist_area_associations aa
+            ON aa.area_id = b.area_id
+        JOIN musicbrainz_areas place
+            ON place.area_id = b.branch_id
+        JOIN artists a
+            ON a.artist_id = aa.artist_id
+        WHERE aa.association_type = ANY(%s)
+          AND ({predicate})
+        GROUP BY
+            place.area_id, place.name, place.area_type
+    '''
+
+
+# Preserve existing callers until route integration.
+REGIONAL_ARTISTS = regional_artists_sql("all")
+REGIONAL_BRANCHES = regional_branches_sql("all")
 
 
 def regional_artist_params(area_id, role, q, initial):

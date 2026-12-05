@@ -39,7 +39,23 @@ def test_country_redirect(client):
     with patch('app.explore.query_rows',return_value=[{'area_id': 99,'name':'Example'}]):
         response = client.get('/explore/geography?country=US')
     assert response.status_code == 302
-    assert response.headers['Location'].endswith('/explore/geography/areas/99')
+    assert response.headers['Location'].endswith(
+        '/explore/geography/areas/99?population=album'
+    )
+
+    for population in ('album', 'contributors', 'all'):
+        with patch(
+            'app.explore.query_rows',
+            return_value=[{'area_id': 99, 'name': 'Example'}],
+        ):
+            response = client.get(
+                f'/explore/geography?country=US&population={population}'
+            )
+
+        assert response.status_code == 302
+        assert response.headers['Location'].endswith(
+            f'/explore/geography/areas/99?population={population}'
+        )
 
 
 def test_unknown_country_fallback(client):

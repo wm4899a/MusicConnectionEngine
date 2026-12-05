@@ -495,8 +495,22 @@ def genres():
     return render('genres', rows=rows, total=total, page=page, size=PAGE_SIZE, q=q)
 
 
+def geographic_population():
+    population = request.args.get(
+        'population', DEFAULT_POPULATION
+    )
+
+    try:
+        population_predicate(population)
+    except ValueError:
+        abort(400, 'Invalid artist population.')
+
+    return population
+
+
 @explore_bp.get('/explore/geography')
 def geography():
+    population = geographic_population()
     country = request.args.get('country', '').strip().upper()
     if country:
         if len(country)!=2 or not country.isascii() or not country.isalpha():
@@ -504,13 +518,25 @@ def geography():
         areas = query_rows("""SELECT area_id,name,area_type FROM musicbrainz_areas
             WHERE country_code=%s AND area_type='Country' AND NOT ended ORDER BY name,area_id""", (country,))
         if len(areas)==1:
-            return redirect(url_for('explore.area', area_id=areas[0]['area_id']))
-        return render('geography', countries=[], country_choices=areas, selected_country=country)
-    return render('geography', countries=get_country_statistics())
+            return redirect(url_for(
+                'explore.area',
+                area_id=areas[0]['area_id'],
+                population=population
+            ))
+        return render('geography', countries=[], country_choices=areas, selected_country=country,
+                      population=population,
+                      population_labels=POPULATION_LABELS)
+    return render(
+        'geography',
+        countries=get_country_statistics(population),
+        population=population,
+        population_labels=POPULATION_LABELS,
+    )
 
 
 @explore_bp.get('/explore/geography/areas/<int:area_id>')
 def area(area_id):
+    population = geographic_population()
     role = request.args.get('role','all')
     initial = request.args.get('initial','').strip().upper()
     if role not in enrichment.AREA_ROLES or (initial and initial not in '#ABCDEFGHIJKLMNOPQRSTUVWXYZ') or len(initial)>1:
@@ -519,13 +545,15 @@ def area(area_id):
     detail, parents = enrichment.area_information(area_id)
     if detail is None:
         abort(404)
-    rows, total = catalog_page(enrichment.REGIONAL_ARTISTS,
+    rows, total = catalog_page(enrichment.regional_artists_sql(population),
         enrichment.regional_artist_params(area_id,role,q,initial), 'lower(sort_name), artist_id',page)
-    children, child_total = catalog_page(enrichment.REGIONAL_BRANCHES,
+    children, child_total = catalog_page(enrichment.regional_branches_sql(population),
         (area_id,area_id,list(enrichment.AREA_ROLES[role])), 'artist_count DESC, lower(name), area_id',area_page)
     return render('area', area=detail, parents=parents, rows=rows,total=total,page=page,size=PAGE_SIZE,
         children=children,child_total=child_total,area_page=area_page,role=role,initial=initial,q=q,
-        area_labels=enrichment.AREA_LABELS)
+        area_labels=enrichment.AREA_LABELS,
+        population=population,
+        population_labels=POPULATION_LABELS)
 
 
 @explore_bp.get('/explore/search')

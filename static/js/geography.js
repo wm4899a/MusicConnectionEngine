@@ -4,15 +4,15 @@ import { fetchJSON } from "./api.js";
 // MUSICAL GEOGRAPHY
 // -----------------------------------------------
 
-async function loadGeographyData() {
-    return fetchJSON("/api/geography/countries");
+async function loadGeographyData(population) {
+    return fetchJSON(`/api/geography/countries?${new URLSearchParams({population})}`);
 }
 
 // -----------------------------------------------
 // WORLD MAP VISUALIZATION
 // -----------------------------------------------
 
-export async function drawGeographyMap(onArtistSelect, onCountrySelect) {
+export async function drawGeographyMap(onArtistSelect, onCountrySelect, population = "all") {
     const container = d3.select("#geography-map");
 
     // Clear any previous map.
@@ -31,7 +31,7 @@ export async function drawGeographyMap(onArtistSelect, onCountrySelect) {
     // Load geographic boundaries and database statistics.
     const [world, statistics] = await Promise.all([
         d3.json("/static/countries.geojson"),
-        loadGeographyData()
+        loadGeographyData(population)
     ]);
 
     if (!statistics) {
@@ -48,7 +48,7 @@ export async function drawGeographyMap(onArtistSelect, onCountrySelect) {
 
     // Color intensity reflects the number of artists.
     const colorScale = d3.scaleSequentialLog()
-        .domain([1, d3.max(statistics, d => d.artist_count)])
+        .domain([1, Math.max(2, d3.max(statistics, d => d.artist_count) || 0)])
         .interpolator(d3.interpolateBlues);
 
     // Configure the world map projection.
@@ -119,13 +119,13 @@ export async function drawGeographyMap(onArtistSelect, onCountrySelect) {
 
         try {
             const artists = await fetchJSON(
-                `/api/geography/countries/${encodeURIComponent(countryCode)}/artists`
+                `/api/geography/countries/${encodeURIComponent(countryCode)}/artists?${new URLSearchParams({population})}`
             );
 
             if (requestId !== countryRequest) return;
             artistCount.textContent = `${artists.length} artists in the database. `;
             const browse = document.createElement("a");
-            browse.href = `/explore/artists?country=${encodeURIComponent(countryCode)}`;
+            browse.href = `/explore/artists?${new URLSearchParams({country: countryCode, population})}`;
             browse.textContent = "Browse all artists (paginated)";
             artistCount.append(browse);
             if (artists.length > 20) artistCount.append(" · Previewing the first 20");

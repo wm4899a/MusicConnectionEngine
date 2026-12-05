@@ -77,17 +77,50 @@
 {% elif page_type == 'geography' %}
   <header class="page-header"><h1>Musical geography</h1><p class="subtitle">Browse all geographic codes, including territories and historical codes.</p></header>
 {% include "partials/atlas_navigation.html" %}
+    <form class="search-form" method="get">
+        {% if selected_country %}
+            <input type="hidden" name="country"
+                   value="{{ selected_country }}">
+        {% endif %}
+
+<label>
+    Catalog population
+    <select name="population">
+        {% for value, label in population_labels.items() %}
+            <option value="{{ value }}"
+                {% if population == value %}selected{% endif %}>
+                {{ label }}
+            </option>
+        {% endfor %}
+    </select>
+</label>
+
+        <button>Apply</button>
+    </form>
+
   {% if selected_country %}
-  <section class="panel"><h2>Areas for {{ selected_country }}</h2><div class="catalog-list">{% for item in country_choices %}<a class="catalog-row" href="{{ url_for('explore.area',area_id=item.area_id) }}">{{ item.name }}</a>{% else %}<p>No current country area found for this code.</p>{% endfor %}</div><p><a href="{{ url_for('explore.artists',country=selected_country) }}">Browse artists by stored country code</a> · <a href="{{ url_for('explore.geography') }}">World map</a></p></section>
-  {% else %}<section class="panel"><h2>Explore the world</h2><p>Choose a country, then explore its subdivisions and local areas. Counts on this map reflect stored artist country codes, not release locations.</p><div id="geography-map"></div><p id="map-status" role="status"></p></section>{% endif %}
-  <div class="catalog-list">{% for country in countries %}<a class="catalog-row" href="{{ url_for('explore.geography', country=country.country_code) }}"><strong data-country="{{ country.country_code }}">{{ country.country_code }}</strong><span>{{ country.artist_count }} artists · {{ country.album_count }} albums</span></a>{% endfor %}</div>
+  <section class="panel"><h2>Areas for {{ selected_country }}</h2><div class="catalog-list">{% for item in country_choices %}<a class="catalog-row" href="{{ url_for('explore.area',area_id=item.area_id,population=population) }}">{{ item.name }}</a>{% else %}<p>No current country area found for this code.</p>{% endfor %}</div><p><a href="{{ url_for('explore.artists',country=selected_country,population=population) }}">Browse artists by stored country code</a> · <a href="{{ url_for('explore.geography',population=population) }}">World map</a></p></section>
+  {% else %}<section class="panel"><h2>Explore the world</h2><p>Choose a country, then explore its subdivisions and local areas. Counts on this map reflect stored artist country codes, not release locations.</p><div id="geography-map" data-population="{{ population }}"></div><p id="map-status" role="status"></p></section>{% endif %}
+  <div class="catalog-list">{% for country in countries %}<a class="catalog-row" href="{{ url_for('explore.geography', country=country.country_code, population=population) }}"><strong data-country="{{ country.country_code }}">{{ country.country_code }}</strong><span>{{ country.artist_count }} artists · {{ country.album_count }} albums</span></a>{% endfor %}</div>
 {% elif page_type == 'area' %}
-  <p class="catalog-crumb">{{ link('explore.geography','Geography') }}{% for parent in parents %} / <a href="{{ url_for('explore.area',area_id=parent.area_id,role=role) }}">{{ parent.name }}</a>{% endfor %} / {{ area.name }}</p>
+  <p class="catalog-crumb"><a href="{{ url_for('explore.geography',population=population) }}">Geography</a>{% for parent in parents %} / <a href="{{ url_for('explore.area',area_id=parent.area_id,role=role,population=population) }}">{{ parent.name }}</a>{% endfor %} / {{ area.name }}</p>
   <header class="page-header"><h1>{{ area.name }}</h1><button type="button" class="shop-save" data-crate-kind="place" data-crate-title="{{ area.name }}">+ Add to crate</button><p class="subtitle">{{ area.area_type or 'Geographic area' }}{% if area.ended %} · Historical area{% endif %}. Browse artists linked to this area and its contained locations. These associations are not release markets or proof of residence.</p></header>
 {% include "partials/atlas_navigation.html" %}
-  <form class="search-form" method="get"><input name="q" value="{{ q }}" placeholder="Artist name or alias" aria-label="Artist name or alias"><select name="role" aria-label="Geographic association"><option value="all" {% if role=='all' %}selected{% endif %}>All recorded associations</option>{% for key,label in area_labels.items() %}<option value="{{ key }}" {% if role==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select><button>Apply</button></form>
-  <section class="panel"><h2>Explore smaller areas</h2><p class="note">Current containment links from MusicBrainz; only branches with artist evidence are shown. Nested countries are listed independently. Counts may overlap.</p>{{ pages(child_total,area_page,20,'area_page') }}<div class="catalog-list">{% for item in children %}<a class="catalog-row" href="{{ url_for('explore.area',area_id=item.area_id,role=role) }}"><strong>{{ item.name }}</strong><span>{{ item.area_type or 'Area' }} · {{ item.artist_count }} artists</span></a>{% else %}<p>No smaller areas with matching evidence.</p>{% endfor %}</div></section>
-  <section class="panel"><h2>Associated artists</h2><nav class="alphabet" aria-label="Artist initial">{% for letter in ['']+('ABCDEFGHIJKLMNOPQRSTUVWXYZ'|list)+['#'] %}<a {% if letter==initial %}aria-current="page"{% endif %} href="{{ url_for('explore.area',area_id=area.area_id,q=q,role=role,initial=letter) }}">{{ letter or 'All' }}</a>{% endfor %}</nav>{{ pages(total,page,size) }}<div class="catalog-list">{% for item in rows %}<a class="catalog-row" href="{{ url_for('explore.artist',artist_id=item.artist_id) }}"><strong>{{ item.name }}</strong><span>{{ item.area_roles|map('replace','associated_area','Associated location')|map('replace','begin_area','Birthplace / formation')|map('replace','end_area','Death / dissolution')|join(' · ') }}</span></a>{% else %}<p>No artists match these filters.</p>{% endfor %}</div>{{ pages(total,page,size) }}</section>
+  <form class="search-form" method="get"><input name="q" value="{{ q }}" placeholder="Artist name or alias" aria-label="Artist name or alias"><select name="role" aria-label="Geographic association"><option value="all" {% if role=='all' %}selected{% endif %}>All recorded associations</option>{% for key,label in area_labels.items() %}<option value="{{ key }}" {% if role==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>
+<label>
+    Catalog population
+    <select name="population">
+        {% for value, label in population_labels.items() %}
+            <option value="{{ value }}"
+                {% if population == value %}selected{% endif %}>
+                {{ label }}
+            </option>
+        {% endfor %}
+    </select>
+</label>
+<input type="hidden" name="initial" value="{{ initial }}"><button>Apply</button></form>
+  <section class="panel"><h2>Explore smaller areas</h2><p class="note">Current containment links from MusicBrainz; only branches with artist evidence are shown. Nested countries are listed independently. Counts may overlap.</p>{{ pages(child_total,area_page,20,'area_page') }}<div class="catalog-list">{% for item in children %}<a class="catalog-row" href="{{ url_for('explore.area',area_id=item.area_id,role=role,population=population) }}"><strong>{{ item.name }}</strong><span>{{ item.area_type or 'Area' }} · {{ item.artist_count }} artists</span></a>{% else %}<p>No smaller areas with matching evidence.</p>{% endfor %}</div></section>
+  <section class="panel"><h2>Associated artists and contributors</h2><nav class="alphabet" aria-label="Artist initial">{% for letter in ['']+('ABCDEFGHIJKLMNOPQRSTUVWXYZ'|list)+['#'] %}<a {% if letter==initial %}aria-current="page"{% endif %} href="{{ url_for('explore.area',area_id=area.area_id,q=q,role=role,initial=letter,population=population) }}">{{ letter or 'All' }}</a>{% endfor %}</nav>{{ pages(total,page,size) }}<div class="catalog-list">{% for item in rows %}<a class="catalog-row" href="{{ url_for('explore.artist',artist_id=item.artist_id) }}"><strong>{{ item.name }}</strong><span>{{ item.area_roles|map('replace','associated_area','Associated location')|map('replace','begin_area','Birthplace / formation')|map('replace','end_area','Death / dissolution')|join(' · ') }}</span></a>{% else %}<p>No artists match these filters.</p>{% endfor %}</div>{{ pages(total,page,size) }}</section>
 {% elif page_type == 'search' %}
   <header class="page-header"><h1>Search the music catalog</h1><p class="subtitle">Find artists, musical contributors, alternative names, records, genres and places.</p></header>
   <form class="search-form"><input name="q" value="{{ q }}" aria-label="Search music catalog" placeholder="Artist, album, genre or place"><button>Search</button></form>

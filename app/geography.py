@@ -1,13 +1,16 @@
 from database.connection import get_connection
+from app.artist_population import population_predicate
 
 
-def get_country_statistics():
+def get_country_statistics(population="all"):
     """
     Retrieve artist and album counts grouped by
     the artists' stored country codes.
     """
 
-    query = """
+    predicate = population_predicate(population)
+
+    query = f"""
         SELECT
             a.country,
             COUNT(DISTINCT a.artist_id) AS artist_count,
@@ -20,6 +23,7 @@ def get_country_statistics():
 
         WHERE a.country IS NOT NULL
           AND TRIM(a.country) <> ''
+          AND ({predicate})
 
         GROUP BY a.country
         ORDER BY artist_count DESC, a.country;
@@ -41,19 +45,22 @@ def get_country_statistics():
 
     return countries
 
-def get_artists_by_country(country_code):
+def get_artists_by_country(country_code, population="all"):
     """
     Return artists associated with a specific country.
     """
 
-    query = """
+    predicate = population_predicate(population)
+
+    query = f"""
         SELECT
             artist_id,
             name,
             country,
             artist_type
-        FROM artists
-        WHERE UPPER(country) = UPPER(%s)
+        FROM artists a
+        WHERE UPPER(a.country) = UPPER(%s)
+          AND ({predicate})
         ORDER BY name;
     """
 
