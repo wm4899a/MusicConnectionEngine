@@ -1,0 +1,28 @@
+<section class="panel archive-context"
+         id="recording-context"
+         data-url="{{ url_for(
+             'recording_context.recording_context',
+             recording_id=recording.recording_id
+         ) }}">
+
+    <p class="catalog-eyebrow">A closer listen</p>
+
+    <h2>Discover the recording.</h2>
+
+    <p id="recording-context-status" role="status">
+        Loading musical evidence…
+    </p>
+
+    <div id="recording-context-results"
+         class="content-stack"></div>
+
+    <noscript>
+        Enable JavaScript to explore additional recording evidence.
+    </noscript>
+
+</section>
+
+<script type="module"
+        src="{{ url_for('static',
+                        filename='js/recording_context.js') }}">
+</script>

@@ -38,6 +38,11 @@ from app.quick_previews import preview_bp
 
 app.register_blueprint(preview_bp)
 
+from app.recording_context import recording_context_bp
+
+app.register_blueprint(recording_context_bp)
+
+
 app.register_blueprint(discovery_bp)
 
 from app.unified_connections import unified_connections_bp
