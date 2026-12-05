@@ -85,6 +85,41 @@ stage "CATALOG GENRE AND CREDIT RECOVERY" \
     data_pipeline.runners.recover_catalog_evidence \
     --apply --out "logs/final_catalog_recovery_${STAMP}"
 
+stage "AUDIO FEATURE RECOVERY" \
+    "$PYTHON" -u -m data_pipeline.runners.recover_audio_features
+
+stage "AUDIO FEATURE IMPORT" \
+    "$PYTHON" -u -m data_pipeline.runners.import_recording_audio_features \
+    --apply
+
+stage "GENRE ARTICLE ACQUISITION" \
+    "$PYTHON" -u -m data_pipeline.runners.enrich_exploration \
+    genre --apply
+
+stage "MISSING ARTIST IDENTITIES" \
+    "$PYTHON" -u -m scripts.overnight_depth \
+    --worker artist
+
+stage "ARTIST ARTICLE ACQUISITION" \
+    "$PYTHON" -u -m data_pipeline.runners.enrich_exploration \
+    artist --apply
+
+stage "ALBUM DESCRIPTION ACQUISITION" \
+    "$PYTHON" -u -m scripts.overnight_depth \
+    --worker album
+
+stage "HISTORICAL ARTICLE ACQUISITION" \
+    "$PYTHON" -u -m scripts.overnight_depth \
+    --worker history
+
+stage "VERIFIED ARTICLE EXPANSION" \
+    "$PYTHON" -u -m data_pipeline.runners.expand_article_descriptions \
+    --apply
+
+stage "ALBUM LYRICAL ACQUISITION PLANNING" \
+    "$PYTHON" -u -m data_pipeline.runners.plan_album_lyrics \
+    --target 500 --budget 3000
+
 stage "FINAL TEST SUITE" \
     "$PYTHON" -m pytest tests -q
 
