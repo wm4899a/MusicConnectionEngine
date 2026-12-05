@@ -1,0 +1,32 @@
+{% if album.album_id is defined %}
+<section class="panel" id="record-editions">
+    <p class="catalog-eyebrow">Beyond the sleeve</p>
+    <h2>Releases and record labels</h2>
+
+    <p>
+        Explore the different stored editions of this record,
+        their labels, release markets and catalogue numbers.
+    </p>
+
+    <button type="button"
+            class="shop-button shop-button-outline"
+            id="release-editions-button"
+            aria-haspopup="dialog"
+            data-url="{{ url_for(
+                'release_editions.release_editions',
+                album_id=album.album_id
+            ) }}">
+        Explore stored editions →
+    </button>
+
+    <p class="note">
+        Editions may represent reissues, regional releases or
+        other versions rather than the original pressing.
+    </p>
+</section>
+
+<script type="module"
+        src="{{ url_for('static',
+                        filename='js/release_editions.js') }}">
+</script>
+{% endif %}

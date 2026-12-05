@@ -34,14 +34,46 @@ def rows(sql, params=()):
             return [dict(zip(columns, row)) for row in cur.fetchall()]
 
 
+# Prefer verified entity enrichment; otherwise use verified depth references.
+# Keep the selected article, its URL and license together.
+ARTIST_ARTICLE_JOINS = """
+    LEFT JOIN entity_article_enrichment e
+      ON e.entity_kind = 'artist'
+     AND e.entity_id = a.artist_id
+     AND e.wikidata_id = a.wikidata_id
+     AND e.status = 'complete'
+    LEFT JOIN catalog_depth_references r
+      ON r.entity_kind = 'artist'
+     AND r.entity_id = a.artist_id
+     AND r.musicbrainz_id = a.musicbrainz_id
+     AND (a.wikidata_id IS NULL OR r.wikidata_id = a.wikidata_id)
+     AND r.status = 'complete'
+    LEFT JOIN LATERAL (
+        SELECT title, extract, url, license
+        FROM (VALUES
+            (1, e.article_title, e.article_extract,
+                e.article_url, e.article_license),
+            (2, r.article_title, r.article_extract,
+                r.article_url, r.article_license)
+        ) candidate(priority, title, extract, url, license)
+        WHERE NULLIF(TRIM(extract), '') IS NOT NULL
+        ORDER BY priority
+        LIMIT 1
+    ) article ON TRUE
+"""
+
+
 def artist_information(artist_id):
-    summary = rows('''SELECT m.sort_name, a.begin_date, a.end_date,
-        e.article_title, e.article_extract, e.article_url, e.article_license,
-        e.wikidata_description
+    summary = rows(f"""SELECT m.sort_name, a.begin_date, a.end_date,
+        article.title AS article_title,
+        article.extract AS article_extract,
+        article.url AS article_url,
+        article.license AS article_license,
+        COALESCE(e.wikidata_description, r.wikidata_description)
+            AS wikidata_description
         FROM artists a LEFT JOIN artist_catalog_metadata m USING (artist_id)
-        LEFT JOIN entity_article_enrichment e ON e.entity_kind='artist'
-          AND e.entity_id=a.artist_id AND e.wikidata_id=a.wikidata_id AND e.status='complete'
-        WHERE a.artist_id=%s''', (artist_id,))
+        {ARTIST_ARTICLE_JOINS}
+        WHERE a.artist_id=%s""", (artist_id,))
     aliases = rows('''SELECT DISTINCT name, locale, alias_type FROM artist_catalog_aliases
         WHERE artist_id=%s ORDER BY name, locale, alias_type LIMIT 51''', (artist_id,))
     locations = rows('''SELECT a.area_id,a.name,a.area_type,a.ended,aa.association_type

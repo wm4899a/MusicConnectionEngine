@@ -42,6 +42,11 @@ from app.recording_context import recording_context_bp
 
 app.register_blueprint(recording_context_bp)
 
+from app.release_editions import release_editions_bp
+
+app.register_blueprint(release_editions_bp)
+
+
 
 app.register_blueprint(discovery_bp)
 

@@ -3,6 +3,7 @@
 from flask import Blueprint, jsonify, abort
 
 from database.connection import get_connection
+from app.catalog_enrichment import ARTIST_ARTICLE_JOINS
 
 
 preview_bp = Blueprint("quick_previews", __name__)
@@ -12,7 +13,8 @@ QUERIES = {
     "albums": """
         SELECT a.title,
                a.musicbrainz_id::text AS musicbrainz_id,
-               a.release_date::text AS release_date,
+               COALESCE(NULLIF(a.release_date_raw, ''),
+                        a.release_date::text) AS release_date,
                (
                    SELECT string_agg(
                        DISTINCT ar.name, ', ' ORDER BY ar.name
@@ -23,7 +25,10 @@ QUERIES = {
                ) AS artist_names,
                r.article_extract AS description,
                r.article_url AS source_url,
-               r.article_license AS source_license
+               r.article_license AS source_license,
+               CASE WHEN r.article_extract IS NOT NULL
+                    THEN 'Wikipedia contributors'
+               END AS source_name
         FROM albums a
         LEFT JOIN catalog_depth_references r
           ON r.entity_kind = 'album'
@@ -33,7 +38,7 @@ QUERIES = {
         WHERE a.album_id = %s
     """,
 
-    "artists": """
+    "artists": f"""
         SELECT a.name AS title,
                a.artist_type,
                a.country,
@@ -41,33 +46,19 @@ QUERIES = {
                a.begin_date::text AS begin_date,
                a.end_date::text AS end_date,
                COALESCE(
-                   NULLIF(TRIM(e.article_extract), ''),
-                   NULLIF(TRIM(r.article_extract), ''),
+                   article.extract,
                    NULLIF(TRIM(a.description), '')
                ) AS description,
+               article.url AS source_url,
+               article.license AS source_license,
                CASE
-                   WHEN NULLIF(TRIM(e.article_extract), '')
-                        IS NOT NULL THEN e.article_url
-                   WHEN NULLIF(TRIM(r.article_extract), '')
-                        IS NOT NULL THEN r.article_url
-               END AS source_url,
-               CASE
-                   WHEN NULLIF(TRIM(e.article_extract), '')
-                        IS NOT NULL THEN e.article_license
-                   WHEN NULLIF(TRIM(r.article_extract), '')
-                        IS NOT NULL THEN r.article_license
-               END AS source_license
+                   WHEN article.extract IS NOT NULL
+                       THEN 'Wikipedia contributors'
+                   WHEN NULLIF(TRIM(a.description), '') IS NOT NULL
+                       THEN 'Stored catalog description'
+               END AS source_name
         FROM artists a
-        LEFT JOIN entity_article_enrichment e
-          ON e.entity_kind = 'artist'
-         AND e.entity_id = a.artist_id
-         AND e.wikidata_id = a.wikidata_id
-         AND e.status = 'complete'
-        LEFT JOIN catalog_depth_references r
-          ON r.entity_kind = 'artist'
-         AND r.entity_id = a.artist_id
-         AND r.musicbrainz_id = a.musicbrainz_id
-         AND r.status = 'complete'
+        {ARTIST_ARTICLE_JOINS}
         WHERE a.artist_id = %s
     """,
 
