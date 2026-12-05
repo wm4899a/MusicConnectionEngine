@@ -8,6 +8,7 @@ from app import catalog_enrichment as enrichment
 
 from database.connection import get_connection
 from app.album_details import get_album_details
+from app.archive_context import album_archive, artist_archive
 from app.artist_profiles import get_artist_profile
 from app.geography import get_country_statistics
 from app.genres.graph import load_genre_graph
@@ -536,7 +537,8 @@ def artist(artist_id):
     info = enrichment.artist_information(artist_id)
     info['summary']['article_url'] = safe_reference(info['summary'].get('article_url'))
     return render('artist', profile=profile, info=info, area_labels=enrichment.AREA_LABELS,
-                  rows=rows[(page-1)*size:page*size],total=len(rows), page=page, size=size)
+                  rows=rows[(page-1)*size:page*size],total=len(rows), page=page, size=size,
+                  archive=artist_archive(profile, info))
 
 
 def album_extra(album_id, page):
@@ -595,10 +597,17 @@ def album(album_id):
         abort(404)
     page = page_number()
     audio, instruments, tracks, total, release_id = album_extra(album_id, page)
+    personnel = enrichment.album_personnel(album_id)
+    story = album_story(album_id)
+
     return render('album', album=detail, audio=audio, instruments=instruments,
                   rows=tracks, total=total, page=page, size=50, release_id=release_id,
-                  personnel=enrichment.album_personnel(album_id), story=album_story(album_id),
-                  lineage=album_lineage(album_id))
+                  personnel=personnel, story=story,
+                  lineage=album_lineage(album_id),
+                  archive=album_archive(
+                      detail, audio, instruments, personnel,
+                      total, release_id, story
+                  ))
 
 
 @lru_cache(maxsize=1)

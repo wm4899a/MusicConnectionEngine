@@ -1126,3 +1126,79 @@ body {
 #lab-methodology-dialog {
     padding: 1rem;
 }
+
+/* Evidence-rich musical archive */
+
+.archive-context {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-left: 4px solid #718362;
+}
+
+.archive-context h2,
+.archive-context h3,
+.archive-context p {
+    margin: 0;
+}
+
+.archive-introduction {
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.archive-metrics {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 135px), 1fr)
+    );
+    gap: .75rem;
+}
+
+.archive-metric {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+}
+
+.archive-metric strong {
+    color: var(--color-primary);
+    font-size: 1.4rem;
+    overflow-wrap: anywhere;
+}
+
+.archive-metric span {
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.archive-metric small {
+    color: var(--color-text-muted);
+    font-size: .75rem;
+    line-height: 1.4;
+}
+
+.archive-threads {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+}
+
+.archive-threads a {
+    padding: .5rem .75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: .85rem;
+}
+
+.archive-threads a:hover,
+.archive-threads a:focus-visible {
+    background: var(--color-surface-muted);
+    text-decoration: underline;
+}
