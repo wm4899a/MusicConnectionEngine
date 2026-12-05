@@ -54,6 +54,11 @@ from app.unified_connections import unified_connections_bp
 
 app.register_blueprint(unified_connections_bp)
 
+from app.precomputed_discovery import precomputed_discovery_bp
+
+app.register_blueprint(precomputed_discovery_bp)
+
+
 from app.thematic_discovery import thematic_discovery_bp
 
 app.register_blueprint(thematic_discovery_bp)

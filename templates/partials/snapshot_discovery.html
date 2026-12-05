@@ -1,0 +1,35 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='css/snapshot_discovery.css') }}">
+<section {% if discovery_kind == 'recording' %}class="panel"{% else %}class="snapshot-extension"{% endif %}
+         id="snapshot-discovery"
+         data-kind="{{ discovery_kind }}"
+         data-url="{{ url_for('precomputed_discovery.explore_snapshot', kind=discovery_kind, entity_id=discovery_id) }}">
+    {% if discovery_kind == 'album' %}
+    <h3>Go beyond related records</h3>
+    <p>Follow a listening journey across places and eras, or explore a musical neighborhood.</p>
+    {% else %}
+    <p class="catalog-eyebrow">Keep exploring</p>
+    <h2>Find another sound</h2>
+    <p>Discover recordings with similar measured audio characteristics.</p>
+    {% endif %}
+    <button type="button" class="snapshot-action" data-snapshot-load>
+        {% if discovery_kind == 'album' %}Explore journeys and neighborhoods{% else %}Explore similar recordings{% endif %}
+    </button>
+    <p data-snapshot-status role="status" aria-live="polite"></p>
+    <div data-snapshot-results class="content-stack" aria-busy="false"></div>
+    {% if discovery_kind == 'album' %}
+    <details data-snapshot-comparison hidden>
+        <summary>Compare experimental ranking models</summary>
+        <p class="note">These rankings use a frozen research catalog. The related records above use the live catalog and your discovery preferences.</p>
+        <label>Research model
+            <select data-snapshot-mode>
+                <option value="unified">All seven dimensions</option>
+                <option value="genre">Genre only</option>
+                <option value="musical">Genre, instruments and audio</option>
+            </select>
+        </label>
+        <div data-snapshot-neighbors class="content-stack"></div>
+    </details>
+    {% endif %}
+    <noscript>Enable JavaScript to explore these connections.</noscript>
+</section>
+<script type="module" src="{{ url_for('static', filename='js/snapshot_discovery.js') }}"></script>

@@ -55,6 +55,9 @@
     </header>
 
     {% include "partials/recording_context.html" %}
+    {% with discovery_kind='recording', discovery_id=recording.recording_id %}
+        {% include "partials/snapshot_discovery.html" %}
+    {% endwith %}
 
     <div class="recording-content-grid">
 

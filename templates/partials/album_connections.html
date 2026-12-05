@@ -69,5 +69,8 @@
         </a>
     </div>
 
+    {% with discovery_kind='album', discovery_id=album.album_id %}
+        {% include "partials/snapshot_discovery.html" %}
+    {% endwith %}
     <noscript>Enable JavaScript to explore related albums.</noscript>
 </section>
