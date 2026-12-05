@@ -14,6 +14,9 @@ from pathlib import Path
 import requests
 
 from database.connection import get_connection
+from data_pipeline.runners.lyrics_acquisition_checkpoint import (
+    AcquisitionCheckpoint,
+)
 from data_pipeline.runners.import_recording_lyrics import (
     import_lyrics,
 )
@@ -29,7 +32,7 @@ def normalize(text):
     )
 
 
-def load_candidates(limit):
+def load_candidates(limit, excluded_ids=()):
 
     with get_connection() as conn:
         with conn.cursor() as cur:
@@ -56,6 +59,9 @@ def load_candidates(limit):
                       AND l.source_version = '2025-03-19'
                       AND l.identity_status = 'candidate'
                       AND r.length_ms > 0
+                      AND NOT (
+                          l.source_record_id = ANY(%s::text[])
+                      )
                       AND NOT EXISTS (
                           SELECT 1
                           FROM recording_lyrics existing
@@ -68,7 +74,7 @@ def load_candidates(limit):
                 FROM candidates
                 ORDER BY artist_rank, MD5(recording_id::text)
                 LIMIT %s
-            """, (limit,))
+            """, (list(excluded_ids), limit))
 
             rows = cur.fetchall()
 
@@ -197,6 +203,7 @@ def main():
     parser.add_argument("--limit", type=int, default=100)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--review", type=Path)
+    parser.add_argument("--checkpoint", type=Path)
 
     args = parser.parse_args()
 
@@ -209,8 +216,23 @@ def main():
     if args.apply:
         review, reviewed_at = load_review(args.review)
 
-    candidates = load_candidates(args.limit)
+    if args.checkpoint and not args.apply:
+        parser.error("--checkpoint requires --apply")
+
+    checkpoint = (
+        AcquisitionCheckpoint(args.checkpoint)
+        if args.checkpoint else None
+    )
+
+    excluded_ids = (
+        checkpoint.excluded_ids() if checkpoint else []
+    )
+
+    candidates = load_candidates(args.limit, excluded_ids)
+
+    print("Previously deferred candidates:", len(excluded_ids))
     counts = Counter()
+    retry_after = None
 
     print("\nLRCLIB LYRICS ACQUISITION")
     print("=" * 75)
@@ -240,9 +262,13 @@ def main():
                     allow_redirects=False,
                 )
 
-                if response.status_code in (429, 503):
+                if (
+                    response.status_code == 429
+                    or 500 <= response.status_code < 600
+                ):
 
                     counts["throttled"] += 1
+                    retry_after = response.headers.get("Retry-After")
 
                     print("Server throttled or unavailable.")
                     print("Retry-After:",
@@ -253,11 +279,35 @@ def main():
                 if response.status_code != 200:
 
                     counts[f"http_{response.status_code}"] += 1
+
+                    if checkpoint and response.status_code in (404, 410):
+                        checkpoint.defer(
+                            source_id, rid,
+                            f"http_{response.status_code}"
+                        )
+
+                    if response.status_code not in (404, 410):
+                        counts["fatal_http_error"] += 1
+                        print("Unexpected HTTP status:", response.status_code)
+                        break
+
                     continue
 
                 data = response.json()
 
-                text = validate_response(candidate, data)
+                try:
+                    text = validate_response(candidate, data)
+                except ValueError as exc:
+                    counts["validation_failed"] += 1
+
+                    if checkpoint:
+                        checkpoint.defer(source_id, rid, str(exc))
+
+                    print(
+                        f"[{index}] Recording {rid}: {exc}",
+                        flush=True,
+                    )
+                    continue
 
                 counts["validated"] += 1
 
@@ -286,16 +336,17 @@ def main():
 
             except ValueError as exc:
 
-                counts["validation_failed"] += 1
+                counts["processing_failed"] += 1
 
                 print(
                     f"[{index}] Recording {rid}: "
-                    f"validation or import rejected"
+                    f"processing or import failed: {exc}"
                 )
 
             except requests.RequestException:
 
                 counts["request_failed"] += 1
+                break
 
             finally:
                 time.sleep(1)
@@ -309,18 +360,18 @@ def main():
     print("DISPLAY SCOPE: PRIVATE ACADEMIC APPLICATION")
     print("LRCLIB ACQUISITION COMPLETE")
 
-    if (
-        counts["throttled"]
-        or counts["request_failed"]
-        or any(
-            count > 0 and (
-                key.startswith("http_5")
-                or key in ("http_401", "http_403")
-            )
-            for key, count in counts.items()
-        )
-    ):
+    print("ACQUISITION_RESULT_JSON:", json.dumps({
+        "selected": len(candidates),
+        "counts": dict(counts),
+        "retry_after": retry_after,
+    }), flush=True)
+
+    if counts["processing_failed"] or counts["fatal_http_error"]:
         raise SystemExit(1)
+
+    if counts["throttled"] or counts["request_failed"]:
+        raise SystemExit(75)
+
 
 
 if __name__ == "__main__":
