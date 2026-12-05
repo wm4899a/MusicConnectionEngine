@@ -7,6 +7,14 @@ from flask import Blueprint, abort, jsonify, redirect, render_template, request,
 from app import catalog_enrichment as enrichment
 
 from database.connection import get_connection
+from app.artist_credits import get_artist_credits
+from app.artist_population import (
+    ALBUM_ASSOCIATED,
+    DEFAULT_POPULATION,
+    POPULATION_CLASSIFICATION,
+    POPULATION_LABELS,
+    population_predicate,
+)
 from app.album_details import get_album_details
 from app.archive_context import album_archive, artist_archive
 from app.artist_profiles import get_artist_profile
@@ -78,7 +86,7 @@ def safe_reference(value):
 
 
 def page_url(param, page):
-    arguments = {key: request.args[key] for key in ('q', 'country', 'initial', 'page', 'album_page', 'artist_page', 'descendants', 'view', 'role', 'area_page', 'size') if key in request.args}
+    arguments = {key: request.args[key] for key in ('q', 'country', 'initial', 'page', 'album_page', 'artist_page', 'descendants', 'view', 'role', 'area_page', 'size', 'population', 'credit_page') if key in request.args}
     arguments.update(request.view_args or {})
     arguments[param] = page
     return url_for(request.endpoint, **arguments)
@@ -427,6 +435,15 @@ def about():
 def artists():
     q, page = search_term(), page_number()
     size = page_size()
+
+    population = request.args.get(
+        'population', DEFAULT_POPULATION
+    )
+
+    try:
+        predicate = population_predicate(population)
+    except ValueError:
+        abort(400, 'Invalid artist population.')
     country = request.args.get('country', '').strip().upper()
     initial = request.args.get('initial', '').strip().upper()
     if country and (len(country) != 2 or not country.isascii() or not country.isalpha()):
@@ -434,12 +451,18 @@ def artists():
     if initial and initial != '#' and (len(initial) != 1 or not initial.isascii() or not initial.isalpha()):
         abort(400, 'Invalid initial.')
     rows, total = catalog_page(f'''SELECT a.artist_id,a.name,a.artist_type,a.country,
-        {enrichment.SORT_NAME} AS sort_name FROM artists a
+        {enrichment.SORT_NAME} AS sort_name,
+        {POPULATION_CLASSIFICATION} AS population_label
+        FROM artists a
         LEFT JOIN artist_catalog_metadata m USING (artist_id)
-        WHERE {enrichment.ARTIST_FILTER} AND (%s = '' OR upper(a.country) = %s)''',
+        WHERE ({predicate})
+          AND {enrichment.ARTIST_FILTER}
+          AND (%s = '' OR upper(a.country) = %s)''',
         (*enrichment.artist_filter_params(q, initial),country,country), 'lower(sort_name), artist_id', page, size)
     return render('artists', rows=rows, total=total, page=page, size=size,
-                  q=q, country=country, initial=initial)
+                  q=q, country=country, initial=initial,
+                  population=population,
+                  population_labels=POPULATION_LABELS)
 
 
 @explore_bp.get('/explore/albums')
@@ -510,9 +533,17 @@ def search():
     q = search_term()
     results = {}
     if q:
-        results['artists'] = query_rows(f'''SELECT a.artist_id,a.name,a.country,{enrichment.SORT_NAME} AS sort_name
-            FROM artists a LEFT JOIN artist_catalog_metadata m USING (artist_id)
-            WHERE {enrichment.ARTIST_FILTER} ORDER BY (lower(a.name)=lower(%s)) DESC,lower({enrichment.SORT_NAME}),a.artist_id LIMIT 12''',
+        results['artists'] = query_rows(f'''SELECT a.artist_id, a.name, a.country, a.artist_type,
+            {enrichment.SORT_NAME} AS sort_name,
+            {POPULATION_CLASSIFICATION} AS population_label
+            FROM artists a
+            LEFT JOIN artist_catalog_metadata m USING (artist_id)
+            WHERE {enrichment.ARTIST_FILTER}
+            ORDER BY (lower(a.name)=lower(%s)) DESC,
+                     ({ALBUM_ASSOCIATED}) DESC,
+                     lower({enrichment.SORT_NAME}),
+                     a.artist_id
+            LIMIT 12''',
             (*enrichment.artist_filter_params(q,''),q))
         results['albums'] = decorate_albums(query_rows('''SELECT a.album_id,a.title,a.release_date,a.musicbrainz_id FROM albums a
             WHERE strpos(lower(a.title),lower(%s))>0 OR EXISTS (SELECT 1 FROM artist_albums aa
@@ -534,11 +565,17 @@ def artist(artist_id):
     page = page_number()
     size = page_size(default=10)
     rows = profile['albums']
+    contributions = get_artist_credits(
+        artist_id,
+        page_number('credit_page'),
+        query_rows,
+    )
     info = enrichment.artist_information(artist_id)
     info['summary']['article_url'] = safe_reference(info['summary'].get('article_url'))
     return render('artist', profile=profile, info=info, area_labels=enrichment.AREA_LABELS,
                   rows=rows[(page-1)*size:page*size],total=len(rows), page=page, size=size,
-                  archive=artist_archive(profile, info))
+                  archive=artist_archive(profile, info),
+                  contributions=contributions)
 
 
 def album_extra(album_id, page):

@@ -1,0 +1,79 @@
+<section class="panel" id="artist-credits">
+    <h2>Musical contributions</h2>
+
+    <p class="note">
+        Documented roles on recordings and release editions,
+        separate from the artist's linked discography.
+    </p>
+
+    {% if contributions.total %}
+        <p>
+            <strong>
+                {{ '{:,}'.format(contributions.total) }}
+            </strong>
+            documented credits
+        </p>
+
+        <div class="catalog-chips">
+            {% for item in contributions.roles %}
+                <span>
+                    {{ item.role|capitalize }}
+                    ({{ '{:,}'.format(item.credit_count) }})
+                </span>
+            {% endfor %}
+        </div>
+
+        {{ pages(
+            contributions.total,
+            contributions.page,
+            contributions.size,
+            'credit_page'
+        ) }}
+
+        <div class="catalog-list">
+            {% for item in contributions.rows %}
+                <div class="catalog-row">
+                    <strong>
+                        {% if item.recording_id %}
+                            <a href="/explore/recordings/{{ item.recording_id }}">
+                                {{ item.recording_title or 'Recording' }}
+                            </a>
+                        {% elif item.album_id %}
+                            <a href="{{ url_for(
+                                'explore.album',
+                                album_id=item.album_id
+                            ) }}">
+                                {{ item.release_title or 'Release edition' }}
+                            </a>
+                        {% endif %}
+                    </strong>
+
+                    <span>
+                        {{ item.role|capitalize }}
+
+                        {% if item.credited_as %}
+                            · Credited as {{ item.credited_as }}
+                        {% endif %}
+
+                        {% if item.release_id %}
+                            · Release edition credit
+                        {% else %}
+                            · Recording credit
+                        {% endif %}
+
+                        · {{ item.source_name }}
+                    </span>
+                </div>
+            {% endfor %}
+        </div>
+
+        {{ pages(
+            contributions.total,
+            contributions.page,
+            contributions.size,
+            'credit_page'
+        ) }}
+    {% else %}
+        <p>No documented contributions are currently available.</p>
+    {% endif %}
+</section>
