@@ -1,0 +1,957 @@
+original_name,country,priority,matched_name,musicbrainz_id,score,status,reason
+Zokela,CF,P1,,,,no_match,No search results
+Laetitia Zonzambé,CF,P1,Laetitia Zonzambé,2039e000-0b43-4686-becf-bf4714894069,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Idylle Mamba,CF,P1,,,,no_match,No search results
+Bibi Tanga,CF,P1,Bibi Tanga,4e13d5bb-44bd-4823-ad7e-e8190aa77dbc,100,needs_review,Search score or country did not match
+Mounira Mitchala,TD,P1,Mounira Mitchala,b8032597-0f8d-4e7b-8704-3a5e15ac9248,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+H'Sao,TD,P1,H’Sao,5a9c751e-eaa7-47e9-ac39-ea405d49da8d,100,needs_review,Search score or country did not match
+Sultan Guy,TD,P1,,,,no_match,No search results
+Mawndoé,TD,P1,,,,no_match,No search results
+Chari Jazz,TD,P1,,,,no_match,No search results
+Piruchi Apo,GQ,P1,,,,needs_review,No exact normalized canonical name
+Nélida Karr,GQ,P1,,,,no_match,No search results
+Alex Ikot,GQ,P1,,,,no_match,No search results
+Maelé,GQ,P1,Maelé,fb7d5ac3-9fdf-44dc-9863-9376966a0873,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Hijas del Sol,GQ,P1,,,,needs_review,No exact normalized canonical name
+Dece Face,GQ,P1,,,,no_match,No search results
+Ngal Madunga,GQ,P1,Ngal Madunga,66ae2832-a39a-4238-8435-36daa809dffb,100,needs_review,Search score or country did not match
+Pierre-Claver Akendengué,GA,P1,,,,no_match,No search results
+Patience Dabany,GA,P1,Patience Dabany,2836910a-958c-49c3-8d57-ac51bbb383a4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Annie-Flore Batchiellilys,GA,P1,Annie-Flore Batchiellilys,28dd3d75-7101-4fc0-9059-191ff63e714c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Oliver N'Goma,GA,P1,Oliver N’Goma,6e72a62b-2098-4d8c-9feb-b8f4c23a4a7d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Shan'L,GA,P1,,,,no_match,No search results
+Tita Nzebi,GA,P1,Tita Nzebi,679f1563-2da9-42d2-9961-8ba60cfb1601,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Les Bantous de la Capitale,CG,P1,Les Bantous de la Capitale,f6f3efdb-2c1c-4f42-81b2-f92979e42308,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Roga Roga,CG,P1,Roga-Roga,fdb25d72-6a90-43d6-ab1e-a34426c6feb9,100,needs_review,Search score or country did not match
+Extra Musica,CG,P1,Extra Musica,ba9adb12-a71f-4895-afd4-f5bcee449473,100,needs_review,Search score or country did not match
+Jean-Serge Essous,CG,P1,Jean Serge Essous,fdb4d709-fad2-46fa-9cb3-7fd269f30592,100,needs_review,Search score or country did not match
+Pamelo Mounk’a,CG,P1,Pamelo Mounk’a,7614d716-7391-448b-b937-d52f66cadd46,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aurlus Mabélé,CG,P1,Aurlus Mabélé,aa68e70a-f15a-4583-89c5-61784bb782f3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tchico Tchicaya,CG,P1,,,,no_match,No search results
+Khadja Nin,BI,P1,Khadja Nin,1a472ec5-97b1-482d-b17a-9a3d6b3dbcaf,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jean-Pierre Nimbona,BI,P1,,,,no_match,No search results
+Sat-B,BI,P1,Sat-B,cf02f607-5a03-453d-964e-ebb40b75ecf0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Big Fizzo,BI,P1,,,,no_match,No search results
+Lion Story,BI,P1,,,,needs_review,No exact normalized canonical name
+Natacha Burundi,BI,P1,,,,no_match,No search results
+Akeza Burundi,BI,P1,,,,no_match,No search results
+Groupe RTD,DJ,P1,Groupe RTD,97ea00fd-a6b3-4acf-a413-cba66c415748,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Abdi Deqsi,DJ,P1,,,,no_match,No search results
+Bereket Mengisteab,ER,P1,,,,no_match,No search results
+Yemane Barya,ER,P1,,,,no_match,No search results
+Faytinga,ER,P1,Faytinga,922ae620-acce-4d57-bfd9-ee6add5cf84a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Abraham Afewerki,ER,P1,Abraham Afewerki,89835cb6-8ccb-4a92-b19e-214353fbcd5c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Helen Meles,ER,P1,Helen Meles,3a3175b8-cb6b-435c-b210-ba60d1a1b6c5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yohannes Tikabo,ER,P1,Yohannes Tikabo,d88207fb-4f2e-40b0-98e5-d6301babf991,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Osman Abdelrahim,ER,P1,,,,no_match,No search results
+Wambali Mkandawire,MW,P1,,,,no_match,No search results
+Lucius Banda,MW,P1,,,,needs_review,No exact normalized canonical name
+Black Missionaries,MW,P1,Black Missionaries,82945de9-856b-4a06-831e-138acd618570,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Faith Mussa,MW,P1,Faith Mussa,818bcce3-4066-4849-8e45-c91e1d5db93c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Esau Mwamwaya,MW,P1,Esau Mwamwaya,7debfb89-a832-4fd1-853f-2c82a9220205,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tay Grin,MW,P1,Tay Grin,644062c7-0e0a-4d43-bec1-d9bae703fcef,100,needs_review,Search score or country did not match
+Lazarus Chigwandali,MW,P1,,,,no_match,No search results
+Mingas,MZ,P1,Mingas,867b8573-0610-4a89-96b5-baab4ac252f7,100,needs_review,Search score or country did not match
+Wazimbo,MZ,P1,Wazimbo,722f4d9c-bdfd-421d-9ad2-57a776005b96,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Stewart Sukuma,MZ,P1,Stewart Sukuma,9ed3f393-cd9b-444d-8787-db96f0a265c2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ghorwane,MZ,P1,Ghorwane,7ba22880-978f-4e4c-849a-3baf167fc9c0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Moreira Chonguiça,MZ,P1,,,,needs_review,No exact normalized canonical name
+Lizha James,MZ,P1,Lizha James,07d9fa7b-f873-49b0-8be9-f1a57566fce0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Azagaia,MZ,P1,Azagaia,5c2070b6-3249-46a1-aaf9-970afa80963f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Cécile Kayirebwa,RW,P1,Cécile Kayirebwa,9f6b69f9-6d6c-4508-8099-5cf39b442168,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Meddy,RW,P1,Meddy,7b402414-a4aa-46de-be8f-3f72d666c8c4,100,ambiguous,Competing high-score search result
+The Ben,RW,P1,The Ben,fb22ee48-f34a-4cef-ace8-b75af5c3484a,99,needs_review,Search score or country did not match
+Christopher Muneza,RW,P1,Christopher Muneza,568c3178-5fb2-4b07-bcfa-0d808e220800,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bruce Melodie,RW,P1,Bruce Melodie,fc59551c-7998-4790-a7eb-1deacd2b2567,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Teta Diana,RW,P1,,,,no_match,No search results
+Mariya Yohana,RW,P1,,,,no_match,No search results
+Emmanuel Jal,SS,P1,Emmanuel Jal,0ca5108c-fd3b-4de7-93a0-da7666a39c3e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yaba Angelosi,SS,P1,Yaba Angelosi,a6ab755b-1d84-4900-9272-251d55229a64,100,needs_review,Search score or country did not match
+Mary Boyoi,SS,P1,Mary Boyoi,5318c1ba-5c70-4fb4-bbbb-55fdfa16c096,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dynamq,SS,P1,Dynamq,192e73cb-f67a-4674-9c9e-bb133f090d22,100,needs_review,Search score or country did not match
+Silver X,SS,P1,Silver-X,f8db193c-4fca-44a3-8701-da03ea99310b,100,needs_review,Search score or country did not match
+Lady Kola,SS,P1,,,,no_match,No search results
+Queen Zee,SS,P1,Queen Zee,ea8278b5-99af-4322-802c-fc8f3e8af6da,100,needs_review,Search score or country did not match
+Maddox Ssematimba,UG,P1,,,,no_match,No search results
+Juliana Kanyomozi,UG,P1,Juliana Kanyomozi,2ebb73f7-5120-4e4c-a518-24ec7d988d71,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bobi Wine,UG,P1,Bobi Wine,1077d757-4d9f-451a-8f1e-3912110512f1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Eddy Kenzo,UG,P1,Eddy Kenzo,9dbcc131-1092-4ced-95d6-eeb8b300dca5,100,needs_review,Search score or country did not match
+Afrigo Band,UG,P1,,,,needs_review,No exact normalized canonical name
+Philly Lutaaya,UG,P1,,,,no_match,No search results
+Maurice Kirya,UG,P1,Maurice Kirya,20e59c0b-27b7-4ffc-9285-35bf17805cb3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nass El Ghiwane,MA,P1,Nass el Ghiwane,cbcd5eaa-0d67-4269-b0d5-05f2988d7c69,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jil Jilala,MA,P1,,,,no_match,No search results
+Hoba Hoba Spirit,MA,P1,Hoba Hoba Spirit,e3cf0e04-abbe-4bd9-ba26-257d62a53725,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Oum,MA,P1,Oum,d5099437-811e-4cba-909a-c3d263e1ae89,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Hindi Zahra,MA,P1,Hindi Zahra,34964ede-3103-4023-93c8-ee514abdcb3b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aïta Mon Amour,MA,P1,Aïta Mon Amour,13d57a03-a23e-4497-a09c-72f464a87e3d,100,needs_review,Search score or country did not match
+Saad Lamjarred,MA,P1,,,,no_match,No search results
+Mariem Hassan,EH,P1,Mariem Hassan,256dbf70-70ec-48cf-a2cf-ba05dc4dd203,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aziza Brahim,EH,P1,Aziza Brahim,752f9b80-3d8b-4ec1-86cf-30095a82ff1e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+El Wali,EH,P1,El Wali,1aeedc77-ca82-4a5a-9c85-a80fa546e239,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Culture Spears,BW,P1,Culture Spears,aa1c0c10-c6fc-45d2-82d6-1ad3010eafd7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Vee Mampeezy,BW,P1,Vee Mampeezy,13a8ca8c-43ef-4af2-8775-878a349f6164,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Franco Lesokwane,BW,P1,,,,no_match,No search results
+Charma Gal,BW,P1,,,,no_match,No search results
+Mpho Sebina,BW,P1,Mpho Sebina,5886d416-2b9a-4f72-a85a-2ddf7220f336,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sereetsi and the Natives,BW,P1,Sereetsi & The Natives,af079452-282c-45fd-8925-100c978c43b1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kgwanyape,BW,P1,,,,needs_review,No exact normalized canonical name
+Nawal,KM,P1,,,,ambiguous,Multiple exact names
+Mikidache,KM,P1,Mikidache,806d4672-7274-4759-9290-065049970344,100,needs_review,Search score or country did not match
+Chamsia Sagaf,KM,P1,Chamsia Sagaf,88e26ce4-f22d-4917-9a41-6a752e286105,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Cheikh Mc,KM,P1,Cheikh MC,784cc991-9f4f-4cfd-996a-ad4b4089b737,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mwezi WaQ.,KM,P1,Mwezi Waq.,275b7599-ad14-42c9-97b8-50ec7e8aecbc,100,needs_review,Search score or country did not match
+Bholoja,SZ,P1,Bholoja,a9fd78ee-70cb-4d29-b1ec-e92b99659922,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sands,SZ,P1,,,,needs_review,Search results truncated; uniqueness not established
+Amanda Mo,SZ,P1,,,,no_match,No search results
+Qibho Intalektual,SZ,P1,,,,no_match,No search results
+Nomalungelo Dladla,SZ,P1,,,,no_match,No search results
+Zamo Dlamini,SZ,P1,,,,no_match,No search results
+Tšepo Tshola,LS,P1,,,,needs_review,No exact normalized canonical name
+Kommanda Obbs,LS,P1,Kommanda Obbs,7f7deb4a-93a1-4c12-9039-99d0a59975ee,100,needs_review,Search score or country did not match
+Letsema Matsela,LS,P1,,,,no_match,No search results
+Maleh,LS,P1,,,,ambiguous,Multiple exact names
+Mosotho Chakela,LS,P1,Mosotho Chakela,79098dbc-9b30-49cf-ac91-bc9d718d33fa,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kaya,MU,P1,,,,needs_review,Search results truncated; uniqueness not established
+Cassiya,MU,P1,Cassiya,03575e37-4880-4fd6-bbe0-6a4cfb83ceb4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Menwar,MU,P1,Menwar,2c9155fa-6cc3-4ec2-91a6-e1b519b157f5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alain Ramanisum,MU,P1,Alain Ramanisum,079dbbc7-c88f-4a58-87f4-220607800661,100,needs_review,Search score or country did not match
+Linzy Bacbotte,MU,P1,Linzy Bacbotte,7596ec5d-0e15-4b3e-97b2-8ad5c3a5db16,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Zulu,MU,P1,,,,needs_review,Search results truncated; uniqueness not established
+Eric Triton,MU,P1,Eric Triton,600c6f1f-5cb1-4424-ac40-3034917b7b07,100,needs_review,Search score or country did not match
+Gazza,NA,P1,,,,ambiguous,Multiple exact names
+The Dogg,NA,P1,,,,no_match,No search results
+Elemotho,NA,P1,Elemotho,626608e3-ff25-44b5-a9ee-97d20e627524,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Erna Chimu,NA,P1,,,,no_match,No search results
+Shishani,NA,P1,Shishani,772f3c01-36eb-4e4c-9076-73d763e8ca7f,100,needs_review,Search score or country did not match
+Ras Sheehama,NA,P1,Ras Sheehama,a88c4fa7-07f6-4986-b470-a5daf3bdb14f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jackson Kaujeua,NA,P1,Jackson Kaujeua,9ddaca35-47dd-4e95-a89a-97287860c222,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Patrick Victor,SC,P1,Patrick Victor,931a9fd1-1461-4e65-a5a4-a485e5c7c8fe,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jean-Marc Volcy,SC,P1,Jean-Marc Volcy,6c423802-d410-4165-a176-cba405bec43a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Grace Barbé,SC,P1,Grace Barbé,0f09eba7-fb15-41d2-b7b0-b10b71ce227d,100,needs_review,Search score or country did not match
+Sandra Esparon,SC,P1,Sandra Esparon,316c770c-6c46-420f-8f8b-100d2e2c7685,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Joe Samy,SC,P1,,,,no_match,No search results
+Cesária Évora,CV,P1,Cesária Évora,ceafdf2f-bc18-4b99-8c71-d1834b0065c3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mayra Andrade,CV,P1,Mayra Andrade,e746ec27-6f34-4442-b897-96fd85f769fe,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tito Paris,CV,P1,Tito Paris,71d3b800-9759-4ed8-bd2b-87b317e5a34a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bana,CV,P1,,,,ambiguous,Multiple exact names
+Paulino Vieira,CV,P1,Paulino Vieira,eb8cb3ca-76b6-4535-b129-b0d191689866,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lura,CV,P1,Lura,f00b1fac-38f3-4fa9-99a5-d6a40e18041b,100,needs_review,Search score or country did not match
+Tcheka,CV,P1,Tcheka,29c4abc0-5a26-4644-a95a-ba7affc0264e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Super Mama Djombo,GW,P1,Super Mama Djombo,0896c83a-66e8-4515-a680-0abff3c9d4e4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Zé Manel,GW,P1,,,,ambiguous,Multiple exact names
+Karyna Gomes,GW,P1,Karyna Gomes,97943c9f-1ee8-4992-a25b-b50c9ba2cf55,100,needs_review,Search score or country did not match
+Eneida Marta,GW,P1,Eneida Marta,f189108f-f5f7-409a-8cc6-7f5bc9d64892,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Binhan Quimor,GW,P1,,,,no_match,No search results
+Manecas Costa,GW,P1,Manecas Costa,db7f3c1c-3f14-4e33-ba8a-c589a08b13a0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Patche di Rima,GW,P1,Patche Di Rima,a5d8f797-31f9-4dbd-89b7-d254ba5d1a90,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Miatta Fahnbulleh,LR,P1,Miatta Fahnbulleh,54c29ca7-9459-4980-914a-34ad68b0a66e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fatu Gayflor,LR,P1,,,,no_match,No search results
+Takun J,LR,P1,,,,no_match,No search results
+Deng,LR,P1,,,,needs_review,No exact normalized canonical name
+JZyNo,LR,P1,JZyNo,83c9caa1-7a4d-4b8a-b25a-1246de4cfe70,100,needs_review,Search score or country did not match
+Soul Fresh,LR,P1,,,,no_match,No search results
+CIC,LR,P1,Cic,3edf90dc-0325-4b16-a219-093b9b3786bd,96,needs_review,Search score or country did not match
+Dimi Mint Abba,MR,P1,Dimi Mint Abba,8c7bb863-d74c-478b-ad17-d6a96a8a6f8d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Noura Mint Seymali,MR,P1,Noura Mint Seymali,5fe8cdd0-e642-43f7-9138-fe5c707ddc38,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Malouma,MR,P1,Malouma,64018a63-ebd5-47e9-94bb-fc90b8bc68d2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ouleya Mint Amartichitt,MR,P1,,,,no_match,No search results
+Weddou,MR,P1,,,,no_match,No search results
+Ahmedou Ahmed Lowla,MR,P1,,,,no_match,No search results
+S. E. Rogie,SL,P1,S. E. Rogie,b4b747f3-6248-4ac0-92f2-3ee0b37e1ab3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sierra Leone's Refugee All Stars,SL,P1,Sierra Leone’s Refugee All Stars,9dd40fc0-d29a-4168-84e3-36357e9159ac,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ahmed Janka Nabay,SL,P1,Ahmed Janka Nabay,c87e01c1-f6cf-466b-bbd7-7dcecf600865,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bai Kamara Jr.,SL,P1,Bai Kamara Jr,473c8daa-2b75-4b2b-8269-60eace3a3d04,100,needs_review,Search score or country did not match
+Emmerson Bockarie,SL,P1,,,,no_match,No search results
+Lady Felicia,SL,P1,,,,no_match,No search results
+Steady Bongo,SL,P1,,,,no_match,No search results
+África Negra,ST,P1,África Negra,86174c3f-3ea4-4348-a6b2-ae47c72490e5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Leoninos,ST,P1,,,,no_match,No search results
+João Seria,ST,P1,,,,needs_review,No exact normalized canonical name
+Calema,ST,P1,Calema,903df603-76f8-4e39-9c3d-c1d15377ae91,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bella Bellow,TG,P1,Bella Bellow,c8102e4c-f37c-4ba0-8d33-534ad0558a05,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Toofan,TG,P1,Toofan,ebff8899-0047-40e4-bb34-46300393707d,100,needs_review,Search score or country did not match
+King Mensah,TG,P1,King Mensah,d4fb7a7a-1112-4f4b-872d-be2876387e01,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jimi Hope,TG,P1,,,,no_match,No search results
+Elom 20ce,TG,P1,Elom 20ce,d5af6d6a-c333-454b-abfa-cdaee34d70ce,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Amen Viana,TG,P1,Amen Viana,1560f05d-a270-4201-9610-b2c266fd12cc,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Akofa Akoussah,TG,P1,,,,needs_review,Existing normalized name or invalid candidate
+Short Shirt,AG,P1,,,,needs_review,No exact normalized canonical name
+Swallow,AG,P1,,,,ambiguous,Multiple exact names
+Burning Flames,AG,P1,Burning Flames,6fabb83a-3e54-49e8-97e4-4f9bc6148e9b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+King Obstinate,AG,P1,King Obstinate,2b7bd44f-20f0-448f-8859-5dc7afa8255e,100,needs_review,Search score or country did not match
+Tian Winter,AG,P1,Tian Winter,d07342b1-7f6c-4987-8634-66c74a97242c,100,needs_review,Search score or country did not match
+Randal Corsen,CW,P1,Randal Corsen,e2ecd84a-c4e0-457c-bff9-8c33d1662bf5,100,needs_review,Search score or country did not match
+Izaline Calister,CW,P1,Izaline Calister,00048fb7-31f0-40e5-b240-ae8174d59147,100,needs_review,Search score or country did not match
+Shirma Rouse,CW,P1,Shirma Rouse,95052a7e-7ac0-45ca-8839-fc296ffdde04,100,needs_review,Search score or country did not match
+Tania Kross,CW,P1,Tania Kross,253450d0-3425-4e33-b0ba-fc84da0c90f3,100,needs_review,Search score or country did not match
+Jeon,CW,P1,Jeon,e9361cf8-ff08-4cb8-ba9b-b18f88e21a31,97,needs_review,Search score or country did not match
+Exile One,DM,P1,Exile One,b5b13315-06f5-4a8b-86fc-bfbd25c21dc2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+WCK,DM,P1,,,,ambiguous,Multiple exact names
+Triple Kay International,DM,P1,Triple Kay International,4e1eaf01-39ce-4f58-b29d-4b7065ac6d25,100,needs_review,Search score or country did not match
+Midnight Groovers,DM,P1,Midnight Groovers,7cc2f75b-2e68-41c3-943a-d1da33fc176b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Michele Henderson,DM,P1,Michele Henderson,2f0f5964-a48e-4005-95e5-ec3c8f5dd023,100,needs_review,Search score or country did not match
+Ophelia Marie,DM,P1,,,,no_match,No search results
+Juan Luis Guerra,DO,P1,Juan Luis Guerra,c3dcad1b-1380-4a94-98d8-3f8272f19df6,93,needs_review,Search score or country did not match
+Milly Quezada,DO,P1,Milly Quezada,824a74bb-5218-4f88-ae17-dbca9daa24ad,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Johnny Ventura,DO,P1,Johnny Ventura,5459db1c-a96f-4749-9cbe-4a572825455c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fernandito Villalona,DO,P1,,,,no_match,No search results
+El Prodigio,DO,P1,El Prodigio,2ee29275-42b4-4ac7-9ef0-65734946d37a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fefita La Grande,DO,P1,Fefita la Grande,218f5dac-9650-4eac-945a-47c2e15f8cac,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Vicente García,DO,P1,Vicente García,2f1507e5-6e8b-4a67-828e-5ce3f75c1281,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tallpree,GD,P1,,,,api_error,MusicBrainz search unavailable
+Mr Killa,GD,P1,Mr. Killa,17a40902-03ff-4a06-a6d7-dbe40deb3ace,100,needs_review,Search score or country did not match
+Ajamu,GD,P1,,,,needs_review,No exact normalized canonical name
+Inspector,GD,P1,,,,ambiguous,Multiple exact names
+Jab King,GD,P1,,,,no_match,No search results
+Malavoi,MQ,P1,Malavoi,5871ab3e-f48b-46ba-b036-03f81e81d8ad,100,needs_review,Search score or country did not match
+Kali,MQ,P1,,,,needs_review,Search results truncated; uniqueness not established
+Max Cilla,MQ,P1,,,,api_error,MusicBrainz search unavailable
+Ralph Thamar,MQ,P1,Ralph Thamar,dcf8d1d3-f34f-4a74-b2b6-20f5044c22e7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jocelyne Béroard,MQ,P1,Jocelyne Béroard,21c48caf-4d15-4541-b7d3-103117c6db0b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dédé Saint-Prix,MQ,P1,Dédé Saint-Prix,9bad4167-0612-4d29-827c-15f379cb4237,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Victor O,MQ,P1,Victor O,52f6a0a4-7716-4884-9624-916d39bbeb2f,100,needs_review,Search score or country did not match
+Small Axe Band,KN,P1,Small Axe Band,369e4c2d-41f4-46ef-9fe9-052ee1248390,100,needs_review,Search score or country did not match
+Nu Vybes Band International,KN,P1,,,,no_match,No search results
+Sugar Band,KN,P1,,,,needs_review,No exact normalized canonical name
+Byron Messia,KN,P1,Byron Messia,95615407-2a8d-4d89-970e-dea64ff3955f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dejour,KN,P1,Dejour,2dd49f4e-30f4-4b9b-b177-ebdb841149fa,100,needs_review,Search score or country did not match
+Teddyson John,LC,P1,Teddyson John,1cfaf98a-a0e1-460d-907a-bcc3a177d406,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ricky T,LC,P1,Ricky T,e5f96761-b8a3-4223-be85-e9bd9cef2bef,100,needs_review,Search score or country did not match
+Ezra D'Funmachine,LC,P1,Ezra D'Funmachine,9df5a299-f93b-4989-a1ba-8feeef0c9216,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ronald 'Boo' Hinkson,LC,P1,,,,no_match,No search results
+Arthur Allain,LC,P1,Arthur Allain,784ee865-0135-4a44-84e6-3cce81398061,100,needs_review,Search score or country did not match
+Kevin Lyttle,VC,P1,Kevin Lyttle,94cb9444-aa8e-43cf-9816-839d90023a44,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Skinny Fabulous,VC,P1,Skinny Fabulous,8210feac-f432-4481-b0f0-7ee86868a0e0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fireman Hooper,VC,P1,,,,no_match,No search results
+Problem Child,VC,P1,,,,ambiguous,Multiple exact names
+Luta,VC,P1,Luta,e9daa867-63f2-4299-85e6-10799fba6f87,100,needs_review,Search score or country did not match
+Calypso Rose,TT,P1,Calypso Rose,ed4a6b66-f07f-41cb-9e5d-ea47d40beba6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mighty Sparrow,TT,P1,Mighty Sparrow,ab7b79e9-2671-40c7-a540-838f75b0c04e,100,needs_review,Search score or country did not match
+Lord Kitchener,TT,P1,Lord Kitchener,2b3f31fe-44d8-4861-950c-a653ec92ed7b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+David Rudder,TT,P1,David Rudder,5007d876-cd84-4773-b55f-32353ba45a47,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Machel Montano,TT,P1,Machel Montano,cf5ffa07-4fb4-47a1-9d61-8721ae9af576,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bunji Garlin,TT,P1,Bunji Garlin,41efa16f-03e8-4a59-b925-6c6685ad148f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fay-Ann Lyons,TT,P1,Fay‐Ann Lyons,4c928aaf-c1d6-4d0b-bb53-a1db0f5bf4a5,100,needs_review,Search score or country did not match
+Andy Palacio,BZ,P1,Andy Palacio,447b84f6-9932-4c1a-94d2-f085a204e809,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Paul Nabor,BZ,P1,Paul Nabor,cc362ea9-ee4c-453c-b537-fed7dd7ac8bc,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+The Garifuna Collective,BZ,P1,The Garifuna Collective,748fefbb-93a8-456e-b087-d94690f6d68c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Supa G,BZ,P1,Supa G,e0267b8c-9d17-4f44-8414-bde1fff9d3e4,100,needs_review,Search score or country did not match
+Tanya Carter,BZ,P1,,,,no_match,No search results
+Leela Vernon,BZ,P1,,,,no_match,No search results
+Debi Nova,CR,P1,Debi Nova,551a74e2-fe5c-4923-9a0d-15bc1fd837bd,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Editus,CR,P1,,,,needs_review,No exact normalized canonical name
+Malpaís,CR,P1,Malpaís,5a12467f-1164-4f36-ac0a-80270dab60df,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gandhi,CR,P1,,,,api_error,MusicBrainz search unavailable
+Guadalupe Urbina,CR,P1,Guadalupe Urbina,5b63e425-a6fc-48cf-97ce-423bedaf1086,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sonámbulo Psicotropical,CR,P1,,,,no_match,No search results
+Patterns,CR,P1,,,,ambiguous,Multiple exact names
+Álvaro Torres,SV,P1,,,,ambiguous,Multiple exact names
+Los Hermanos Flores,SV,P1,Los Hermanos Flores,2852784b-c764-4693-9407-5b766ccbff74,100,needs_review,Search score or country did not match
+Shaka y Dres,SV,P1,,,,no_match,No search results
+Adhesivo,SV,P1,Adhesivo,c1cca74d-a6b0-4ff9-a1d8-44982ecb23fb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Marito Rivera y su Grupo Bravo,SV,P1,,,,no_match,No search results
+Los Vikings de Usulután,SV,P1,,,,no_match,No search results
+Gaby Moreno,GT,P1,Gaby Moreno,4aec1363-ab7a-4de2-a253-c529eeec55bd,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ricardo Arjona,GT,P1,Ricardo Arjona,40627299-0979-45ba-8924-2af5fdc36ea8,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alux Nahual,GT,P1,Alux Nahual,b1b1b60a-821c-4b70-898e-d1690af4c644,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bohemia Suburbana,GT,P1,Bohemia Suburbana,09e32bf4-4bac-4487-be9a-6eb8dc84a71a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Malacates Trébol Shop,GT,P1,Malacates Trébol Shop,ae0fd50f-f03c-4635-bcf9-e4e2706cfc3b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sara Curruchich,GT,P1,Sara Curruchich,56846ea9-bfd0-446f-83a5-3ac6b64eb08d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rebeca Lane,GT,P1,Rebeca Lane,71f6c5c2-ba58-4e8c-b3fb-cbfb8aa65865,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aurelio Martínez,HN,P1,,,,needs_review,No exact normalized canonical name
+Guillermo Anderson,HN,P1,Guillermo Anderson,585d93f3-6c3a-4d22-b08f-7f043d2014de,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Polache,HN,P1,,,,no_match,No search results
+Banda Blanca,HN,P1,,,,api_error,MusicBrainz search unavailable
+Kazzabe,HN,P1,Kazzabe,875e4ebc-1142-4fc3-a72d-366a89f2158c,100,needs_review,Search score or country did not match
+El Chevo,HN,P1,El Chevo,4f9b399c-0a89-4a4b-aac5-ab5506c2c657,100,needs_review,Search score or country did not match
+Delirium,HN,P1,,,,ambiguous,Multiple exact names
+Carlos Mejía Godoy,NI,P1,Carlos Mejía Godoy,574257e9-156c-4a16-8297-9ce86d727c93,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Luis Enrique,NI,P1,,,,ambiguous,Multiple exact names
+Katia Cardenal,NI,P1,Katia Cardenal,6553e0fd-c735-4478-8a17-c0909bb16d3d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Perrozompopo,NI,P1,PerroZompopo,ee2eda9e-62be-4bc9-9c8d-518772bcdd4f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+La Cuneta Son Machín,NI,P1,La Cuneta Son Machín,d4f9ebe0-1f9a-4134-82ae-0337c4548d77,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Norma Helena Gadea,NI,P1,Norma Helena Gadea,6bf60139-003d-48d4-adf2-316dce170dee,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Otto de la Rocha,NI,P1,,,,no_match,No search results
+Nive Nielsen & The Deer Children,GL,P1,,,,no_match,No search results
+Nanook,GL,P1,,,,ambiguous,Multiple exact names
+Sumé,GL,P1,,,,needs_review,No exact normalized canonical name
+Rasmus Lyberth,GL,P1,Rasmus Lyberth,0a7088fd-31a8-41f4-8def-9777fd76c3a3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Julie Berthelsen,GL,P1,Julie Berthelsen,a6a419b6-82be-41f4-aea9-d34c83be1b1e,100,needs_review,Search score or country did not match
+Kimmernaq Kjeldsen,GL,P1,,,,no_match,No search results
+Andachan,GL,P1,Andachan,a4fd82ec-4f35-4d5d-af9f-393fb1c5c194,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Julio Jaramillo,EC,P1,Julio Jaramillo,70a11cff-9bed-46a6-9cc2-e6239191bfce,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Carlota Jaramillo,EC,P1,Carlota Jaramillo,d719393c-f801-46e4-9b58-6c7ed5e238ff,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Delfín Quishpe,EC,P1,Delfín Quishpe,11625c29-74a6-48c2-b311-8c3f79b85fad,100,needs_review,Search score or country did not match
+La Toquilla,EC,P1,La Toquilla,370cf64d-fdbb-4a43-b923-ffa0ea5ce59b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mirella Cesa,EC,P1,Mirella Cesa,f7a377d0-b03e-44ef-9039-8fcda3b892f3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Swing Original Monks,EC,P1,Swing Original Monks,cb242eb8-0b81-438c-8be8-fc0e603ebe73,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mariela Condo,EC,P1,,,,no_match,No search results
+Saïna Manotte,GF,P1,Saïna Manotte,ca5d25fa-c978-44bd-8085-d1f19a1bc73f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Chris Combette,GF,P1,Chris Combette,55528cfb-9882-4083-89ea-4130753416ec,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fanny J,GF,P1,Fanny J,bb617b9e-219a-4304-a3e7-32b367acee07,100,needs_review,Search score or country did not match
+La Compagnie Créole,GF,P1,La Compagnie Créole,3a1b3ea4-657d-4a8f-bc1b-ad28fdf66324,100,needs_review,Search score or country did not match
+Eddy Grant,GY,P1,Eddy Grant,0cf0583a-fcfd-4f07-b573-95273ec4bdb5,100,needs_review,Search score or country did not match
+Terry Gajraj,GY,P1,Terry Gajraj,68e1cb12-6444-49fa-a05b-8ca93d2d3344,100,needs_review,Search score or country did not match
+Natural Black,GY,P1,Natural Black,145a23a7-d8dc-402a-b4b4-b0f99fd3a1cb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dave Martins & The Tradewinds,GY,P1,,,,no_match,No search results
+Jomo Primo,GY,P1,,,,no_match,No search results
+Lieve Hugo,SR,P1,Lieve Hugo,81b769cc-95be-4b6b-a963-c50aeb99fdce,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Damaru,SR,P1,Damaru,a6ea5f8c-71b3-44ba-98f4-07be90fb13e3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kenny B,SR,P1,,,,ambiguous,Multiple exact names
+Max Nijman,SR,P1,Max Nijman,8326fad7-b766-4844-bbf6-f1653384cb48,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+La Rouge,SR,P1,,,,ambiguous,Multiple exact names
+Sabrina Starke,SR,P1,Sabrina Starke,72cb7c6c-7043-4731-a71e-900f05b15582,100,needs_review,Search score or country did not match
+Aptijt,SR,P1,Aptijt,747c9929-c45e-47a8-9554-a1ed7f0e05e7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ahmad Zahir,AF,P1,Ahmad Zahir,5a87198c-97d1-437a-ad90-a30f143cfc71,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Farhad Darya,AF,P1,Farhad Darya,9310a5a5-6282-4b46-b21b-8c7b4278e055,100,needs_review,Search score or country did not match
+Aryana Sayeed,AF,P1,Aryana Sayeed,b6074f3c-ff7f-47af-ad46-e65ca1ce4dc9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ustad Sarahang,AF,P1,Ustad Sarahang,53a10171-0986-4fcb-a257-57e193922346,100,needs_review,Search score or country did not match
+Nashenas,AF,P1,Nashenas,38f9865b-f62c-45ab-ba96-1c53f66b075d,100,needs_review,Search score or country did not match
+Hangama,AF,P1,,,,no_match,No search results
+Naghma,AF,P1,Naghma,c27e26b0-4d29-4cae-adc3-dd89eda7d649,100,needs_review,Search score or country did not match
+Gulzada Ryskulova,KG,P1,,,,no_match,No search results
+Mirbek Atabekov,KG,P1,,,,no_match,No search results
+Kanykei,KG,P1,Kanykei,a184c114-d9b9-46ff-b876-ee1f09cbb666,100,needs_review,Search score or country did not match
+Salamat Sadikova,KG,P1,,,,no_match,No search results
+Omar Omurbaev,KG,P1,,,,no_match,No search results
+Ayperi Kubik Kyzy,KG,P1,,,,no_match,No search results
+Daler Nazarov,TJ,P1,Daler Nazarov,6ace8861-2bda-4f78-975d-bfddc0c62719,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Shabnam Surayo,TJ,P1,Shabnam Surayo,06abf1bc-79e5-45dd-ba21-8c82429f3a87,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Farzonai Khurshed,TJ,P1,,,,no_match,No search results
+Nigina Amonkulova,TJ,P1,,,,no_match,No search results
+Manizha,TJ,P1,Manizha,3a8419d3-c8d3-49f4-8f20-727d17700db6,100,needs_review,Search score or country did not match
+Zikriollo Hakimov,TJ,P1,,,,no_match,No search results
+Mähri Pirgulyýewa,TM,P1,Mähri Pirgulyýewa,44796656-4bd6-4868-9bdd-8c99d991486a,100,needs_review,Search score or country did not match
+Murad Sadykov,TM,P1,,,,no_match,No search results
+Döwran Şammyýew,TM,P1,,,,no_match,No search results
+Khusugtun,MN,P1,,,,no_match,No search results
+The HU,MN,P1,,,,ambiguous,Multiple exact names
+Egschiglen,MN,P1,Egschiglen,bfe66bc8-623d-495d-8dec-f79dff5d3a34,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Altan Urag,MN,P1,Altan Urag,19063f26-ad08-4473-a1a9-2ce8eca902c5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Namgar,MN,P1,Namgar,cba56499-8c29-4b3c-8797-7734da9e65e3,100,needs_review,Search score or country did not match
+Tumen Ekh,MN,P1,,,,api_error,MusicBrainz search unavailable
+Batzorig Vaanchig,MN,P1,Batzorig Vaanchig,eea39605-c680-41f4-b1a8-bb12735c2608,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Runa Laila,BD,P1,Runa Laila,36659134-110f-476f-896a-d5b656ae1516,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sabina Yasmin,BD,P1,Sabina Yasmin,cf5268bc-a4ad-4998-b957-37087ee6c0cd,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lalon Shah,BD,P1,,,,needs_review,No exact normalized canonical name
+Abbas Uddin Ahmed,BD,P1,,,,no_match,No search results
+Abdul Alim,BD,P1,Abdul Alim,46ae70a6-ed1d-4c7d-96b6-1523eac6dde0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Azam Khan,BD,P1,Azam Khan,ed3c0672-28e9-42d7-8eff-17e9f29e88b4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Arnob,BD,P1,Arnob,907267db-d40d-4b1c-894a-3ee471df0744,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ugyen Panday,BT,P1,,,,no_match,No search results
+Sonam Wangchen,BT,P1,Sonam Wangchen,ca887380-6975-4b80-9717-3a1f1ea8b940,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jigme Drukpa,BT,P1,Jigme Drukpa,2eef69e6-7f97-4341-b4f5-5b7cddd532bf,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kezang Dorji,BT,P1,Kezang Dorji,acf6946a-6f51-466b-b04b-437cf727d2a2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Zero Degree Atoll,MV,P1,Zero Degree Atoll,0cc0ed6c-fe3f-4cda-86c7-785fa1f019e9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fathimath Lubaina,MV,P1,,,,no_match,No search results
+The Kabans,MV,P1,,,,no_match,No search results
+Sai Htee Saing,MM,P1,,,,no_match,No search results
+Htoo Eain Thin,MM,P1,,,,no_match,No search results
+Lay Phyu,MM,P1,,,,no_match,No search results
+Phyu Phyu Kyaw Thein,MM,P1,Phyu Phyu Kyaw Thein,d2b092ef-a625-4358-b2d3-fac0ac99e7cc,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Iron Cross,MM,P1,,,,ambiguous,Multiple exact names
+Nge Nge,MM,P1,,,,no_match,No search results
+Chit Thu Wai,MM,P1,,,,no_match,No search results
+Aziz Harun,BN,P1,,,,ambiguous,Multiple exact names
+Fakhrul Razi,BN,P1,,,,no_match,No search results
+Sinn Sisamouth,KH,P1,,,,no_match,No search results
+Ros Serey Sothea,KH,P1,,,,no_match,No search results
+Pen Ran,KH,P1,,,,no_match,No search results
+Yos Olarang,KH,P1,,,,no_match,No search results
+Srey Channthy,KH,P1,,,,no_match,No search results
+Kong Nay,KH,P1,,,,no_match,No search results
+Kak Channthy,KH,P1,Kak Channthy,f561a182-eaf9-4ead-8893-a7d77c2591ba,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gesang Martohartono,ID,P1,Gesang Martohartono,991ac93d-20e0-4c1a-adfc-7cb8c426050e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Didi Kempot,ID,P1,Didi Kempot,28275431-bd6f-456d-9511-3d7c783a259b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rhoma Irama,ID,P1,Rhoma Irama,52b05083-8e51-44bb-be29-704db4de1aac,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Iwan Fals,ID,P1,Iwan Fals,326894c5-953a-45ac-9774-bc348a51214d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dewa 19,ID,P1,Dewa 19,a36d5b2b-ccd3-47ec-83fb-73bd69f5687c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Anggun,ID,P1,Anggun,c2543756-c98c-452e-b536-60f2ca877046,100,needs_review,Search score or country did not match
+Dewa Budjana,ID,P1,Dewa Budjana,cc5919cf-cfc0-4d1b-8267-fe9734080a22,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alexandra Bounxouei,LA,P1,Alexandra Bounxouei,b31a3ef3-0cb6-415f-99c6-da5ac36489b7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aluna Thavonsouk,LA,P1,,,,no_match,No search results
+Cells,LA,P1,,,,ambiguous,Multiple exact names
+Ketsana Vilaylack,LA,P1,Ketsana Vilaylack,f4dfb286-3171-4cbf-9414-761ef0f30c18,100,needs_review,Search score or country did not match
+Sophana,LA,P1,,,,no_match,No search results
+Siti Nurhaliza,MY,P1,Siti Nurhaliza,bcf6637d-a789-49c1-b2b2-dc789fb7df02,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+P. Ramlee,MY,P1,P. Ramlee,6b2f4412-a43f-4d3c-9ed2-43f6d4f153d0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sudirman Arshad,MY,P1,,,,no_match,No search results
+Yuna,MY,P1,,,,ambiguous,Multiple exact names
+Sheila Majid,MY,P1,Sheila Majid,9b85d9b7-fb33-45a0-8673-8391ad0088f0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+M. Nasir,MY,P1,M. Nasir,7bf16a7c-2317-41aa-893a-f73d67967018,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Search,MY,P1,,,,ambiguous,Multiple exact names
+Galaxy,TL,P1,,,,needs_review,Search results truncated; uniqueness not established
+Dili Allstars,TL,P1,Dili Allstars,4b29b51a-1ed1-4be0-b9a6-ab5b9cdcb88f,100,needs_review,Search score or country did not match
+Dili City Rockers,TL,P1,,,,no_match,No search results
+Trịnh Công Sơn,VN,P1,Trịnh Công Sơn,71a3bbfa-ccf2-47ff-9183-29540b50b3f1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Phạm Duy,VN,P1,Phạm Duy,613405c0-4418-484d-9494-8187d36e8420,100,needs_review,Search score or country did not match
+Khánh Ly,VN,P1,Khánh Ly,04300279-ca06-4a36-aacb-49a14a994094,100,needs_review,Search score or country did not match
+Văn Cao,VN,P1,Văn Cao,9930d5bb-2d47-4b0c-90a0-70e4741e139f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mỹ Tâm,VN,P1,Mỹ Tâm,74ba5f84-eec4-48f2-b84a-d0dcc8abf36d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sơn Tùng M-TP,VN,P1,Sơn Tùng M-TP,52e64dbf-bb4a-497b-944b-c762301606b6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Hà Anh Tuấn,VN,P1,Hà Anh Tuấn,2d2e0023-d9b0-4f47-8c71-9c86dacdff0a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Omar Al-Abdallat,JO,P1,,,,no_match,No search results
+Aziz Maraka,JO,P1,Aziz Maraka,a04a3ecc-0b46-4aa2-9c33-06aaeb3d07c0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Hani Mitwasi,JO,P1,Hani Mitwasi,74a40383-dae9-4bf7-92f6-40874e7ee631,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Autostrad,JO,P1,Autostrad,63c1f34b-e2e3-4c86-8c9b-86d8cdb06c5e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+El Morabba3,JO,P1,El Morabba3,c23c3c42-43ac-4686-920f-7ffc7d3e1226,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jadal,JO,P1,Jadal,934557ef-1852-4f05-97c5-a8986ada6ce9,100,needs_review,Search score or country did not match
+Akher Zapheer,JO,P1,Akher Zapheer,b998e46c-53de-4bf5-9ec4-e09be9ad4de5,100,needs_review,Search score or country did not match
+Nawal El Kuwaitia,KW,P1,,,,no_match,No search results
+Abdullah Al-Ruwaished,KW,P1,,,,no_match,No search results
+Nabeel Shuail,KW,P1,,,,no_match,No search results
+Shams,KW,P1,,,,ambiguous,Multiple exact names
+Humood AlKhudher,KW,P1,,,,no_match,No search results
+Bashar Al Shatti,KW,P1,,,,no_match,No search results
+Salim Rashid Al-Suri,OM,P1,,,,no_match,No search results
+Salah Al-Zadjali,OM,P1,,,,no_match,No search results
+Ahmed Al-Harthy,OM,P1,,,,no_match,No search results
+Tahira Al Zadjali,OM,P1,,,,no_match,No search results
+Fahad Al Kubaisi,QA,P1,,,,no_match,No search results
+Dana Al Fardan,QA,P1,Dana al-Fardan,147ee421-c92f-4dad-8002-e71925259c1d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Saad Al Fahad,QA,P1,,,,no_match,No search results
+Ali Abdul Sattar,QA,P1,,,,no_match,No search results
+Mohammed Abdu,SA,P1,,,,no_match,No search results
+Talal Maddah,SA,P1,,,,no_match,No search results
+Rabeh Saqer,SA,P1,,,,no_match,No search results
+Dalia Mubarak,SA,P1,,,,no_match,No search results
+Abdul Majeed Abdullah,SA,P1,,,,no_match,No search results
+Ayed,SA,P1,,,,needs_review,No exact normalized canonical name
+Rashed Al-Majed,SA,P1,,,,no_match,No search results
+Hussein Al Jasmi,AE,P1,,,,no_match,No search results
+Ahlam,AE,P1,Ahlam,81f8707d-14aa-4808-bbb9-5ece67c95124,100,needs_review,Search score or country did not match
+Balqees Fathi,AE,P1,,,,no_match,No search results
+Mehad Hamad,AE,P1,,,,no_match,No search results
+Fayez Al Saeed,AE,P1,,,,no_match,No search results
+Shamma Hamdan,AE,P1,,,,no_match,No search results
+Eida Al Menhali,AE,P1,,,,no_match,No search results
+Ahmed Fathi,YE,P1,Ahmed Fathi,0fcb5d17-c126-4814-b871-560532e3d8bc,100,needs_review,Search score or country did not match
+Abu Bakr Salem,YE,P1,,,,no_match,No search results
+Mohammed Murshid Naji,YE,P1,,,,no_match,No search results
+Abdulrab Idris,YE,P1,,,,no_match,No search results
+Faisal Alawi,YE,P1,,,,no_match,No search results
+Ayoob Tarish,YE,P1,,,,no_match,No search results
+Salem Ba Swaid,YE,P1,,,,no_match,No search results
+Alim Qasimov,AZ,P1,Alim Qasimov,53379c81-7201-46fa-9515-cf4d8c96a83b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fargana Qasimova,AZ,P1,Fargana Qasimova,75a7dc5c-545e-475a-9159-bb71009e6443,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rashid Behbudov,AZ,P1,,,,no_match,No search results
+Vagif Mustafazadeh,AZ,P1,,,,no_match,No search results
+Aziza Mustafa Zadeh,AZ,P1,,,,needs_review,Existing normalized name or invalid candidate
+Uzeyir Hajibeyov,AZ,P1,,,,no_match,No search results
+Zeynab Khanlarova,AZ,P1,,,,no_match,No search results
+Michalis Hatzigiannis,CY,P1,,,,no_match,No search results
+Anna Vissi,CY,P1,,,,no_match,No search results
+Alkinoos Ioannidis,CY,P1,,,,no_match,No search results
+Monsieur Doumani,CY,P1,Monsieur Doumani,addb5762-3af6-4ce6-bbcd-333a2962c0fb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Zdob și Zdub,MD,P1,,,,api_error,MusicBrainz artist details unavailable
+Carla's Dreams,MD,P1,Carla’s Dreams,487c0b1c-4406-4818-a63d-bdf99d34a189,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+O-Zone,MD,P1,,,,api_error,MusicBrainz search unavailable
+Natalia Barbu,MD,P1,Natalia Barbu,4af46e6b-6bd3-4dbe-9eee-cb6c122dd175,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+SunStroke Project,MD,P1,SunStroke Project,42789179-3785-482b-be34-10dcb3ce0cea,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nelly Ciobanu,MD,P1,Nelly Ciobanu,82e52817-701b-453d-b192-73b54af72f01,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alternosfera,MD,P1,Alternosfera,fed48f12-6a89-417e-9490-a8d864653294,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rambo Amadeus,ME,P1,Rambo Amadeus,fd673f97-a906-4eed-89a8-f58fe28ccc30,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Knez,ME,P1,Knez,03fea9d4-d5e0-40bc-bd1e-e578e9885bc2,100,needs_review,Search score or country did not match
+Who See,ME,P1,Who See,51b7b094-c761-4f4b-a3ac-5296f2f0acb1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sergej Ćetković,ME,P1,Sergej Ćetković,e528713f-e966-4524-b9b7-38ff54bab8f1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Miladin Šobić,ME,P1,Miladin Šobić,b08347ba-c0d6-4d8d-b415-97905cc24769,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nina Žižić,ME,P1,Nina Žižić,9809fe57-6451-4fc7-a874-9f8e67979e12,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Toše Proeski,MK,P1,,,,no_match,No search results
+Esma Redžepova,MK,P1,Esma Redžepova,903123a5-f9b0-4cac-aece-747cf0dad732,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Vlatko Stefanovski,MK,P1,Vlatko Stefanovski,e9d87fc2-2961-4e12-a56e-67fe1f8be2b9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Simon Trpčeski,MK,P1,,,,no_match,No search results
+Karolina Gočeva,MK,P1,,,,no_match,No search results
+Foltin,MK,P1,Foltin,6b12ffa7-9688-40b8-9aa2-405db68d8b1e,100,needs_review,Search score or country did not match
+Kiril Džajkovski,MK,P1,Kiril Džajkovski,87d4efc5-c4a8-422b-9f8c-ea94c2eb4d0f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Will Crummer,CK,P1,,,,no_match,No search results
+Vaimutu String Band,CK,P1,,,,no_match,No search results
+Jake Numanga,CK,P1,,,,no_match,No search results
+Sam V,CK,P1,Sam V,cdcf4934-67a7-4439-ab85-374277cb1cae,100,needs_review,Search score or country did not match
+Laisa Vulakoro,FJ,P1,Laisa Vulakoro,89e560f4-7337-465b-b97e-463ab6dff5b5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+George Veikoso,FJ,P1,,,,no_match,No search results
+Saimone Vuatalevu,FJ,P1,,,,no_match,No search results
+InsideOut Fiji,FJ,P1,,,,no_match,No search results
+Francisco Bhagwan,FJ,P1,Francisco Bhagwan,2485490e-f63d-40fd-99fc-f55e6c40ef41,100,needs_review,Search score or country did not match
+Kali Tui,FJ,P1,,,,no_match,No search results
+Bobby Holcomb,PF,P1,Bobby Holcomb,63dea0b0-077d-444e-958f-0fc948524cc9,100,needs_review,Search score or country did not match
+Angelo,PF,P1,,,,api_error,MusicBrainz search unavailable
+Te Ava Piti,PF,P1,Te Ava Piti,b9ef9d3b-b48b-4a31-a2e0-d5e6c430af34,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ken Carlter,PF,P1,Ken Carlter,469e6b75-65d9-4bbf-a30d-59885436933a,100,needs_review,Search score or country did not match
+Toa'Ura,PF,P1,,,,no_match,No search results
+Michel Poroi,PF,P1,,,,no_match,No search results
+Tymo95,KI,P1,,,,no_match,No search results
+Elijah L,KI,P1,,,,no_match,No search results
+Toka-N-Tarawa,KI,P1,,,,no_match,No search results
+Teidy Boy,KI,P1,,,,no_match,No search results
+Antoo G,KI,P1,,,,no_match,No search results
+Gurejele,NC,P1,Gurejele,ac1b1db4-4c26-4fb5-9968-928b8db83d9e,100,needs_review,Search score or country did not match
+Edou,NC,P1,Edou,a47c8824-0bc4-4b10-8d8d-587c81be278f,100,needs_review,Search score or country did not match
+Nâ Bwe,NC,P1,,,,no_match,No search results
+Xodre,NC,P1,,,,no_match,No search results
+George Telek,PG,P1,George Telek,dfa4c19e-8dd0-4e75-bd0e-5c7c16e1a0ca,100,needs_review,Search score or country did not match
+Sanguma,PG,P1,Sanguma,79ebaf22-9e91-4177-b397-60bce5dc220e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Anslom,PG,P1,Anslom,63c67b05-32cd-4361-b484-b4f3b08ecab2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Richard Mogu,PG,P1,Richard Mogu,bbc23778-46ae-4e09-833d-046236e91273,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mereani Masani,PG,P1,,,,no_match,No search results
+Sprigga Mek,PG,P1,Sprigga Mek,c57b4998-9f45-4ecb-ab0a-596363f154a9,100,needs_review,Search score or country did not match
+Ragga Siai,PG,P1,,,,no_match,No search results
+The Five Stars,WS,P1,,,,ambiguous,Multiple exact names
+Punialava'a,WS,P1,,,,no_match,No search results
+Lole Usoali'i,WS,P1,,,,no_match,No search results
+Vaniah Toloa,WS,P1,Vaniah Toloa,37544f3f-a01d-4af3-99e7-fa53094552d3,100,needs_review,Search score or country did not match
+Pacific Soul,WS,P1,,,,no_match,No search results
+Sharzy,SB,P1,,,,no_match,No search results
+JahBoy,SB,P1,,,,ambiguous,Multiple exact names
+Onetox,SB,P1,Onetox,2dac8fae-44d2-4510-86c6-8d5c753a9021,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dezine,SB,P1,Dezine,9b37883f-a47b-48d9-945e-e6865b72c08b,100,needs_review,Search score or country did not match
+DMP,SB,P1,,,,ambiguous,Multiple exact names
+Rosie Delmah,SB,P1,Rosie Delmah,60f1c9dc-f39d-4a65-bf77-c439bc43ef80,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jaro Local,SB,P1,Jaro Local,0ec6c318-9ce4-48c8-907d-cd49ecd32da4,100,needs_review,Search score or country did not match
+Angela Afeaki,TO,P1,,,,api_error,MusicBrainz search unavailable
+The Tonga Sisters,TO,P1,,,,no_match,No search results
+Velody Riddimz,TO,P1,Velody Riddimz,193bd73a-3f5a-4c4d-8b77-5c2b84af0084,100,needs_review,Search score or country did not match
+Loa Pole'o,TO,P1,,,,no_match,No search results
+Funga Veimumuni Group,TO,P1,Funga Veimumuni Group,d095245b-4551-4766-9703-23b926611497,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Vanessa Quai,VU,P1,Vanessa Quai,c671df79-7232-44ce-bef9-e8b5c60a9953,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Narasirato,VU,P1,Narasirato,45eb2526-6f20-4327-a3ba-c2cd01e2688b,100,needs_review,Search score or country did not match
+Vanuatu Women's Water Music Group,VU,P1,,,,no_match,No search results
+Mantis,VU,P1,,,,needs_review,Search results truncated; uniqueness not established
+Black Sistas,VU,P1,,,,no_match,No search results
+Stan and the Earth Force,VU,P1,,,,no_match,No search results
+Tio,VU,P1,,,,ambiguous,Multiple exact names
+Manu Dibango,CM,P2,,,,needs_review,Existing normalized name or invalid candidate
+Francis Bebey,CM,P2,Francis Bebey,fab6adab-b46f-45f8-8700-bc44408ba583,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Anne-Marie Nzié,CM,P2,Anne‐Marie Nzié,b3168af2-179b-45c8-b3e4-ab8c04216acc,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Richard Bona,CM,P2,Richard Bona,202936c9-063b-492a-a20e-cc15ce97aaa1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Charlotte Dipanda,CM,P2,Charlotte Dipanda,83fdb043-d1b7-4a01-96d6-52a70d6a5395,100,needs_review,Search score or country did not match
+Lady Ponce,CM,P2,Lady Ponce,243a31cc-672e-43ed-b4d5-25ad137fad69,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Franco Luambo Makiadi,CD,P2,,,,no_match,No search results
+Tabu Ley Rochereau,CD,P2,Tabu Ley Rochereau,85a694a0-dde9-4d79-a3b5-11950be0f3de,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Papa Wemba,CD,P2,Papa Wemba,07f9fb91-1147-4532-a522-ac36dacd1c72,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Koffi Olomidé,CD,P2,Koffi Olomidé,45d921dd-aaf9-4f72-9a8c-101ec24b9186,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Grand Kallé,CD,P2,,,,needs_review,No exact normalized canonical name
+Zaiko Langa Langa,CD,P2,,,,needs_review,No exact normalized canonical name
+Mulatu Astatke,ET,P2,,,,no_match,No search results
+Mahmoud Ahmed,ET,P2,,,,needs_review,No exact normalized canonical name
+Tilahun Gessesse,ET,P2,,,,no_match,No search results
+Tewodros Kassahun,ET,P2,,,,no_match,No search results
+Aster Aweke,ET,P2,Aster Aweke,a9a3acea-e026-44ac-90d5-7768eaf183ed,100,needs_review,Search score or country did not match
+Gigi,ET,P2,,,,needs_review,Search results truncated; uniqueness not established
+Hailu Mergia,ET,P2,Hailu Mergia,0b40d946-2362-4445-90f6-a3a5f333bd30,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ayub Ogada,KE,P2,Ayub Ogada,2e9c624b-f2d6-456d-9778-8d0b004b8ffa,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Eric Wainaina,KE,P2,Eric Wainaina,80dabf58-79bb-4470-b5ba-a8a7dd0447cd,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Suzanna Owiyo,KE,P2,Suzanna Owiyo,84a30ec1-2f38-49ba-86f9-dfe0da16e0a0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sauti Sol,KE,P2,Sauti Sol,a8457fc0-32f9-4b1a-b908-7e9c0bcc80b9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Muthoni Drummer Queen,KE,P2,Muthoni Drummer Queen,249f3780-1a08-4d31-bbde-f524d1cf9ce3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Makadem,KE,P2,Makadem,178f0ec6-56f1-42b9-a47b-f8dcfa20c702,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nyashinski,KE,P2,Nyashinski,86af3be2-f551-4bd7-9012-7f39bf7c98f1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tarika,MG,P2,Tarika,26f6d5b4-137f-451d-aadc-74ae204dc5b3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mahaleo,MG,P2,Mahaleo,16083734-d64a-44b5-bd7c-eab5ceb426fe,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+D'Gary,MG,P2,D’Gary,612fcd72-c4a5-47df-bbdd-7e4b3292873a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jaojoby,MG,P2,Jaojoby,0aa93c31-29b9-44e7-b594-7c7211b34d47,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rossy,MG,P2,,,,ambiguous,Multiple exact names
+Lala Njava,MG,P2,Lala Njava,810bc3d7-6165-4f77-9771-f61ba70bbe7c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Razia Said,MG,P2,,,,needs_review,No exact normalized canonical name
+Maryam Mursal,SO,P2,Maryam Mursal,90011f80-8a51-4776-a6e0-09d83726eedb,100,needs_review,Search score or country did not match
+Saado Ali Warsame,SO,P2,,,,no_match,No search results
+Waaberi,SO,P2,Waaberi,42a50d56-5c14-4b41-98b5-5e82306b87db,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Magool,SO,P2,Magool,180547e9-c696-496c-8ac7-fd040a3c7236,100,needs_review,Search score or country did not match
+K'naan,SO,P2,K’naan,ee421ee4-f861-405d-8730-29cb512dfdbd,100,needs_review,Search score or country did not match
+Aar Maanta,SO,P2,,,,no_match,No search results
+Hasan Adan Samatar,SO,P2,,,,api_error,MusicBrainz search unavailable
+Mohammed Wardi,SD,P2,,,,no_match,No search results
+Abdel Karim al Kabli,SD,P2,,,,no_match,No search results
+Abdel Gadir Salim,SD,P2,Abdel Gadir Salim,7681f1f0-39cd-4030-a9b0-77d86639a67f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alsarah,SD,P2,Alsarah,f3b95dc9-552d-44b3-a73e-797e77dd3025,100,needs_review,Search score or country did not match
+Sharhabil Ahmed,SD,P2,,,,no_match,No search results
+Kamal Tarbas,SD,P2,,,,no_match,No search results
+Rasha,SD,P2,,,,ambiguous,Multiple exact names
+Bi Kidude,TZ,P2,Bi Kidude,cce86049-37c7-4c8e-8921-9a410bc7ea82,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Siti binti Saad,TZ,P2,Siti binti Saad,f962d805-8383-4ed2-af9e-ca4a739e00a1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Saida Karoli,TZ,P2,Saida Karoli,b9c18ef8-115e-4c18-9950-de50fef16b31,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Remmy Ongala,TZ,P2,Remmy Ongala,f644d496-87f8-42d4-aeff-71c5708e8a01,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Diamond Platnumz,TZ,P2,Diamond Platnumz,a4dd4cc7-576d-4126-9780-75a48741234e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Vanessa Mdee,TZ,P2,Vanessa Mdee,89a576d7-45b0-4e6d-9035-20107206f035,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Culture Musical Club,TZ,P2,,,,needs_review,No exact normalized canonical name
+Khaled,DZ,P2,,,,ambiguous,Multiple exact names
+Rachid Taha,DZ,P2,Rachid Taha,04dd1f61-c21b-4d6a-b110-55b3c1309fa0,100,needs_review,Search score or country did not match
+Cheb Mami,DZ,P2,Cheb Mami,634ef2ec-ffe2-4846-ba68-156f852bf5cb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Warda Al-Jazairia,DZ,P2,,,,no_match,No search results
+Idir,DZ,P2,,,,ambiguous,Multiple exact names
+Djamel Allam,DZ,P2,Djamel Allam,7d6b3bf9-5ef7-4724-9b38-eee35c072c90,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Umm Kulthum,EG,P2,,,,no_match,No search results
+Abdel Halim Hafez,EG,P2,,,,no_match,No search results
+Mohammed Abdel Wahab,EG,P2,,,,no_match,No search results
+Sayed Darwish,EG,P2,,,,ambiguous,Multiple exact names
+Mohamed Mounir,EG,P2,,,,no_match,No search results
+Hisham Abbas,EG,P2,,,,no_match,No search results
+Ahmed Fakroun,LY,P2,,,,api_error,MusicBrainz search unavailable
+Hamid El Shaeri,LY,P2,,,,no_match,No search results
+Mohamed Hassan,LY,P2,,,,needs_review,No exact normalized canonical name
+Ali Al-Kilani,LY,P2,,,,no_match,No search results
+Dania Ben Sassi,LY,P2,Dania Ben Sassi,c68d7153-f462-4883-82cc-00f2edac6840,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lotfi Bouchnak,TN,P2,,,,no_match,No search results
+Anouar Brahem,TN,P2,,,,needs_review,Existing normalized name or invalid candidate
+Saber Rebaï,TN,P2,,,,no_match,No search results
+Fawzi Chekili,TN,P2,Fawzi Chekili,5342efd9-8a83-4d36-a4ef-16bf1d84b472,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Emel Mathlouthi,TN,P2,,,,no_match,No search results
+Amina Fakhet,TN,P2,Amina Fakhet,39e00556-04d5-4559-b268-3ca67f68ff07,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bonga,AO,P2,,,,needs_review,Existing normalized name or invalid candidate
+Waldemar Bastos,AO,P2,Waldemar Bastos,0bb5e108-b41d-46cd-969e-69d34d1acdfe,100,needs_review,Search score or country did not match
+Teta Lando,AO,P2,Teta Lando,41a1128d-5d13-4312-b7ea-81d359ed44d6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Paulo Flores,AO,P2,Paulo Flores,27e464ba-5b3f-4764-9519-c1bb0962c776,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yuri da Cunha,AO,P2,Yuri da Cunha,11187a17-37ef-4064-ba79-13af844e47eb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Don Kikas,AO,P2,Don Kikas,780e43be-3582-43fc-bbfa-7d4a03623f50,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Amanaz,ZM,P2,,,,needs_review,Existing normalized name or invalid candidate
+Ngozi Family,ZM,P2,,,,needs_review,Existing normalized name or invalid candidate
+Rikki Ililonga,ZM,P2,,,,needs_review,Existing normalized name or invalid candidate
+Paul Ngozi,ZM,P2,Paul Ngozi,399a6026-aa31-4a6b-b347-82c2636b4fd4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mosi-O-Tunya,ZM,P2,,,,no_match,No search results
+The Peace,ZM,P2,,,,ambiguous,Multiple exact names
+Oliver Mtukudzi,ZW,P2,,,,needs_review,Existing normalized name or invalid candidate
+Thomas Mapfumo,ZW,P2,Thomas Mapfumo,c17caac7-7667-4c8c-b54e-0aac360b37b6,100,needs_review,Search score or country did not match
+Stella Chiweshe,ZW,P2,Stella Chiweshe,d1d9cfa4-43b2-4acf-8971-4b429a0b4473,100,needs_review,Search score or country did not match
+Chiwoniso Maraire,ZW,P2,,,,no_match,No search results
+Mokoomba,ZW,P2,Mokoomba,2634a915-e8e9-4fa2-8075-81aea0c8e640,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bhundu Boys,ZW,P2,Bhundu Boys,11fe85b6-8be3-4b15-a738-7a268061918b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Angélique Kidjo,BJ,P2,,,,needs_review,Existing normalized name or invalid candidate
+Orchestre Poly-Rythmo de Cotonou,BJ,P2,,,,no_match,No search results
+Gnonnas Pedro,BJ,P2,Gnonnas Pedro,bb980429-1c8a-473f-8a83-3efcec6a43ed,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sagbohan Danialou,BJ,P2,Sagbohan Danialou,35f2f8a8-9ee9-4b4b-a2b5-83d8ffbf3ab1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tohon Stan,BJ,P2,,,,no_match,No search results
+Zeynab,BJ,P2,Zeynab,a4f07ac8-8e9f-44d7-a2bb-cbb77a2f5694,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nel Oliver,BJ,P2,Nel Oliver,a8712bde-6891-49ff-816b-2e1d1c912300,100,needs_review,Search score or country did not match
+Victor Démé,BF,P2,Victor Démé,3e60a800-54cb-406a-9c63-83815281b206,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Amadou Balaké,BF,P2,Amadou Balaké,92adfa77-ea65-4af8-bb73-ea458bf77dfb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Floby,BF,P2,Floby,5852dd45-e65d-47ad-b0e8-8c2f70432bf0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alif Naaba,BF,P2,Alif Naaba,e055ad68-3561-48aa-bd5b-59becf419b36,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Smarty,BF,P2,Smarty,807900e3-092d-4b78-ba5c-36be8bf15d82,100,needs_review,Search score or country did not match
+Bil Aka Kora,BF,P2,Bil Aka Kora,eb9dcdf6-5003-47e0-9dfe-ebeccb13965d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kandy Guira,BF,P2,Kandy Guira,03e3cc47-213a-436b-83a9-8191d266482d,100,needs_review,Search score or country did not match
+Alpha Blondy,CI,P2,Alpha Blondy,88502cc3-20e7-4c5d-b583-ea84ed263db4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tiken Jah Fakoly,CI,P2,Tiken Jah Fakoly,edef3cfa-4e5e-4d64-8bd8-20f9dc1d8cad,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dobet Gnahoré,CI,P2,Dobet Gnahoré,966e9735-f97c-40b8-b54c-9a9acf8d7c86,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Magic System,CI,P2,Magic System,1d919a5e-1515-4e5f-b327-415398083098,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Meiway,CI,P2,Meiway,fd1069ae-f5f5-4ae7-8416-c0d081c6db36,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ernesto Djédjé,CI,P2,Ernesto Djédjé,1b78d33d-0321-4784-b795-668100dbf72c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jaliba Kuyateh,GM,P2,,,,no_match,No search results
+Sona Jobarteh,GM,P2,,,,ambiguous,Multiple exact names
+Ifang Bondi,GM,P2,Ifang Bondi,6f35b288-990c-492b-b7c7-819c741408f2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+The Super Eagles,GM,P2,,,,no_match,No search results
+Musa Ngum,GM,P2,,,,no_match,No search results
+ST da Gambian Dream,GM,P2,ST Da Gambian Dream,3d170d2b-15d2-414d-8bda-7f47a4342a96,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bai Bureh,GM,P2,,,,no_match,No search results
+Bembeya Jazz National,GN,P2,,,,needs_review,Existing normalized name or invalid candidate
+Sékouba Bambino,GN,P2,,,,needs_review,No exact normalized canonical name
+Mory Kanté,GN,P2,Mory Kanté,413a41d9-db36-4cde-95ca-0543bab901a9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sory Kandia Kouyaté,GN,P2,Sory Kandia Kouyaté,8d4c4395-2c42-41e0-b5c2-8557c20d118e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Les Amazones de Guinée,GN,P2,Les Amazones de Guinée,6f442128-abb5-4abe-a3d3-29796fc8d01a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Super Boiro Band,GN,P2,Super Boiro Band,b7d460d7-49db-42b7-9123-c5df2b0924ea,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Balla et ses Balladins,GN,P2,Balla et ses Balladins,f361ad6e-b504-4ba5-b494-799bf65449a0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mdou Moctar,NE,P2,,,,needs_review,Existing normalized name or invalid candidate
+Bombino,NE,P2,,,,needs_review,Existing normalized name or invalid candidate
+Les Filles de Illighadad,NE,P2,,,,needs_review,Existing normalized name or invalid candidate
+Etran de L'Aïr,NE,P2,Etran de L’Aïr,8a527bd8-bbee-4667-a36b-7dd68f218139,100,needs_review,Search score or country did not match
+Mamar Kassey,NE,P2,Mamar Kassey,dec64acf-b829-4068-8e0b-ca887462cbe0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tal National,NE,P2,Tal National,3661e828-9d67-45f7-b39d-d73e8f1a19d9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Joseph Spence,BS,P2,Joseph Spence,c18b1dcf-02d4-4d7e-a6c6-dc66873958f1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Exuma,BS,P2,Exuma,a4b03ed4-14bf-4493-acff-743fa14ad9ec,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ronnie Butler,BS,P2,Ronnie Butler,03aa5b6f-522e-4837-98d0-5805ff32693c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Baha Men,BS,P2,Baha Men,00f82af1-6537-4d4b-9e03-103fffe19999,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nehemiah Hield,BS,P2,Nehemiah Hield,c85cacc8-66fb-4f45-a11b-6b3f46f929f5,100,needs_review,Search score or country did not match
+Geno D,BS,P2,Geno D.,3c009066-708b-40af-8df3-4bbe50c2cece,100,needs_review,Search score or country did not match
+Rihanna,BB,P2,,,,ambiguous,Multiple exact names
+Alison Hinds,BB,P2,Alison Hinds,4b03d5b0-e5e7-4ce8-9fbb-e09fc17f45f6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Edwin Yearwood,BB,P2,Edwin Yearwood,128b2a7f-7220-4c48-93cb-55a4bcc402bb,100,needs_review,Search score or country did not match
+Rupee,BB,P2,Rupee,72cbb076-2053-4649-ba52-eb4fe8826dd0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lil Rick,BB,P2,,,,ambiguous,Multiple exact names
+Peter Ram,BB,P2,Peter Ram,868dd1ca-9a0c-49e3-b000-e733b7fc7c6a,100,needs_review,Search score or country did not match
+Kassav',GP,P2,Kassav’,0efa01aa-2725-48af-a7df-273faa718ed6,100,needs_review,Search score or country did not match
+Patrick Saint-Éloi,GP,P2,,,,needs_review,No exact normalized canonical name
+Akiyo,GP,P2,,,,ambiguous,Multiple exact names
+Soft,GP,P2,,,,needs_review,Search results truncated; uniqueness not established
+Admiral T,GP,P2,Admiral T,a19287e1-b752-4470-9969-278d31fe4ea3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tanya Saint-Val,GP,P2,,,,no_match,No search results
+Guy Houllier,GP,P2,Guy Houllier,ee106a78-5554-4361-be30-f3a8ca015804,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Boukman Eksperyans,HT,P2,Boukman Eksperyans,0e2577fd-116c-4661-98c1-901c9e1e66a4,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Boukan Ginen,HT,P2,Boukan Ginen,a40c79f8-afb6-48fa-a6a5-92b4ea68c7a8,100,needs_review,Search score or country did not match
+Tabou Combo,HT,P2,Tabou Combo,cd7af012-dba3-4eb6-8fc4-86d891b0657e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Michel Martelly,HT,P2,Michel Martelly,1a3d208e-0efd-4b65-8ad1-a5f047354db6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Emeline Michel,HT,P2,Emeline Michel,66b02dff-e43e-4038-bbc4-4bf0e80a8cae,100,needs_review,Search score or country did not match
+Rara Machine,HT,P2,Rara Machine,e3ef17ef-2b6c-459a-bfb9-e482d4a4798e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+RAM,HT,P2,,,,needs_review,Search results truncated; uniqueness not established
+Rubén Blades,PA,P2,,,,needs_review,Existing normalized name or invalid candidate
+El General,PA,P2,,,,ambiguous,Multiple exact names
+Sech,PA,P2,Sech,709f5e96-51cd-49b4-a8e4-0ca0bf808de3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Erika Ender,PA,P2,Erika Ender,afc59bef-d405-41ff-9161-774cb41b46a2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Danilo Pérez,PA,P2,Danilo Pérez,8d0e541a-78a2-445f-a2e6-ebf20ee45f41,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Los Rabanes,PA,P2,Los Rabanes,49bf0377-c4aa-4e01-a257-1dc382ccf80c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Roberto Delgado,PA,P2,,,,ambiguous,Multiple exact names
+Luzmila Carpio,BO,P2,Luzmila Carpio,085945c0-6acd-4272-bbfa-b94f40250d14,100,needs_review,Search score or country did not match
+Los Kjarkas,BO,P2,Los Kjarkas,76abcf9b-920c-4d63-a108-3736f2134d7a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Savia Andina,BO,P2,Savia Andina,0ec55c00-c329-455f-a1ec-faf968106136,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kalamarka,BO,P2,,,,no_match,No search results
+Zulma Yugar,BO,P2,Zulma Yugar,0c02953c-9f2c-433b-95f1-c3d75a0ff15b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Emma Junaro,BO,P2,Emma Junaro,ab1474a3-0d6e-4e57-9d59-d573855e730a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Matilde Casazola,BO,P2,Matilde Casazola,1af8df11-85c6-4469-8191-cfd0d63b4c34,100,needs_review,Search score or country did not match
+Luis Alberto del Paraná,PY,P2,Luis Alberto del Paraná,3b3a0bca-5e68-4f43-9576-cdf09171c4f6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Agustín Barrios,PY,P2,,,,needs_review,No exact normalized canonical name
+Berta Rojas,PY,P2,,,,needs_review,Existing normalized name or invalid candidate
+Tierra Adentro,PY,P2,Tierra Adentro,91b8fecd-7cec-49d8-8292-84eccf38fa52,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Perla,PY,P2,,,,ambiguous,Multiple exact names
+Félix Pérez Cardozo,PY,P2,Félix Pérez Cardozo,70455f13-614b-49d2-9930-1fe8f0737e9a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Susana Baca,PE,P2,,,,api_error,MusicBrainz artist details unavailable
+Chabuca Granda,PE,P2,Chabuca Granda,ad92ec10-7f8b-4f9a-a0a0-c02982722b6c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yma Súmac,PE,P2,,,,needs_review,No exact normalized canonical name
+Eva Ayllón,PE,P2,Eva Ayllón,57ed5f18-ac09-4870-ad97-c2a410caad6f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Novalima,PE,P2,,,,api_error,MusicBrainz search unavailable
+Los Shapis,PE,P2,Los Shapis,30ab878c-c2f1-43b3-b2e0-35925663a8c7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alfredo Zitarrosa,UY,P2,Alfredo Zitarrosa,ecc5f6c1-9553-4a3d-bf39-fb805f695d6d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rubén Rada,UY,P2,Rubén Rada,5b032b22-6131-44c8-bccc-aae7006eec3a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jaime Roos,UY,P2,Jaime Roos,df519476-a287-4aa0-bc86-1098b9de0d20,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Jorge Drexler,UY,P2,Jorge Drexler,abb91078-f7db-41f2-8f07-7f37bb739143,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Eduardo Mateo,UY,P2,Eduardo Mateo,359b7ce1-2a0a-4411-a4ef-19fe125e6c0a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Larbanois & Carrero,UY,P2,Larbanois & Carrero,191e98fe-8502-4d65-b55a-f2e99fb6ef04,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dimash Qudaibergen,KZ,P2,Dimash Qudaibergen,1582904d-c174-4b36-8608-861360e9325d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Roza Rymbayeva,KZ,P2,,,,no_match,No search results
+Batyrkhan Shukenov,KZ,P2,,,,no_match,No search results
+Daneliya Tuleshova,KZ,P2,Daneliya Tuleshova,22769a76-f172-48e3-94ab-18c70cc06d10,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Moldanazar,KZ,P2,Moldanazar,431d0d03-acc6-4820-adce-9bfe24aa8420,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ninety One,KZ,P2,,,,ambiguous,Multiple exact names
+Sevara Nazarkhan,UZ,P2,Sevara Nazarkhan,6d436381-72ef-4933-b599-5e8bf7d35406,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yulduz Usmanova,UZ,P2,,,,no_match,No search results
+Munojat Yulchieva,UZ,P2,,,,no_match,No search results
+Sherali Jo'rayev,UZ,P2,,,,no_match,No search results
+Nasiba Abdullaeva,UZ,P2,,,,no_match,No search results
+Sogdiana,UZ,P2,,,,no_match,No search results
+Yalla,UZ,P2,,,,ambiguous,Multiple exact names
+A-mei,TW,P2,,,,no_match,No search results
+Enno Cheng,TW,P2,,,,no_match,No search results
+Panai Kusui,TW,P2,,,,no_match,No search results
+Suming Rupi,TW,P2,,,,no_match,No search results
+Abao,TW,P2,,,,needs_review,No exact normalized canonical name
+Sangpuy,TW,P2,Sangpuy,793b142e-3732-467c-98db-82a9af837354,100,needs_review,Search score or country did not match
+Narayan Gopal,NP,P2,Narayan Gopal,87f755c2-8f63-4979-b191-65062c003fa2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aruna Lama,NP,P2,,,,no_match,No search results
+Nati Kaji,NP,P2,,,,no_match,No search results
+1974 AD,NP,P2,1974 AD,fe5a95e9-1d4d-45ac-a6dd-5ca4e2c8d108,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Kutumba,NP,P2,Kutumba,4fc1e527-324d-4ae1-9c03-e4e6efa7b5a8,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nepathya,NP,P2,Nepathya,835d905a-bdf4-4923-aa85-03eb15c70b43,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bipul Chettri,NP,P2,Bipul Chettri,60c891b3-5bb0-47e8-9e0b-476de4e3f0bc,100,needs_review,Search score or country did not match
+Amaradeva,LK,P2,,,,needs_review,No exact normalized canonical name
+Nanda Malini,LK,P2,Nanda Malini,006617dd-f171-4af6-820a-c5917fa0e40f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sunil Edirisinghe,LK,P2,Sunil Edirisinghe,bec4ac4b-2271-47d6-8c2e-0ca85234ddec,100,needs_review,Search score or country did not match
+Bathiya and Santhush,LK,P2,Bathiya & Santhush,cb89b0c2-b03a-4e9b-a4fe-5010f92e29ca,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Clarence Wijewardena,LK,P2,,,,no_match,No search results
+Yohani,LK,P2,Yohani,17cc35a2-ff90-4326-9127-6689cb7ccf54,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rookantha Gunathilaka,LK,P2,,,,no_match,No search results
+Freddie Aguilar,PH,P2,Freddie Aguilar,f3c65556-9ade-4969-9d41-c1716323ca9f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Joey Ayala,PH,P2,Joey Ayala,bd8d20eb-9603-4c8d-8f67-201b06412c1a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Grace Nono,PH,P2,Grace Nono,3313af94-1d54-415e-97bf-4ff372651d00,100,needs_review,Search score or country did not match
+Asin,PH,P2,,,,ambiguous,Multiple exact names
+Eraserheads,PH,P2,Eraserheads,b1640065-cc2f-4f92-ac4f-eb2d9f31d8da,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ben&Ben,PH,P2,Ben&Ben,c064274e-5d1e-4ac9-aee5-7b984856fd43,100,needs_review,Search score or country did not match
+Yoyoy Villame,PH,P2,Yoyoy Villame,18a212d7-4b2f-47ac-b1bf-951ee8fb0dd2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dick Lee,SG,P2,,,,ambiguous,Multiple exact names
+Stefanie Sun,SG,P2,,,,no_match,No search results
+JJ Lin,SG,P2,,,,no_match,No search results
+Tanya Chua,SG,P2,,,,no_match,No search results
+The Sam Willows,SG,P2,The Sam Willows,418a1116-8fde-4759-8a04-19d3a953ab71,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+The Pinholes,SG,P2,The Pinholes,7034efc6-53d7-476d-9664-c2e907097502,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Carabao,TH,P2,,,,needs_review,No exact normalized canonical name
+Pumpuang Duangjan,TH,P2,,,,no_match,No search results
+Jintara Poonlarp,TH,P2,,,,no_match,No search results
+Bird Thongchai,TH,P2,,,,no_match,No search results
+Yodrak Salakjai,TH,P2,,,,no_match,No search results
+The Paradise Bangkok Molam International Band,TH,P2,The Paradise Bangkok Molam International Band,cd397be4-a20c-443c-83cf-de4226a7420c,100,needs_review,Search score or country did not match
+Khun Narin's Electric Phin Band,TH,P2,Khun Narin's Electric Phin Band,a1f50d3c-f8d0-446d-a343-24cdaaba5c88,100,needs_review,Search score or country did not match
+Ali Bahar,BH,P2,,,,no_match,No search results
+Khalid Al-Shaikh,BH,P2,,,,no_match,No search results
+Hala Al Turk,BH,P2,,,,no_match,No search results
+Hind Al Bahrain,BH,P2,,,,no_match,No search results
+Flipperachi,BH,P2,Flipperachi,d54cc6e7-97d7-495d-b92c-4f5f454507e7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mohamed Al Haddad,BH,P2,,,,no_match,No search results
+Googoosh,IR,P2,Googoosh,0d9b88f3-054a-4f53-b447-2f3f503c8290,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mohammad Reza Shajarian,IR,P2,,,,no_match,No search results
+Hossein Alizadeh,IR,P2,,,,needs_review,No exact normalized canonical name
+Kayhan Kalhor,IR,P2,,,,needs_review,Existing normalized name or invalid candidate
+Parisa,IR,P2,,,,ambiguous,Multiple exact names
+Mohammad Reza Lotfi,IR,P2,Mohammad Reza Lotfi,28cfb8a5-657d-46e9-94eb-1056acbbed7e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ilham al-Madfai,IQ,P2,Ilham Al Madfai,1fea7ea9-d5b9-4fc7-901e-85606a5af91c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nazem al-Ghazali,IQ,P2,,,,no_match,No search results
+Kadim al-Sahir,IQ,P2,,,,no_match,No search results
+Munir Bashir,IQ,P2,,,,no_match,No search results
+Naseer Shamma,IQ,P2,,,,no_match,No search results
+Ahmed Mukhtar,IQ,P2,Ahmed Mukhtar,d32c551c-4c15-4e84-842f-4f046b88d6e1,100,needs_review,Search score or country did not match
+Rahma Riad,IQ,P2,,,,no_match,No search results
+Reem Kelani,PS,P2,,,,needs_review,Existing normalized name or invalid candidate
+Rim Banna,PS,P2,,,,no_match,No search results
+DAM,PS,P2,,,,needs_review,Search results truncated; uniqueness not established
+Mohammad Assaf,PS,P2,,,,no_match,No search results
+47Soul,PS,P2,47SOUL,3bbc179b-cada-4022-a495-c1ee3566e033,100,needs_review,Search score or country did not match
+Le Trio Joubran,PS,P2,,,,needs_review,Existing normalized name or invalid candidate
+Sabreen,PS,P2,Sabreen,bdadce04-f83c-4b53-8179-9b0d2a3f33f7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sabah Fakhri,SY,P2,,,,no_match,No search results
+Omar Souleyman,SY,P2,,,,no_match,No search results
+Lena Chamamyan,SY,P2,Lena Chamamyan,6bba0cc9-74c4-4a83-8171-a225726e9644,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Asmahan,SY,P2,Asmahan,04339849-b79b-4c0b-93bb-a5bc9e217d31,100,needs_review,Search score or country did not match
+Kinan Azmeh,SY,P2,Kinan Azmeh,31d46bc1-2e7c-4192-a013-73f6e46ecbcb,100,needs_review,Search score or country did not match
+Rasha Rizk,SY,P2,,,,api_error,MusicBrainz search unavailable
+Nouri Iskandar,SY,P2,Nouri Iskandar,0116b51e-5e1c-4735-8bee-c330a8d6c8f2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aram Khachaturian,AM,P2,,,,no_match,No search results
+Sayat-Nova,AM,P2,,,,no_match,No search results
+Djivan Gasparyan,AM,P2,,,,needs_review,No exact normalized canonical name
+Komitas,AM,P2,,,,needs_review,No exact normalized canonical name
+Tigran Hamasyan,AM,P2,Tigran Hamasyan,c57e3280-5182-42a5-812b-02659a079c44,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lilit Pipoyan,AM,P2,Lilit Pipoyan,0eb0c2f1-8b97-4a0e-a186-57475f762bae,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nino Katamadze,GE,P2,Nino Katamadze,74852572-c4fc-4ae0-95bf-6c75af4e301c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Katie Melua,GE,P2,Katie Melua,39e32995-6515-40b2-a6f0-841524047edc,100,needs_review,Search score or country did not match
+Trio Mandili,GE,P2,Trio Mandili,59010e65-d63d-44d4-b06b-f1809feadc15,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Hamlet Gonashvili,GE,P2,,,,no_match,No search results
+Zurab Sotkilava,GE,P2,,,,no_match,No search results
+Anzor Erkomaishvili,GE,P2,,,,no_match,No search results
+Vaçe Zela,AL,P2,Vaçe Zela,67343621-8ef8-4bfe-89e3-d5e4b51a587e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Elina Duni,AL,P2,Elina Duni,9de782d9-5e82-4493-93f7-3a26d17b5504,100,needs_review,Search score or country did not match
+Ermonela Jaho,AL,P2,Ermonela Jaho,444377c9-10a5-40e6-a1dc-dde22b2da8d9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Alban Skënderaj,AL,P2,Alban Skënderaj,8f20651f-8f65-4c39-a058-16bbf97eba70,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Elvana Gjata,AL,P2,Elvana Gjata,2b4d210e-84de-4e6b-80f9-65e2dea2f4ab,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Aurela Gaçe,AL,P2,Aurela Gaçe,cfdc2d8c-3809-4219-884e-549195ffe596,100,needs_review,Search score or country did not match
+Hanka Paldum,BA,P2,Hanka Paldum,3c1352b0-b410-4b47-95ce-8f69fc4aaa82,100,needs_review,Search score or country did not match
+Safet Isović,BA,P2,Safet Isović,4be1b996-828d-44d4-b58b-7738214d19c0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dino Merlin,BA,P2,Dino Merlin,ad28e34b-51f4-4ce9-ac33-1b79ec2c0c76,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Amira Medunjanin,BA,P2,Amira Medunjanin,a005e38e-0867-4d7d-9317-fcbca64e1c4b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Goran Bregović,BA,P2,,,,needs_review,Existing normalized name or invalid candidate
+Dubioza kolektiv,BA,P2,Dubioza Kolektiv,8ba46d6a-ed97-4e05-b946-85a8ef93e688,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Shkurte Fejza,XK,P2,,,,no_match,No search results
+Ilir Shaqiri,XK,P2,Ilir Shaqiri,08ecf9c0-68af-4f4e-826c-4c1b5e9bd046,100,needs_review,Search score or country did not match
+Genta Ismajli,XK,P2,Genta Ismajli,a1adc2c5-f7d5-4a69-8d7b-3998c45ce23a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Dafina Zeqiri,XK,P2,,,,ambiguous,Multiple exact names
+Era Istrefi,XK,P2,,,,needs_review,Existing normalized name or invalid candidate
+Flaka Krelani,XK,P2,Flaka Krelani,e60610c5-8fde-410b-b16f-5f8bc81d9749,100,needs_review,Search score or country did not match
+Rona Nishliu,XK,P2,Rona Nishliu,43b9a51f-2d07-4dc2-92ca-6a1dc284a7ca,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Đorđe Balašević,RS,P2,Đorđe Balašević,7e411606-59b6-4214-a12f-2798d2e4c683,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Šaban Šaulić,RS,P2,Šaban Šaulić,1f701d8a-1123-4c24-86f1-10faa5688bf5,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Svetlana Ražnatović,RS,P2,,,,no_match,No search results
+Konstrakta,RS,P2,Konstrakta,7309ad75-71ec-486b-8d33-6b8a8969a8ae,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Marko Louis,RS,P2,Marko Louis,8129358f-bd17-4a88-9cfd-42edbbed1581,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lepa Brena,RS,P2,Lepa Brena,9b0f6048-5f17-4c2e-9530-71d521979f65,100,needs_review,Search score or country did not match
+Željko Joksimović,RS,P2,Željko Joksimović,380b799f-4aca-44e9-aade-5b0714cadb6c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Laibach,SI,P2,Laibach,c779e090-909f-4403-a90e-c1d08cdbb719,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Magnifico,SI,P2,,,,ambiguous,Multiple exact names
+Vlado Kreslin,SI,P2,Vlado Kreslin,6e7508ac-b3f3-4fb0-9c36-ba9fa155cf58,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Siddharta,SI,P2,,,,ambiguous,Multiple exact names
+Perpetuum Jazzile,SI,P2,Perpetuum Jazzile,478e34fc-23ea-4073-b50c-97b3596a4ccf,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Nina Pušlar,SI,P2,Nina Pušlar,7942a293-0387-4243-85a2-20b29f458e73,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Miriam Makeba,ZA,P3,,,,needs_review,Existing normalized name or invalid candidate
+Hugh Masekela,ZA,P3,Hugh Masekela,83a2e0fb-3d9b-46ff-b383-3dde54c15297,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Abdullah Ibrahim,ZA,P3,Abdullah Ibrahim,fd64e185-9973-44d5-ad09-5d5562804292,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Busi Mhlongo,ZA,P3,Busi Mhlongo,dc37528a-4dad-40c9-9cf2-e36ba326606d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mahotella Queens,ZA,P3,Mahotella Queens,cf54350f-92c4-495e-9a72-8691b0657aaf,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+E.T. Mensah,GH,P3,E.T. Mensah,23c8fdc8-e593-48df-87f4-df448a85ba43,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ebo Taylor,GH,P3,,,,needs_review,Existing normalized name or invalid candidate
+Pat Thomas,GH,P3,,,,needs_review,Existing normalized name or invalid candidate
+Gyedu-Blay Ambolley,GH,P3,Gyedu-Blay Ambolley,ad93763f-9bab-4a3f-a476-22fc9504bef3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Osibisa,GH,P3,,,,needs_review,Existing normalized name or invalid candidate
+Salif Keita,ML,P3,Salif Keita,b29a24ff-2c55-437e-867b-1456c9f3f73e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Ali Farka Touré,ML,P3,,,,needs_review,Existing normalized name or invalid candidate
+Toumani Diabaté,ML,P3,,,,needs_review,Existing normalized name or invalid candidate
+Oumou Sangaré,ML,P3,Oumou Sangaré,2013f3af-51a3-404d-9afc-91b3f277ea4e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Rokia Traoré,ML,P3,,,,needs_review,Existing normalized name or invalid candidate
+Orlando Julius,NG,P3,,,,needs_review,Existing normalized name or invalid candidate
+Chief Stephen Osita Osadebe,NG,P3,Chief Stephen Osita Osadebe,17ebba35-783a-43fc-b5b7-b2559816e0fa,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Sunny Ade,NG,P3,,,,needs_review,No exact normalized canonical name
+Ebenezer Obey,NG,P3,Ebenezer Obey,2e975c3a-0ab1-45f6-9e21-2eb60388015b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Christy Essien-Igbokwe,NG,P3,,,,needs_review,Existing normalized name or invalid candidate
+Youssou N'Dour,SN,P3,,,,needs_review,Existing normalized name or invalid candidate
+Baaba Maal,SN,P3,Baaba Maal,cec7447d-a39c-41c5-ba74-5d7057e5c731,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Orchestra Baobab,SN,P3,,,,api_error,MusicBrainz artist details unavailable
+Ismaël Lô,SN,P3,Ismaël Lô,3a4de95b-22f9-4325-afd6-c4d648befcba,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Cheikh Lô,SN,P3,,,,needs_review,Existing normalized name or invalid candidate
+Celia Cruz,CU,P3,,,,needs_review,Existing normalized name or invalid candidate
+Benny Moré,CU,P3,,,,needs_review,No exact normalized canonical name
+Chucho Valdés,CU,P3,Chucho Valdés,6999d571-cc1b-4426-8071-b3b266a0a5d1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Compay Segundo,CU,P3,Compay Segundo,8b8ab7a4-add8-4353-a586-e1086e521af8,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Omara Portuondo,CU,P3,Omara Portuondo,d2e06763-1035-4b1a-82c7-b7c08e06ba48,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Calle 13,PR,P3,Calle 13,5be7d200-5499-4bba-b29b-1ac554199d23,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bad Bunny,PR,P3,,,,needs_review,Existing normalized name or invalid candidate
+Héctor Lavoe,PR,P3,,,,needs_review,Existing normalized name or invalid candidate
+Ismael Rivera,PR,P3,Ismael Rivera,769e41cb-78ca-4252-b8c2-376169b83051,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tego Calderón,PR,P3,Tego Calderón,6efb297a-d135-4b1b-8c6f-097c9670e647,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Violeta Parra,CL,P3,Violeta Parra,bb92cd9f-0446-42bb-adc7-b6f7c5bea2e3,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Víctor Jara,CL,P3,Víctor Jara,b7e6a7fb-1d38-4ad8-bd97-c125ad4421ab,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Inti-Illimani,CL,P3,Inti‐Illimani,a962cd78-1f5f-4cef-838d-07e2f9d8b02d,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Quilapayún,CL,P3,Quilapayún,46cbe388-52fe-410e-82ef-a5eae098c2d6,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Los Jaivas,CL,P3,Los Jaivas,e3d766c2-aad2-469e-ac94-c90939f4a294,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Totó la Momposina,CO,P3,Totó la Momposina,6904c849-97ab-4bf2-af51-467e8dd98ec9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Joe Arroyo,CO,P3,Joe Arroyo,64c69f29-f3f7-4dae-bd1b-84b429be43fe,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fruko y sus Tesos,CO,P3,Fruko y sus Tesos,ee0552e7-de2b-4fc2-8739-9c33a905c3e7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Petrona Martínez,CO,P3,Petrona Martínez,0e61db89-1ce5-4e7e-b6c8-7b082f6e1492,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bomba Estéreo,CO,P3,Bomba Estéreo,aea8576d-7ad5-4430-bf2e-63725d80f05c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Simón Díaz,VE,P3,Simón Díaz,36be047b-c4f2-443f-90b8-0453d6eaa339,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Soledad Bravo,VE,P3,Soledad Bravo,7b85ae64-cffc-4fd1-af16-452cf4e4a027,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gualberto Ibarreto,VE,P3,Gualberto Ibarreto,c30cc61c-dd0a-478a-81d7-34a4eed38330,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Oscar D'León,VE,P3,Oscar D’León,b6059fbd-b176-4585-bb58-ea2f34269500,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+C4 Trío,VE,P3,C4 Trío,825af4d1-5712-4624-8759-b4a5c7af629a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Cui Jian,CN,P3,,,,no_match,No search results
+Dou Wei,CN,P3,,,,no_match,No search results
+Sa Dingding,CN,P3,,,,no_match,No search results
+Hanggai,CN,P3,,,,no_match,No search results
+Gong Linna,CN,P3,,,,no_match,No search results
+Abida Parveen,PK,P3,Abida Parveen,b5f74082-9851-4395-82f1-46bb9ba81d5b,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Mehdi Hassan,PK,P3,,,,needs_review,Existing normalized name or invalid candidate
+Farida Khanum,PK,P3,Farida Khanum,d9d1154b-d881-429f-8c65-c77ac030635b,100,needs_review,Search score or country did not match
+Sanam Marvi,PK,P3,Sanam Marvi,4abc8537-5745-4f92-9ce3-1874a61246cf,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Arif Lohar,PK,P3,Arif Lohar,d93b32db-61d3-4e07-bc20-2a297b5a20ca,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fairuz,LB,P3,,,,needs_review,Existing normalized name or invalid candidate
+Wadih El Safi,LB,P3,,,,no_match,No search results
+Ziad Rahbani,LB,P3,,,,needs_review,No exact normalized canonical name
+Marcel Khalife,LB,P3,,,,no_match,No search results
+Yasmine Hamdan,LB,P3,Yasmine Hamdan,9c21e094-2fbe-4ba9-9726-891d90f561a9,100,needs_review,Search score or country did not match
+Le Mystère des Voix Bulgares,BG,P3,,,,no_match,No search results
+Ivo Papazov,BG,P3,,,,no_match,No search results
+Valya Balkanska,BG,P3,,,,api_error,MusicBrainz search unavailable
+Oratnitza,BG,P3,Oratnitza,b552484a-7ebc-4afe-a200-bc26f0f34365,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Azis,BG,P3,,,,needs_review,No exact normalized canonical name
+Oliver Dragojević,HR,P3,Oliver Dragojević,f24b0d83-6990-415a-8463-bdbedd76d358,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gibonni,HR,P3,Gibonni,a25c392b-e28b-4db4-bddd-b2e86340459c,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Josipa Lisac,HR,P3,Josipa Lisac,a3d0e0ad-e449-4e58-a523-e713422aadbe,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Severina,HR,P3,Severina,5a8bf620-97b2-4e71-870d-b36da41d99c2,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Darko Rundek,HR,P3,Darko Rundek,60091eff-cb84-4530-b9d9-b184aa5b4875,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Moana and the Moahunters,NZ,P3,Moana and the Moahunters,ae483c22-9e36-48f6-937e-2b8d44c54e42,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Maisey Rika,NZ,P3,Maisey Rika,0bd4efad-c3f4-48e4-812c-965d9c6c2948,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Tiki Taane,NZ,P3,,,,no_match,No search results
+Rob Ruha,NZ,P3,,,,ambiguous,Multiple exact names
+Troy Kingi,NZ,P3,Troy Kingi,88f8596d-04ed-41c7-b54b-b653eee93249,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Bob Marley,JM,P4,,,,ambiguous,Multiple exact names
+Toots and the Maytals,JM,P4,Toots & The Maytals,29730ee3-e1c7-4e28-9ccd-3a0e6b0e8103,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Burning Spear,JM,P4,Burning Spear,16dad944-c492-43dd-88ed-e0b7ac520c40,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lee Scratch Perry,JM,P4,,,,needs_review,Existing normalized name or invalid candidate
+Tanya Tagaq,CA,P4,Tanya Tagaq,511b1817-5adc-49ea-96e7-41497fbf0b27,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Elisapie,CA,P4,Elisapie,47c3d134-96e1-434c-898e-d4f6bb2c1f37,100,needs_review,Search score or country did not match
+Mercedes Sosa,AR,P4,Mercedes Sosa,324b9329-7be6-491f-9ee1-65bfa10c7577,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Atahualpa Yupanqui,AR,P4,Atahualpa Yupanqui,291aaf6f-3553-462a-92ed-0f91f19f75fb,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Astor Piazzolla,AR,P4,,,,needs_review,Existing normalized name or invalid candidate
+Charly García,AR,P4,Charly García,dd999ced-1dd4-44b8-ab67-ee5ec23e52b7,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gilberto Gil,BR,P4,Gilberto Gil,cf6b70f6-2616-481c-912c-0263cabfc974,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Caetano Veloso,BR,P4,Caetano Veloso,f07dbc2f-317b-470f-bad4-5f1b0eb6faf1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Elis Regina,BR,P4,Elis Regina,e9e85a54-074c-4d29-a886-bcaaa9d44f9f,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gal Costa,BR,P4,Gal Costa,fc63a914-272d-4b95-9221-61adcce6f793,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Haruomi Hosono,JP,P4,,,,no_match,No search results
+Ryuichi Sakamoto,JP,P4,,,,needs_review,No exact normalized canonical name
+Midori Takada,JP,P4,,,,no_match,No search results
+Shoukichi Kina,JP,P4,,,,no_match,No search results
+Jambinai,KR,P4,,,,no_match,No search results
+Leenalchi,KR,P4,,,,no_match,No search results
+Song So-hee,KR,P4,,,,no_match,No search results
+Kim Duk-soo,KR,P4,,,,no_match,No search results
+Ravi Shankar,IN,P4,,,,needs_review,Existing normalized name or invalid candidate
+M. S. Subbulakshmi,IN,P4,,,,no_match,No search results
+Bhimsen Joshi,IN,P4,Bhimsen Joshi,75f331df-f740-4997-9913-71c6be48594a,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Lata Mangeshkar,IN,P4,Lata Mangeshkar,aeb71bd8-447d-4415-8ea1-2b7d664f67e1,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Fanfare Ciocărlia,RO,P4,Fanfare Ciocărlia,a98da524-e565-4d89-b729-17d5a5fe75e0,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Taraf de Haïdouks,RO,P4,Taraf de Haïdouks,41f0dc28-8482-41b8-b28c-05ac31af0928,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Maria Tănase,RO,P4,Maria Tănase,5932319d-53f0-49f7-8436-f0466a76b362,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gică Petrescu,RO,P4,Gică Petrescu,ce14f76a-2647-4847-b875-88ad55e8bce9,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Yothu Yindi,AU,P4,Yothu Yindi,af5958c6-59b0-4335-a245-ddd46c4a4d9e,100,approved,"Unique exact name, score 100, country confirmed in search and detail; no competing high-score hit"
+Gurrumul,AU,P4,,,,needs_review,No exact normalized canonical name

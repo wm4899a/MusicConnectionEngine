@@ -1,0 +1,4 @@
+name,category,path,source_page,license,artist,sha256
+gamelan_1,Javanese gamelan,data_pipeline/data/audio/evaluation/gamelan_1.org&utm_campaign=imageinfo&utm_content=original,https://commons.wikimedia.org/wiki/File:Gamelan_angka_1_Kraton_Ngayogyakarta.ogg,CC BY 4.0,RTB45,a56988fd76aefa7941973559a29d79a0be60fc759d6435fd848e597cf0d8c812
+gamelan_2,Javanese gamelan,data_pipeline/data/audio/evaluation/gamelan_2.org&utm_campaign=imageinfo&utm_content=original,https://commons.wikimedia.org/wiki/File:Ketawang_Sekar_Teja_Slendro_Manyura.oga,CC BY-SA 4.0,Dandung Adityo Argo Prasetyo Karawitan Marta Yogiswara,3b286bf62e2dff78e4080c52ec4a322650cfd27b28cccd8442975f6d046a568d
+dobble_christy,Ghanaian highlife/hiplife - provisional,data_pipeline/data/audio/evaluation/dobble_christy.org&utm_campaign=imageinfo&utm_content=original,https://commons.wikimedia.org/wiki/File:Dobble-Christy.ogg,CC BY-SA 4.0,Big Ayeh,b3b3c682b06169d4a2d682f05b05e720db7c62ba91e9cac8aaea55b9e897dd80
