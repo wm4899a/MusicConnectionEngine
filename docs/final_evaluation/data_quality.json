@@ -1,0 +1,34 @@
+{
+  "artist_integrity": {
+    "total": 28527,
+    "duplicate_musicbrainz_ids": 0,
+    "duplicate_wikidata_ids": 0,
+    "missing_names": 0,
+    "missing_external_identity": 0
+  },
+  "recording_coverage": {
+    "recording_lyrics": {
+      "total_rows": 250391,
+      "unique_catalog_recordings": 125326,
+      "coverage_pct": 14.12
+    },
+    "recording_audio_features": {
+      "total_rows": 291527,
+      "unique_catalog_recordings": 291527,
+      "coverage_pct": 32.85
+    },
+    "lyric_semantic_profiles": {
+      "status": "Requires separate identity mapping"
+    },
+    "lyric_insights": {
+      "status": "Requires separate identity mapping"
+    }
+  },
+  "relationship_integrity": {
+    "artist_albums.artist_id": 0,
+    "artist_albums.album_id": 0,
+    "album_genres.album_id": 0,
+    "album_genres.genre_id": 0,
+    "release_recordings.recording_id": 0
+  }
+}

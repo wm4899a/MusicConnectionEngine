@@ -1,0 +1,139 @@
+TEMPORAL RECOVERY: True
+
+HISTORICAL EVIDENCE SOURCES
+================================================================================
+Catalog                  Records:   7,097 | Albums:   6,471
+Contextual               Records:   1,765 | Albums:   1,349
+Release market           Records:   6,173 | Albums:   6,160
+
+HISTORICAL MODEL COMPARISON
+==========================================================================================
+Model                             Albums  Contexts     Pairs    Comparative    Coverage
+Catalog only                       6,471        19     6,488          6,471       6.39%
+Catalog and contextual             6,810        28     6,923          6,724       6.72%
+All evidence layers                7,922        29     8,058          7,836       7.82%
+
+HISTORICAL CONTEXT COVERAGE
+================================================================================
+Harlem Renaissance                                                12
+Cuban Revolution                                                  61
+apartheid                                                        229
+Iranian Revolution                                                 3
+People Power Revolution                                            4
+Brazilian military government (1964–1985)                        524
+Soweto uprising                                                    1
+Chicago Black Renaissance                                         88
+1980 Turkish coup d'état                                          15
+Māori Renaissance                                                  4
+Carnation Revolution                                               5
+Algerian War                                                       1
+Lebanese Civil War                                                89
+Quiet Revolution                                                   8
+Military dictatorship of Chile                                    80
+Freedom Summer                                                     4
+Bangladesh Liberation War                                          1
+Mau Mau rebellion                                                  1
+civil rights movement                                            168
+National Reorganization Process                                   60
+Nigerian Civil War                                                 1
+Jim Crow laws                                                    115
+Cultural Revolution                                               11
+Vietnam War                                                        2
+Spanish transition to democracy                                   90
+Ethiopian Revolution                                               1
+Great Depression                                               6,257
+Francoist Spain                                                  141
+Estado Novo                                                       82
+
+EVIDENCE PROVENANCE DISTRIBUTION
+================================================================================
+catalog_country_release_overlap                       7,097
+release_market_overlap                                6,173
+artist_context_release_overlap                        1,765
+
+COMPARATIVE ALBUM DISCOVERY
+================================================================================
+
+SOURCE: Miriam Makeba | Album ID: 31
+  This Is Chris | Score: 0.084399
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+  Bo Diddley | Score: 0.084399
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+  Go Bo Diddley | Score: 0.084399
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+
+SOURCE: Bridge Over Troubled Water | Album ID: 2994
+  20. Sanat Yılı Disco Manço | Score: 0.040004
+     Brazilian military government (1964–1985) <-> 1980 Turkish coup d'état
+     Shared condition: Military dictatorship
+  There's Music in the Air | Score: 0.040004
+     Brazilian military government (1964–1985) <-> Soweto uprising
+     Shared condition: Political repression
+  Torch | Score: 0.040004
+     Brazilian military government (1964–1985) <-> National Reorganization Process
+     Shared condition: Military dictatorship
+
+SOURCE: Singin’ the Blues | Album ID: 12839
+  Miriam Makeba | Score: 0.084399
+     Jim Crow laws <-> apartheid
+     Shared condition: Institutionalized racial segregation
+  The Voice of Africa | Score: 0.084399
+     Jim Crow laws <-> apartheid
+     Shared condition: Institutionalized racial segregation
+  An Evening With Belafonte/Makeba | Score: 0.084399
+     Jim Crow laws <-> apartheid
+     Shared condition: Institutionalized racial segregation
+
+SOURCE: Blood Sugar Sex Magik | Album ID: 22947
+  This Is Chris | Score: 0.048893
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+  Bo Diddley | Score: 0.048893
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+  Go Bo Diddley | Score: 0.048893
+     apartheid <-> Jim Crow laws
+     Shared condition: Institutionalized racial segregation
+
+SOURCE: Sol-e 1 (Live) | Album ID: 239739
+  The Billy Taylor Trio and Candido | Score: 0.092534
+     Iranian Revolution <-> Cuban Revolution
+     Shared condition: Revolution
+  Candido | Score: 0.092534
+     Iranian Revolution <-> Cuban Revolution
+     Shared condition: Revolution
+  The Volcanic | Score: 0.092534
+     Iranian Revolution <-> Cuban Revolution
+     Shared condition: Revolution
+
+SOURCE: À Queima Roupa | Album ID: 309678
+  Sonatas | Score: 0.088167
+     Carnation Revolution <-> Spanish transition to democracy
+     Shared condition: Democratization
+  Concierto de Aranjuez, & Concierto Andaluz | Score: 0.088167
+     Carnation Revolution <-> Spanish transition to democracy
+     Shared condition: Democratization
+  James Galway plays Rodrigo | Score: 0.088167
+     Carnation Revolution <-> Spanish transition to democracy
+     Shared condition: Democratization
+
+TEMPORAL RECOVERY CONTRIBUTION
+================================================================================
+Recovered historical evidence records: 263
+Albums benefiting from temporal recovery: 148
+Artists benefiting from temporal recovery: 8
+Pairs supported exclusively by recovered chronology: 48
+PASS: Temporal recovery provenance preserved
+
+FINAL VERIFICATION
+================================================================================
+Total albums: 101280
+Historical albums: 7922
+Comparative condition features: 16262
+PASS: All represented albums have supporting evidence
+Execution time: 5.988s
+DATABASE MODIFICATIONS: 0
+EXTERNAL API REQUESTS: 0
