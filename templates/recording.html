@@ -111,6 +111,28 @@
 
             {% endif %}
 
+            {% if recording.lyrics and recording.lyrics.concept_suggestions %}
+
+                <div class="recording-theme-suggestions">
+
+                    <h3>Possible lyrical themes</h3>
+
+                    <ul>
+                        {% for theme in recording.lyrics.concept_suggestions %}
+                        <li>{{ theme.description }}</li>
+                        {% endfor %}
+                    </ul>
+
+                    <p class="recording-source">
+                        Closest matches among 18 lyrical concepts,
+                        identified through computational analysis.
+                        These are suggestions, not verified interpretations.
+                    </p>
+
+                </div>
+
+            {% endif %}
+
         </aside>
 
     </div>

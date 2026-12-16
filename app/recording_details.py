@@ -2,7 +2,47 @@
 
 import hashlib
 
+from ml.lyrical_insights import CONCEPTS
+
 from database.connection import get_connection
+
+
+
+def select_concept_suggestions(matches, limit=3):
+    """Return the highest-ranked recognized concept suggestions."""
+
+    if not isinstance(matches, list):
+        return []
+
+    results = []
+    seen = set()
+
+    for match in matches:
+        if not isinstance(match, dict):
+            continue
+
+        concept_id = match.get("concept_id")
+
+        if not isinstance(concept_id, str):
+            continue
+
+        if concept_id not in CONCEPTS or concept_id in seen:
+            continue
+
+        if match.get("status") != "suggestion":
+            continue
+
+        seen.add(concept_id)
+
+        results.append({
+            "concept_id": concept_id,
+            "description": CONCEPTS[concept_id],
+        })
+
+        if len(results) >= limit:
+            break
+
+    return results
 
 
 def get_recording_details(recording_id):
@@ -71,7 +111,8 @@ def get_recording_details(recording_id):
                     l.source_name,
                     l.source_url,
                     l.content_sha256,
-                    insight.reviewed_summary
+                    insight.reviewed_summary,
+                    suggestions.concept_matches
                 FROM recording_lyrics l
                 LEFT JOIN LATERAL (
                     SELECT i.reviewed_summary
@@ -89,6 +130,20 @@ def get_recording_details(recording_id):
                         i.insight_id DESC
                     LIMIT 1
                 ) insight ON TRUE
+                LEFT JOIN LATERAL (
+                    SELECT i.concept_matches
+                    FROM lyric_semantic_profiles p
+                    JOIN lyric_insights i
+                        ON i.profile_id = p.profile_id
+                    WHERE p.lyric_id = l.lyric_id
+                      AND p.content_sha256 = l.content_sha256
+                      AND l.analysis_permitted
+                      AND i.generator_version = 'concept_retrieval_v1'
+                    ORDER BY
+                        i.generated_at DESC,
+                        i.insight_id DESC
+                    LIMIT 1
+                ) suggestions ON TRUE
                 WHERE l.recording_id = %s
                   AND l.identity_status = 'approved'
                   AND l.rights_status = 'verified'
@@ -108,7 +163,7 @@ def get_recording_details(recording_id):
 
                 (
                     lid, text, language,
-                    source, url, fingerprint, summary,
+                    source, url, fingerprint, summary, matches,
                 ) = lyric
 
                 actual_hash = hashlib.sha256(
@@ -124,6 +179,9 @@ def get_recording_details(recording_id):
                         "source": source,
                         "source_url": url,
                         "reviewed_summary": summary,
+                        "concept_suggestions": select_concept_suggestions(
+                            matches
+                        ),
                     }
 
         conn.rollback()

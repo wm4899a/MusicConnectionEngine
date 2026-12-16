@@ -50,7 +50,13 @@ class LyricalSimilarityIndex:
 
         return float(np.clip(score, -1, 1))
 
-    def recommend(self, recording_id, *, top_n=10):
+    def recommend(
+        self,
+        recording_id,
+        *,
+        top_n=10,
+        lyric_groups=None,
+    ):
 
         if top_n < 1:
             raise ValueError("top_n must be positive")
@@ -79,4 +85,31 @@ class LyricalSimilarityIndex:
             )
         )
 
-        return candidates[:top_n]
+        if lyric_groups is None:
+            return candidates[:top_n]
+
+        def group_key(rid):
+            group = lyric_groups.get(rid)
+
+            if group:
+                return ("lyrics", group)
+
+            return ("recording", rid)
+
+        seen = {group_key(recording_id)}
+        results = []
+
+        for candidate in candidates:
+
+            key = group_key(candidate["recording_id"])
+
+            if key in seen:
+                continue
+
+            seen.add(key)
+            results.append(candidate)
+
+            if len(results) >= top_n:
+                break
+
+        return results

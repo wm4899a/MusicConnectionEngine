@@ -17,6 +17,47 @@
         <button type="submit">Discover music</button>
     </form>
 
+    <details class="panel" open>
+        <summary>Refine your discoveries</summary>
+
+        <div class="catalog-actions">
+
+            <label>
+                Era
+                <select id="theme-decade">
+                    <option value="">All eras</option>
+                </select>
+            </label>
+
+            <label>
+                Genre
+                <select id="theme-genre">
+                    <option value="">All genres</option>
+                </select>
+            </label>
+
+            <label>
+                Subgenre
+                <select id="theme-subgenre" disabled>
+                    <option value="">All subgenres</option>
+                </select>
+            </label>
+
+            <button type="button" id="theme-reset-filters">
+                Reset filters
+            </button>
+
+        </div>
+
+        <p id="theme-filter-status" class="note"></p>
+
+        <p class="note">
+            Era and genre filters use associated album
+            metadata and documented genre relationships.
+        </p>
+
+    </details>
+
     <p>Not sure where to begin?</p>
 
     <div class="catalog-actions" id="theme-suggestions">
@@ -46,6 +87,29 @@
     <p id="theme-status" role="status" aria-live="polite">
         Start with a thought, a feeling or a question.
     </p>
+    <div class="catalog-actions">
+        <label for="theme-page-size">Results per page</label>
+        <select id="theme-page-size">
+            <option value="10">10</option>
+            <option value="25">25</option>
+            <option value="50">50</option>
+        </select>
+    </div>
+
     <ol id="theme-results" class="content-stack"></ol>
+
+    <nav class="catalog-actions" aria-label="Theme result pages">
+        <button type="button" id="theme-previous"
+                class="shop-page-number" disabled>
+            Previous
+        </button>
+
+        <span id="theme-page-label"></span>
+
+        <button type="button" id="theme-next"
+                class="shop-page-number" disabled>
+            Next
+        </button>
+    </nav>
     <noscript>Enable JavaScript to search by theme.</noscript>
 </section>

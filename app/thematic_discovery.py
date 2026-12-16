@@ -6,6 +6,7 @@ from threading import Lock
 from flask import Blueprint, jsonify, request
 
 from database.connection import get_connection
+from app.thematic_filters import matching_recordings
 from ml.thematic_search_loader import load_thematic_search
 from ml.lyrical_model_cache import get_lyrical_model
 from ml.lyrical_semantics import (
@@ -87,11 +88,30 @@ def search():
     if not isinstance(payload, dict):
         return jsonify(error="JSON object required"), 400
 
-    if set(payload) - {"query", "limit"}:
+    if set(payload) - {"query", "limit", "offset", "decade", "genre_id"}:
         return jsonify(error="Unknown parameters"), 400
 
     query = payload.get("query")
     limit = payload.get("limit", 10)
+    offset = payload.get("offset", 0)
+    decade = payload.get("decade")
+    genre_id = payload.get("genre_id")
+
+    if decade is not None and (
+        type(decade) is not int
+        or not 1800 <= decade <= 2090
+        or decade % 10 != 0
+    ):
+        return jsonify(error="Invalid decade"), 400
+
+    if genre_id is not None and (
+        type(genre_id) is not int
+        or not 1 <= genre_id <= 9223372036854775807
+    ):
+        return jsonify(error="Invalid genre"), 400
+
+    if type(offset) is not int or offset < 0:
+        return jsonify(error="Invalid offset"), 400
 
     if (
         not isinstance(query, str)
@@ -100,8 +120,13 @@ def search():
     ):
         return jsonify(error="Query must contain 1-500 characters"), 400
 
-    if type(limit) is not int or not 1 <= limit <= 20:
-        return jsonify(error="Limit must be between 1 and 20"), 400
+    if type(limit) is not int or not 1 <= limit <= 50:
+        return jsonify(error="Limit must be between 1 and 50"), 400
+
+    allowed = matching_recordings(
+        decade=decade,
+        genre_id=genre_id,
+    )
 
     with _model_lock:
         index, processor = load_search_model()
@@ -110,12 +135,28 @@ def search():
             load_search_model.cache_clear()
             return jsonify(error="No semantic evidence available"), 503
 
+        eligible = (
+            len(index.recording_ids)
+            if allowed is None
+            else sum(
+                rid in allowed
+                for rid in index.recording_ids
+            )
+        )
+
+        filter_options = (
+            {} if allowed is None
+            else {"allowed_recording_ids": allowed}
+        )
+
         try:
             results = index.search(
                 query.strip(),
                 processor,
                 limit=limit,
+                offset=offset,
                 song_weight=0.60,
+                **filter_options,
             )
         except ValueError as exc:
             return jsonify(error=str(exc)), 400
@@ -127,6 +168,11 @@ def search():
     return jsonify(
         query=query.strip(),
         searchable_recordings=len(index.recording_ids),
+        limit=limit,
+        offset=offset,
+        eligible_recordings=eligible,
+        filters={"decade": decade, "genre_id": genre_id},
+        has_more=offset + limit < eligible,
         experimental=True,
         results=[
             {**row, **metadata[row["recording_id"]]}
@@ -134,3 +180,10 @@ def search():
             if row["recording_id"] in metadata
         ],
     )
+
+
+@thematic_discovery_bp.get("/filters")
+def available_filters():
+    from app.thematic_filters import filter_options
+
+    return jsonify(filter_options())

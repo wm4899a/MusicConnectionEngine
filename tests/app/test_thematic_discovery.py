@@ -10,7 +10,7 @@ def client(monkeypatch):
     class FakeIndex:
         recording_ids = (1, 2)
 
-        def search(self, query, processor, *, limit, song_weight):
+        def search(self, query, processor, *, limit, song_weight, offset=0):
             return [{
                 "recording_id": 1,
                 "ranking_score": 0.85,
@@ -68,7 +68,7 @@ def test_valid_search(client):
     {"query": 123},
     {"query": "x" * 501},
     {"query": "love", "limit": 0},
-    {"query": "love", "limit": 21},
+    {"query": "love", "limit": 51},
     {"query": "love", "limit": True},
     {"query": "love", "limit": 1.5},
     {"query": "love", "unknown": 1},

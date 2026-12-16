@@ -80,9 +80,14 @@ class ThematicSearchIndex:
         query,
         *,
         limit=10,
+        offset=0,
+        allowed_recording_ids=None,
         song_weight=DEFAULT_SONG_WEIGHT,
     ):
         """Rank recordings by global and localized relevance."""
+
+        if type(offset) is not int or offset < 0:
+            raise ValueError("Offset must be a nonnegative integer")
 
         if type(limit) is not int or limit < 1:
             raise ValueError("Limit must be a positive integer")
@@ -125,7 +130,19 @@ class ThematicSearchIndex:
         # provides deterministic tie-breaking.
         order = np.argsort(
             -ranking, kind="stable"
-        )[:limit]
+        )
+
+        if allowed_recording_ids is not None:
+            allowed = np.fromiter(
+                (rid in allowed_recording_ids
+                 for rid in self.recording_ids),
+                dtype=bool,
+                count=len(self.recording_ids),
+            )
+
+            order = order[allowed[order]]
+
+        order = order[offset:offset + limit]
 
         results = []
 
@@ -160,6 +177,8 @@ class ThematicSearchIndex:
         processor,
         *,
         limit=10,
+        offset=0,
+        allowed_recording_ids=None,
         song_weight=DEFAULT_SONG_WEIGHT,
     ):
         """Encode a natural-language query once per search."""
@@ -182,5 +201,7 @@ class ThematicSearchIndex:
         return self.search_vector(
             vector,
             limit=limit,
+            offset=offset,
+            allowed_recording_ids=allowed_recording_ids,
             song_weight=song_weight,
         )
