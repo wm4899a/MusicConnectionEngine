@@ -54,3 +54,30 @@ data_pipeline/archive/
 /data_pipeline/data/albums/bulk_metadata_import_report.csv
 /data_pipeline/data/albums/bulk_credits_report.csv
 /data_pipeline/data/albums/metadata_pilot_raw/
+
+# Local research inputs and intermediate discovery exports
+/data_pipeline/data/Spotify_Artists_For_Ingestion.csv
+/data_pipeline/data/Spotify_New_Artist_Candidates.csv
+/data_pipeline/data/artists/incoming/artist_candidates_verification_pre_spotify.csv
+/data_pipeline/data/genres/full_relationship_discovery.csv
+/data_pipeline/data/genres/genre_discovery_*.csv
+/data_pipeline/data/genres/new_relationships_proposed_review.csv
+/data_pipeline/data/genres/overnight_relationship_candidates.csv
+/genre_vocabulary_audit.txt
+
+# Generated expansion artifacts
+/data_pipeline/data/balanced_expansion/.balanced.lock
+/data_pipeline/data/balanced_expansion/import_checkpoint.json
+/data_pipeline/data/balanced_expansion/approved_artists.csv
+/data_pipeline/data/balanced_expansion/deferred_*.csv
+/data_pipeline/data/balanced_expansion/duplicate_artists.csv
+/data_pipeline/data/balanced_expansion/failed_queries.csv
+/data_pipeline/data/geographic_expansion/.geographic.lock
+/data_pipeline/data/geographic_expansion/geographic_checkpoint.json
+/data_pipeline/data/geographic_expansion/approved_artists.csv
+/data_pipeline/data/geographic_expansion/deferred_*.csv
+/data_pipeline/data/geographic_expansion/duplicate_artists.csv
+
+# Local raw research assets
+/data_pipeline/data/instruments/raw/
+/data_pipeline/data/audio/evaluation/.gitignore
