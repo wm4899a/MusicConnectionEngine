@@ -128,3 +128,20 @@ Full end-to-end re-ingestion has not been independently
 demonstrated as part of the presentation baseline verification.
 
 The verified backup is the established recovery method.
+
+## Final schema reconstruction validation
+
+On December 16, 2026, the base schema and all 26 numbered
+migrations executed successfully in an isolated PostgreSQL
+18.3 database.
+
+The reconstructed schema contained 60 public tables,
+matching the live catalog's public table count.
+
+This verifies fresh schema initialization and migration
+execution. It does not independently verify full data
+reconstruction or complete structural equivalence.
+
+The populated catalog was not modified.
+
+See [final schema reconstruction results](final_evaluation/schema_reconstruction.json).

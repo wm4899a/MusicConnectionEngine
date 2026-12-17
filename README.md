@@ -29,6 +29,12 @@ users to investigate why particular records and artists are connected.
 - Examine genre families, evolution and influence relationships.
 - Explore documented artist networks and connection paths.
 
+### Thematic Discovery
+
+- Explore recordings through lyrical themes and semantic similarity.
+- Filter discoveries by musical and historical characteristics.
+- Investigate recording-level insights and supporting information.
+
 ### Connection Lab
 
 Experiment with seven independently adjustable dimensions:
@@ -61,29 +67,35 @@ available evidence and contributions to the final ranking.
 | Visualization | D3.js |
 | Testing | pytest, coverage |
 
-## Catalog baseline
+## Final catalog
 
-Verified December 2, 2026.
+Verified December 16, 2026.
 
 | Entity | Count |
 |---|---:|
-| Artists | 18,699 |
-| Albums | 71,237 |
-| Recordings | 785,550 |
-| Music credits | 1,226,958 |
+| Artist identities | 28,527 |
+| Albums | 101,280 |
+| Recordings | 887,337 |
+| Musical credits | 1,494,362 |
 | Genres | 2,227 |
 | Genre relationships | 3,785 |
 | Instruments | 1,063 |
-| Musical works | 190,314 |
-| Historical entities | 24,653 |
+| Musical works | 205,492 |
+| Historical entities | 24,659 |
 | Historical statements | 109,068 |
 | Musical lineage relationships | 121,951 |
-| Distinct artist country codes | 193 |
+| Lyrical semantic profiles | 125,065 |
+| Recording audio feature records | 291,527 |
+| Database tables | 60 |
+
+The PostgreSQL database occupies approximately 5.74 GiB.
+
+Source: [Final catalog inventory](docs/final_evaluation/catalog_inventory.json).
 
 The catalog integrates information from MusicBrainz,
-Wikidata, Wikipedia, AcousticBrainz and WASABI.
-Album artwork is retrieved from Cover Art Archive
-when available.
+Wikidata, Wikipedia, AcousticBrainz, WASABI and lyrical
+data sources. Album artwork is retrieved from Cover Art
+Archive when available.
 
 See [Data sources and attribution](docs/data_sources.md)
 for provenance and source-specific considerations.
@@ -108,6 +120,20 @@ Open http://127.0.0.1:5000 in a browser.
 The complete research catalog requires the prepared database.
 Initializing the schema alone does not populate the catalog.
 
+For the verified reference Python environment, install
+the recorded direct dependency versions:
+
+```bash
+python -m pip install -r requirements-reference.txt
+```
+
+Optional lyrical acquisition and analysis dependencies
+are documented in `requirements-lyrics.txt`.
+
+The complete populated database is not distributed through
+Git. Schema reconstruction and catalog recovery requirements
+are described in [Database setup and recovery](docs/database_setup.md).
+
 ## Mathematical methodology
 
 The unified album connection model combines dimension-level
@@ -130,53 +156,93 @@ However, incomplete evidence reduces the ranking contribution.
 The complete methodology is documented in
 [Connection engine](docs/connection_engine.md).
 
-## Evaluation
+## Final evaluation
 
-The recommendation model has undergone:
+The final recommendation evaluation used a stratified
+sample of 48 reference albums from a catalog of 101,280 albums.
 
-- Stratified catalog sampling.
-- Model ablation comparisons.
-- Recommendation diversity evaluation.
-- Explanation consistency verification.
-- Preliminary qualitative evaluation.
-- Local performance measurement.
+| Model | Query coverage |
+|---|---:|
+| Genre only | 54.17% |
+| Musical hybrid | 62.50% |
+| Unified without geography | 64.58% |
+| Full unified model | 83.33% |
 
-See [Recommendation evaluation](docs/recommendation_evaluation.md)
+The full unified model returned recommendations for
+14 additional reference queries compared with genre-only discovery.
+
+Artist diversity constraints reduced the dominant artist
+share from 38.25% to 19.00% with a maximum of two albums
+per artist, while retaining 99.46% of the unrestricted ranking score.
+
+Additional historical enrichment identified supported
+historical evidence for 7,922 albums across 29 contexts.
+
+These results establish discovery coverage and mathematical
+properties, not statistically generalizable user satisfaction.
+
+### Reproduction
+
+Run the principal comparative experiments against a prepared catalog:
+
+```bash
+python -m scripts.evaluate_connections
+
+python -m scripts.evaluate_unified_connections \
+    --output /tmp/unified_connections.json
+
+python -m scripts.evaluate_album_history
+
+python -m scripts.evaluate_album_history \
+    --recover-temporal-conflicts
+```
+
+See the [final evaluation records](docs/final_evaluation/)
+and [earlier recommendation evaluation](docs/recommendation_evaluation.md)
 for experimental results, methodology and limitations.
 
 ## Testing
 
 Run the standard automated test suite:
 
-    python -m pytest tests -q
+```bash
+python -m pytest tests -q
+```
 
-Include opt-in database integration tests:
+Include database integration tests against a prepared local catalog:
 
-    MCE_RUN_DB_TESTS=1 python -m pytest tests -q
+```bash
+MCE_RUN_DB_TESTS=1 python -m pytest tests -q -rs
+```
 
-### Latest verified results
+### Final verified results
 
-December 3, 2026:
+December 16, 2026:
 
 | Verification | Result |
 |---|---:|
-| Automated tests passed | 2,144 |
+| Automated tests passed | 2,883 |
 | Automated test failures | 0 |
-| Local test suite runtime | 2.30 seconds |
-| Live application integration checks | 23/23 |
+| Tests skipped | 0 |
+| Full test suite runtime | 5.20 seconds |
+| Duplicate artist external identifiers | 0 |
+| Missing artist names | 0 |
+| Orphaned references across five audited relationships | 0 |
+| Mean sampled recommendation scoring time | 13 ms |
+| Recommendation engine initialization | 7.867 seconds |
 
-Live integration checks verified successful server responses
-against the prepared local database.
-
-These results do not establish exhaustive browser coverage,
-production scalability or recommendation accuracy.
+Performance measurements were collected locally.
+They do not establish production scalability, exhaustive
+browser coverage or recommendation accuracy.
 
 ## Documentation
 
 - [Database architecture](docs/database_architecture.md)
 - [Database setup and recovery](docs/database_setup.md)
 - [Data sources and attribution](docs/data_sources.md)
-- [Verified data baseline](docs/data_baseline.md)
+- [Original data baseline](docs/data_baseline.md)
+- [Final evaluation records](docs/final_evaluation/)
+- [Verified software environment](docs/final_evaluation/environment.md)
 - [Connection engine methodology](docs/connection_engine.md)
 - [Recommendation evaluation](docs/recommendation_evaluation.md)
 - [Testing methodology](docs/testing.md)
@@ -199,6 +265,14 @@ This project is an academic research prototype.
 
 Missing information should not be interpreted as evidence
 that a relationship does not exist.
+
+## AI-assisted development
+
+Generative AI tools were used to assist with research,
+development planning, programming, debugging, testing,
+analysis and documentation. Reported evaluation results
+were obtained from execution of the project's tests and
+evaluation scripts against the prepared local catalog.
 
 ## Project status
 

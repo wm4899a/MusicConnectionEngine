@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-16",
+  "postgresql_version": "18.3",
+  "fresh_schema_initialization": "passed",
+  "migrations_tested": 26,
+  "migrations_passed": 26,
+  "public_tables": 60,
+  "live_catalog_tables": 60,
+  "populated_catalog_modified": false,
+  "scope": "Schema reconstruction, not full data reconstruction"
+}
