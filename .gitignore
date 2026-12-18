@@ -81,3 +81,5 @@ data_pipeline/archive/
 # Local raw research assets
 /data_pipeline/data/instruments/raw/
 /data_pipeline/data/audio/evaluation/.gitignore
+
+/.hosted-model-cache/

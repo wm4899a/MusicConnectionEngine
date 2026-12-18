@@ -1,5 +1,6 @@
 """Natural-language musical discovery API."""
 
+import os
 from functools import lru_cache
 from threading import Lock
 
@@ -127,6 +128,43 @@ def search():
         decade=decade,
         genre_id=genre_id,
     )
+
+    if os.getenv("MCE_THEMATIC_BACKEND") == "pgvector":
+        from flask import current_app
+        from ml.hosted_thematic_search import search_hosted
+
+        with _model_lock:
+            try:
+                results, searchable, eligible, candidates = search_hosted(
+                    query.strip(), limit, offset, allowed
+                )
+            except ValueError as exc:
+                return jsonify(error=str(exc)), 400
+            except Exception:
+                current_app.logger.exception("Hosted thematic search failed")
+                return jsonify(error="Semantic search temporarily unavailable"), 503
+
+        metadata = recording_metadata([
+            row["recording_id"] for row in results
+        ])
+
+        return jsonify(
+            query=query.strip(),
+            searchable_recordings=searchable,
+            eligible_recordings=eligible,
+            candidate_pool_recordings=candidates,
+            retrieval_strategy="two_stage_semantic_retrieval",
+            limit=limit,
+            offset=offset,
+            filters={"decade": decade, "genre_id": genre_id},
+            has_more=offset + limit < candidates,
+            experimental=True,
+            results=[
+                {**row, **metadata[row["recording_id"]]}
+                for row in results
+                if row["recording_id"] in metadata
+            ],
+        )
 
     with _model_lock:
         index, processor = load_search_model()
