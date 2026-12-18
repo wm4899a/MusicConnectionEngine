@@ -2,6 +2,11 @@ import os
 import psycopg
 
 def get_connection():
+    database_url = os.getenv("DATABASE_URL")
+
+    if database_url:
+        return psycopg.connect(database_url)
+
     return psycopg.connect(
         dbname=os.getenv("DB_NAME", "music_connection_engine"),
         user=os.getenv("DB_USER"),
