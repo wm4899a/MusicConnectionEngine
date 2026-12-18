@@ -10,6 +10,21 @@ Rather than relying exclusively on opaque recommendation scores,
 the platform combines multiple forms of musical evidence and allows
 users to investigate why particular records and artists are connected.
 
+## Live demonstration
+
+**[Launch the Musical Connection Engine](https://musical-connection-engine.onrender.com)**
+
+The hosted capstone demonstration was deployed on December 18, 2026.
+No local installation is required to explore the application.
+
+- Research release: `capstone-final-v1.0`
+- Hosted implementation: `deploy/capstone`
+- Hosting: Render web service and managed PostgreSQL
+- Access: academic demonstration through a public HTTPS interface
+
+See [Hosted deployment](docs/deployment.md) for architecture,
+configuration, data availability and deployment limitations.
+
 ## Features
 
 ### Record Shop
@@ -237,6 +252,7 @@ browser coverage or recommendation accuracy.
 
 ## Documentation
 
+- [Hosted deployment](docs/deployment.md)
 - [Database architecture](docs/database_architecture.md)
 - [Database setup and recovery](docs/database_setup.md)
 - [Data sources and attribution](docs/data_sources.md)
@@ -260,8 +276,9 @@ This project is an academic research prototype.
 - Recommendation scores are not probabilities.
 - Artwork availability depends on external source coverage.
 - Record crates are stored locally in the browser.
-- The application has not undergone production deployment
-  or concurrent-user load testing.
+- The application is deployed for academic demonstration.
+  Production-scale concurrent-user testing has not been performed.
+- Hosted thematic search uses bounded candidate reranking.
 
 Missing information should not be interpreted as evidence
 that a relationship does not exist.
