@@ -222,12 +222,16 @@ async function search(offset = 0, text = query.value.trim()) {
         currentOffset = data.offset;
         currentLimit = data.limit;
 
-        const total = data.eligible_recordings;
+        const hosted = data.candidate_pool_recordings != null;
+        const total = data.candidate_pool_recordings ?? data.eligible_recordings;
+        const scope = hosted
+            ? `reranked candidates (${data.eligible_recordings.toLocaleString()} eligible recordings)`
+            : "ranked recordings";
         const first = currentOffset + 1;
         const last = currentOffset + data.results.length;
 
         status.textContent = data.results.length
-            ? `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${total.toLocaleString()} ranked recordings.`
+            ? `Showing ${first.toLocaleString()}–${last.toLocaleString()} of ${total.toLocaleString()} ${scope}.`
             : "No recordings found on this page.";
 
         pageLabel.textContent =
